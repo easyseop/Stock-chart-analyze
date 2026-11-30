@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T02:29:06.045538+09:00",
+ "generated_at": "2026-12-01T02:47:02.359754+09:00",
  "updated": "2026-12-01",
  "start": 100000000,
  "cash": 38372893,
- "equity": 97777955,
- "ret_pct": -2.22,
+ "equity": 97844861,
+ "ret_pct": -2.16,
  "positions": [
   {
    "code": "CRAI",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 230.8800048828125,
-   "stop": 214.84029694824218,
+   "price": 231.72999572753906,
+   "stop": 214.87029572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1412323,
-   "pl_pct": 40.44,
-   "price_age_min": 7.3
+   "pl_krw": 1430380,
+   "pl_pct": 40.95,
+   "price_age_min": 0.4
   },
   {
    "code": "COST",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 1,
    "avg": 943.035,
-   "price": 1080.1949462890625,
+   "price": 1081.4599609375,
    "stop": 1076.2644755859376,
    "target": 1003.1489,
    "half_done": true,
    "opened": "2026-10-07",
-   "pl_krw": 182117,
-   "pl_pct": 14.54,
-   "price_age_min": 6.7
+   "pl_krw": 183797,
+   "pl_pct": 14.68,
+   "price_age_min": 0.4
   },
   {
    "code": "PEG",
@@ -42,14 +42,14 @@
    "ccy": "USD",
    "q": 28,
    "avg": 72.76,
-   "price": 74.51000213623047,
+   "price": 74.52999877929688,
    "stop": 72.76,
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 65061,
-   "pl_pct": 2.41,
-   "price_age_min": 6.6
+   "pl_krw": 65804,
+   "pl_pct": 2.43,
+   "price_age_min": 0.4
   },
   {
    "code": "323410",
@@ -64,7 +64,7 @@
    "opened": "2026-11-12",
    "pl_krw": 393300,
    "pl_pct": 11.33,
-   "price_age_min": 6.6
+   "price_age_min": 0.4
   },
   {
    "code": "BEPC",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 269,
    "avg": 30.7,
-   "price": 32.154998779296875,
+   "price": 32.224998474121094,
    "stop": 28.9076,
    "target": 34.2848,
    "half_done": false,
    "opened": "2026-11-13",
-   "pl_krw": 519682,
-   "pl_pct": 4.74,
-   "price_age_min": 8.7
+   "pl_krw": 544684,
+   "pl_pct": 4.97,
+   "price_age_min": 0.4
   },
   {
    "code": "WWD",
@@ -87,14 +87,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 352.2749938964844,
+   "price": 351.5400085449219,
    "stop": 322.325,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 278367,
-   "pl_pct": 9.29,
-   "price_age_min": 9.7
+   "pl_krw": 271536,
+   "pl_pct": 9.06,
+   "price_age_min": 0.4
   },
   {
    "code": "097950",
@@ -109,7 +109,7 @@
    "opened": "2026-11-20",
    "pl_krw": 141900,
    "pl_pct": 1.8,
-   "price_age_min": 9.8
+   "price_age_min": 0.4
   },
   {
    "code": "COLL",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 204,
    "avg": 25.325,
-   "price": 24.290000915527344,
+   "price": 24.395000457763672,
    "stop": 23.5582,
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -280345,
-   "pl_pct": -4.09,
-   "price_age_min": 6.6
+   "pl_krw": -251904,
+   "pl_pct": -3.67,
+   "price_age_min": 0.4
   },
   {
    "code": "ADC",
@@ -132,14 +132,14 @@
    "ccy": "USD",
    "q": 74,
    "avg": 71.41,
-   "price": 72.20999908447266,
+   "price": 72.2300033569336,
    "stop": 68.8512,
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 78604,
-   "pl_pct": 1.12,
-   "price_age_min": 9.8
+   "pl_krw": 80569,
+   "pl_pct": 1.15,
+   "price_age_min": 0.4
   },
   {
    "code": "T",
@@ -147,14 +147,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 23.19499969482422,
+   "price": 23.190000534057617,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": 96794,
-   "pl_pct": 0.98,
-   "price_age_min": 6.6
+   "pl_krw": 94644,
+   "pl_pct": 0.96,
+   "price_age_min": 0.4
   }
  ],
  "pending": [
@@ -2030,7 +2030,7 @@
   },
   {
    "d": "2026-12-01",
-   "v": 97777955
+   "v": 97844861
   }
  ],
  "log": [
@@ -2686,6 +2686,6 @@
    "target": 76.4702
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
