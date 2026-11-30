@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T20:09:37+09:00",
+ "generated_at": "2026-11-30T20:43:22+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -3706,6 +3706,27 @@
    "tactic": null
   },
   {
+   "id": "204320-2026-11-30-watch",
+   "code": "204320",
+   "name": "HL만도",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 38050.0,
+   "entry": 29875.0,
+   "stop": 25696.57,
+   "target": 38231.86,
+   "shares_1pct": 23,
+   "range_pos": 0.1682,
+   "norm": -0.9,
+   "bear_share": 0.25,
+   "fresh": false,
+   "break_gap": 0.21,
+   "earnings_d": null,
+   "tactic": null
+  },
+  {
    "id": "TU-2026-11-30-watch",
    "code": "TU",
    "name": "Telus Corporation",
@@ -3829,27 +3850,6 @@
    "fresh": false,
    "break_gap": 0.1975,
    "earnings_d": 58,
-   "tactic": null
-  },
-  {
-   "id": "204320-2026-11-30-watch",
-   "code": "204320",
-   "name": "HL만도",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "pullback",
-   "stage": 3,
-   "price": 38050.0,
-   "entry": 29875.0,
-   "stop": 25696.57,
-   "target": 38231.86,
-   "shares_1pct": 23,
-   "range_pos": 0.1682,
-   "norm": -16.0,
-   "bear_share": 0.25,
-   "fresh": false,
-   "break_gap": 0.21,
-   "earnings_d": null,
    "tactic": null
   },
   {
