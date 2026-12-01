@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T00:01:23.705006+09:00",
+ "generated_at": "2026-12-02T00:21:19.653912+09:00",
  "updated": "2026-12-02",
  "start": 100000000,
- "cash": 44191805,
- "equity": 97786270,
- "ret_pct": -2.21,
+ "cash": 27663585,
+ "equity": 97783244,
+ "ret_pct": -2.22,
  "positions": [
   {
    "code": "CRAI",
@@ -12,28 +12,13 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 228.6699981689453,
+   "price": 231.125,
    "stop": 216.09530183105468,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1365897,
-   "pl_pct": 39.09,
-   "price_age_min": 0.4
-  },
-  {
-   "code": "COST",
-   "name": "Costco Wholesale Corporation",
-   "ccy": "USD",
-   "q": 1,
-   "avg": 943.035,
-   "price": 1075.9200439453125,
-   "stop": 1076.2644755859376,
-   "target": 1003.1489,
-   "half_done": true,
-   "opened": "2026-10-07",
-   "pl_krw": 176509,
-   "pl_pct": 14.09,
+   "pl_krw": 1418072,
+   "pl_pct": 40.59,
    "price_age_min": 0.4
   },
   {
@@ -42,13 +27,13 @@
    "ccy": "USD",
    "q": 28,
    "avg": 72.76,
-   "price": 74.94999694824219,
+   "price": 74.84500122070312,
    "stop": 72.76,
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 81450,
-   "pl_pct": 3.01,
+   "pl_krw": 77545,
+   "pl_pct": 2.87,
    "price_age_min": 0.4
   },
   {
@@ -72,13 +57,13 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 32.959999084472656,
+   "price": 33.029998779296875,
    "stop": 30.7,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 405258,
-   "pl_pct": 7.36,
+   "pl_krw": 417810,
+   "pl_pct": 7.59,
    "price_age_min": 0.4
   },
   {
@@ -87,14 +72,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 355.6199951171875,
+   "price": 358.25,
    "stop": 322.325,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 309576,
-   "pl_pct": 10.33,
-   "price_age_min": 0.4
+   "pl_krw": 334029,
+   "pl_pct": 11.15,
+   "price_age_min": 0.3
   },
   {
    "code": "097950",
@@ -109,7 +94,7 @@
    "opened": "2026-11-20",
    "pl_krw": 120400,
    "pl_pct": 1.53,
-   "price_age_min": 0.4
+   "price_age_min": 0.3
   },
   {
    "code": "COLL",
@@ -117,14 +102,14 @@
    "ccy": "USD",
    "q": 204,
    "avg": 25.325,
-   "price": 24.139999389648438,
+   "price": 24.06999969482422,
    "stop": 23.5582,
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -321099,
-   "pl_pct": -4.68,
-   "price_age_min": 0.4
+   "pl_krw": -340066,
+   "pl_pct": -4.96,
+   "price_age_min": 0.3
   },
   {
    "code": "ADC",
@@ -132,14 +117,14 @@
    "ccy": "USD",
    "q": 74,
    "avg": 71.41,
-   "price": 71.58499908447266,
+   "price": 70.93499755859375,
    "stop": 68.8512,
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 17201,
-   "pl_pct": 0.25,
-   "price_age_min": 0.4
+   "pl_krw": -46689,
+   "pl_pct": -0.67,
+   "price_age_min": 0.3
   },
   {
    "code": "T",
@@ -147,14 +132,29 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.674999237060547,
+   "price": 22.671100616455078,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -126957,
-   "pl_pct": -1.28,
-   "price_age_min": 0.4
+   "pl_krw": -128635,
+   "pl_pct": -1.3,
+   "price_age_min": 0.3
+  },
+  {
+   "code": "WIT",
+   "name": "Wipro Limited",
+   "ccy": "USD",
+   "q": 6186,
+   "avg": 2.185,
+   "price": 2.184999942779541,
+   "stop": 2.066,
+   "target": 2.4231,
+   "half_done": false,
+   "opened": "2026-12-02",
+   "pl_krw": 0,
+   "pl_pct": -0.0,
+   "price_age_min": 0.3
   }
  ],
  "pending": [
@@ -213,25 +213,25 @@
    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권32% · 체크3/6 · 손절폭4.9%"
   }
  ],
- "trades": 70,
- "win_trades": 34,
+ "trades": 71,
+ "win_trades": 35,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
  "fx": 1328.28,
  "stats": {
   "all": {
-   "n": 70,
-   "win": 34,
+   "n": 71,
+   "win": 35,
    "win_rate": 49,
-   "avg_r": -0.07
+   "avg_r": -0.03
   },
   "by_mode": {
    "full": {
-    "n": 39,
-    "win": 18,
-    "win_rate": 46,
-    "avg_r": -0.1
+    "n": 40,
+    "win": 19,
+    "win_rate": 48,
+    "avg_r": -0.03
    },
    "half": {
     "n": 21,
@@ -247,10 +247,10 @@
    }
   },
   "fresh": {
-   "n": 68,
-   "win": 33,
+   "n": 69,
+   "win": 34,
    "win_rate": 49,
-   "avg_r": -0.07
+   "avg_r": -0.03
   },
   "stale": {
    "n": 2,
@@ -260,10 +260,10 @@
   },
   "by_stage": {
    "3": {
-    "n": 68,
-    "win": 33,
+    "n": 69,
+    "win": 34,
     "win_rate": 49,
-    "avg_r": -0.06
+    "avg_r": -0.02
    },
    "4": {
     "n": 2,
@@ -280,16 +280,58 @@
     "avg_r": -0.33
    },
    "USD": {
-    "n": 57,
-    "win": 30,
+    "n": 58,
+    "win": 31,
     "win_rate": 53,
-    "avg_r": -0.01
+    "avg_r": 0.04
    }
   },
   "slip_entry_pct": -0.37,
   "slip_stop_pct": -0.75
  },
  "closed": [
+  {
+   "code": "COST",
+   "name": "Costco Wholesale Corporation",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 39,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권39% · 체크4/6 · 손절폭3.2%"
+   },
+   "plan": {
+    "entry": 943.035,
+    "stop": 912.978,
+    "target": 1003.1489,
+    "pb": null,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 943.035,
+    "q": 2
+   },
+   "exits": [
+    {
+     "d": "2026-10-15",
+     "q": 1,
+     "price": 975.95,
+     "note": "+1R 절반 익절"
+    },
+    {
+     "d": "2026-12-02",
+     "q": 1,
+     "price": 1073.085,
+     "note": "트레일 스탑"
+    }
+   ],
+   "opened": "2026-10-07",
+   "closed": "2026-12-02",
+   "pl": 216960,
+   "r": 2.7
+  },
   {
    "code": "PEP",
    "name": "PepsiCo, Inc.",
@@ -1393,42 +1435,6 @@
    "closed": "2026-10-07",
    "pl": -165789,
    "r": -1.13
-  },
-  {
-   "code": "032640",
-   "name": "LG유플러스",
-   "ccy": "KRW",
-   "ctx": {
-    "mode": "full",
-    "fresh": true,
-    "stage": 3,
-    "rp": 19,
-    "rec": 4,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권19% · 체크4/6 · 손절폭4.7%"
-   },
-   "plan": {
-    "entry": 14745.0,
-    "stop": 14053.4865,
-    "target": 16128.0269,
-    "pb": 14471.875,
-    "tactic": "full"
-   },
-   "fill": {
-    "avg": 14745.0,
-    "q": 1417
-   },
-   "exits": [
-    {
-     "d": "2026-10-07",
-     "q": 1417,
-     "price": 14560.0,
-     "note": "타임 스탑(+1R 미도달)"
-    }
-   ],
-   "opened": "2026-09-16",
-   "closed": "2026-10-07",
-   "pl": -262145,
-   "r": -0.27
   }
  ],
  "hist": [
@@ -2034,10 +2040,37 @@
   },
   {
    "d": "2026-12-02",
-   "v": 97786270
+   "v": 97783244
   }
  ],
  "log": [
+  {
+   "d": "2026-12-02",
+   "type": "buy",
+   "code": "WIT",
+   "name": "Wipro Limited",
+   "q": 6186,
+   "price": 2.185,
+   "ccy": "USD",
+   "amt": 17953577,
+   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권40% · 체크4/6 · 손절폭5.4%",
+   "stop": 2.066,
+   "target": 2.4231
+  },
+  {
+   "d": "2026-12-02",
+   "type": "sell",
+   "code": "COST",
+   "name": "Costco Wholesale Corporation",
+   "q": 1,
+   "price": 1073.085,
+   "ccy": "USD",
+   "amt": 1425357,
+   "note": "트레일 스탑",
+   "pl": 172743,
+   "pl_pct": 13.8,
+   "r": 2.7
+  },
   {
    "d": "2026-12-01",
    "type": "sell",
@@ -2666,28 +2699,6 @@
    "note": "+1R 절반 익절",
    "pl": 419652,
    "pl_pct": 4.4
-  },
-  {
-   "d": "2026-10-30",
-   "type": "order",
-   "code": "012330",
-   "name": "현대모비스",
-   "q": 13,
-   "price": 317500.0,
-   "ccy": "KRW",
-   "amt": 4127500,
-   "note": "눌림 지정가 주문(추격 금지) — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권12% · 체크2/6 · 손절폭9.8%"
-  },
-  {
-   "d": "2026-10-30",
-   "type": "cancel",
-   "code": "CHKP",
-   "name": "Check Point Software Technologies Ltd.",
-   "q": 0,
-   "price": 153.5,
-   "ccy": "USD",
-   "amt": 0,
-   "note": "지정가 취소 — 신호 부패: 어닝 D-3 이내(신규 진입 금지 구간)"
   }
  ],
  "lane": "fast",
