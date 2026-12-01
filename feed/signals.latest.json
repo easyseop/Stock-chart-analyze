@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T08:59:21+09:00",
+ "generated_at": "2026-12-01T09:23:42+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -120,14 +120,14 @@
   "ok": 6,
   "watch": 64,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 638,
+   "밸류영역 밖(지지대 아님)": 639,
    "추락 중(범위 1%)": 192,
    "추락 중(범위 0%)": 165,
    "매물대 정보 없음": 163,
    "추락 중(범위 3%)": 162,
    "추락 중(범위 2%)": 159,
-   "추락 중(범위 7%)": 140,
-   "추락 중(범위 5%)": 135
+   "추락 중(범위 7%)": 142,
+   "추락 중(범위 5%)": 133
   }
  },
  "signals": [
@@ -401,7 +401,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0404,
-   "earnings_d": 86,
+   "earnings_d": 85,
    "tactic": {
     "stop_pct": 8.3,
     "pb_price": null,
@@ -569,7 +569,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1799,
-   "earnings_d": 58,
+   "earnings_d": 57,
    "tactic": {
     "stop_pct": 7.1,
     "pb_price": 143.0842,
@@ -625,7 +625,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0737,
-   "earnings_d": 119,
+   "earnings_d": 118,
    "tactic": {
     "stop_pct": 8.7,
     "pb_price": 4.08,
@@ -905,46 +905,6 @@
    "trend_above_200": false
   },
   {
-   "id": "006400-2026-12-01-shelf-watch",
-   "code": "006400",
-   "name": "삼성SDI",
-   "ccy": "KRW",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 470500.0,
-   "entry": 470500.0,
-   "stop": 408170.0,
-   "target": 578000.0,
-   "shares_1pct": 0,
-   "range_pos": 0.4558,
-   "norm": -1.9,
-   "bear_share": 0.25,
-   "shelf": {
-    "poc": 384666.6667,
-    "val": 346000.0,
-    "vah": 578000.0,
-    "rr": 1.72,
-    "overhead": 0.421,
-    "reason": "반등 미확인(터치)",
-    "history_bars": 1939,
-    "profile_pnl_proxy": 0.0149,
-    "runup252": 0.5868,
-    "checks": {
-     "터치": false,
-     "회복": true,
-     "상단마감": true,
-     "거래량": true,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
    "id": "030000-2026-12-01-shelf-watch",
    "code": "030000",
    "name": "제일기획",
@@ -1060,9 +1020,49 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 72,
+   "earnings_d": 71,
    "tactic": "watch",
    "trend_above_200": true
+  },
+  {
+   "id": "ZTS-2026-12-01-shelf-watch",
+   "code": "ZTS",
+   "name": "Zoetis Inc.",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 81.98,
+   "entry": 81.98,
+   "stop": 79.2428,
+   "target": 117.8875,
+   "shares_1pct": 0,
+   "range_pos": 0.2073,
+   "norm": -4.9,
+   "bear_share": 0.25,
+   "shelf": {
+    "poc": 75.4075,
+    "val": 70.0975,
+    "vah": 117.8875,
+    "rr": 13.12,
+    "overhead": 0.454,
+    "reason": "반등 미확인(터치·거래량)",
+    "history_bars": 1989,
+    "profile_pnl_proxy": -0.1256,
+    "runup252": -0.3604,
+    "checks": {
+     "터치": false,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": false
   },
   {
    "id": "ELS-2026-12-01-shelf-watch",
@@ -1220,7 +1220,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 18,
+   "earnings_d": 17,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1368,7 +1368,7 @@
     "overhead": 0.545,
     "reason": "반등 미확인(터치)",
     "history_bars": 1939,
-    "profile_pnl_proxy": -0.1365,
+    "profile_pnl_proxy": -0.1366,
     "runup252": 0.7738,
     "checks": {
      "터치": false,
@@ -1442,7 +1442,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0056,
-   "earnings_d": 95,
+   "earnings_d": 94,
    "tactic": null
   },
   {
@@ -1505,7 +1505,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0308,
-   "earnings_d": 79,
+   "earnings_d": 78,
    "tactic": null
   },
   {
@@ -1568,7 +1568,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.068,
-   "earnings_d": 60,
+   "earnings_d": 59,
    "tactic": {
     "stop_pct": 6.0,
     "pb_price": 31.7988,
@@ -1617,7 +1617,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0143,
-   "earnings_d": 72,
+   "earnings_d": 71,
    "tactic": null
   },
   {
@@ -1911,7 +1911,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.053,
-   "earnings_d": 80,
+   "earnings_d": 79,
    "tactic": {
     "stop_pct": 9.6,
     "pb_price": null,
@@ -2261,7 +2261,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.009,
-   "earnings_d": 66,
+   "earnings_d": 65,
    "tactic": {
     "stop_pct": 3.5,
     "pb_price": 69.3028,
@@ -2849,7 +2849,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0005,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": 69.7806,
@@ -2905,7 +2905,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0013,
-   "earnings_d": 59,
+   "earnings_d": 58,
    "tactic": {
     "stop_pct": 6.8,
     "pb_price": null,
@@ -2961,7 +2961,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0032,
-   "earnings_d": 79,
+   "earnings_d": 78,
    "tactic": null
   },
   {
@@ -2982,7 +2982,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0038,
-   "earnings_d": 65,
+   "earnings_d": 64,
    "tactic": {
     "stop_pct": 9.3,
     "pb_price": null,
@@ -3010,7 +3010,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0022,
-   "earnings_d": 65,
+   "earnings_d": 64,
    "tactic": null
   },
   {
@@ -3115,7 +3115,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0005,
-   "earnings_d": 66,
+   "earnings_d": 65,
    "tactic": {
     "stop_pct": 7.6,
     "pb_price": 39.0825,
@@ -3143,7 +3143,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0009,
-   "earnings_d": 73,
+   "earnings_d": 72,
    "tactic": {
     "stop_pct": 7.7,
     "pb_price": 82.6727,
@@ -3311,7 +3311,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.016,
-   "earnings_d": 66,
+   "earnings_d": 65,
    "tactic": {
     "stop_pct": 10.3,
     "pb_price": 100.2184,
