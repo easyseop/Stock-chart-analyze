@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-03T08:41:36+09:00",
+ "generated_at": "2026-12-03T09:09:49+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -166,16 +166,16 @@
  ],
  "shelf_debug": {
   "ok": 2,
-  "watch": 123,
+  "watch": 124,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 672,
+   "밸류영역 밖(지지대 아님)": 674,
    "매물대 정보 없음": 182,
    "추락 중(범위 1%)": 166,
    "추락 중(범위 0%)": 145,
-   "추락 중(범위 2%)": 130,
-   "추락 중(범위 6%)": 127,
-   "추락 중(범위 3%)": 121,
-   "추락 중(범위 5%)": 119
+   "추락 중(범위 2%)": 129,
+   "추락 중(범위 6%)": 126,
+   "추락 중(범위 3%)": 122,
+   "추락 중(범위 5%)": 121
   }
  },
  "signals": [
@@ -945,7 +945,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 77,
+   "earnings_d": 76,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1145,7 +1145,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 58,
+   "earnings_d": 57,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1230,46 +1230,6 @@
    "trend_above_200": false
   },
   {
-   "id": "UAL-2026-12-03-shelf-watch",
-   "code": "UAL",
-   "name": "United Airlines Holdings, Inc.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 107.76,
-   "entry": 107.76,
-   "stop": 101.9984,
-   "target": 117.3435,
-   "shares_1pct": 0,
-   "range_pos": 0.4271,
-   "norm": -9.4,
-   "bear_share": 0.25,
-   "shelf": {
-    "poc": 108.3219,
-    "val": 94.7894,
-    "vah": 117.3435,
-    "rr": 1.66,
-    "overhead": 0.497,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1991,
-    "profile_pnl_proxy": 0.0105,
-    "runup252": 0.0324,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
    "id": "ORI-2026-12-03-shelf-watch",
    "code": "ORI",
    "name": "Old Republic International Corporation",
@@ -1300,6 +1260,46 @@
      "회복": true,
      "상단마감": true,
      "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
+   "id": "001450-2026-12-03-shelf-watch",
+   "code": "001450",
+   "name": "현대해상",
+   "ccy": "KRW",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 35600.0,
+   "entry": 35600.0,
+   "stop": 33663.0,
+   "target": 38612.5,
+   "shares_1pct": 0,
+   "range_pos": 0.3322,
+   "norm": -44.3,
+   "bear_share": 0.375,
+   "shelf": {
+    "poc": 30270.8333,
+    "val": 26695.8333,
+    "vah": 38612.5,
+    "rr": 1.56,
+    "overhead": 0.504,
+    "reason": "반등 미확인(터치)",
+    "history_bars": 1941,
+    "profile_pnl_proxy": -0.0257,
+    "runup252": 0.2852,
+    "checks": {
+     "터치": false,
+     "회복": true,
+     "상단마감": true,
+     "거래량": true,
      "신저가아님": true
     }
    },
@@ -1449,7 +1449,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0235,
-   "earnings_d": 93,
+   "earnings_d": 92,
    "tactic": null
   },
   {
@@ -1610,7 +1610,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0498,
-   "earnings_d": 89,
+   "earnings_d": 88,
    "tactic": null
   },
   {
@@ -1764,7 +1764,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0141,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": null,
@@ -1862,7 +1862,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0211,
-   "earnings_d": 64,
+   "earnings_d": 63,
    "tactic": null
   },
   {
@@ -2030,7 +2030,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0558,
-   "earnings_d": 64,
+   "earnings_d": 63,
    "tactic": null
   },
   {
@@ -2051,7 +2051,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0199,
-   "earnings_d": 0,
+   "earnings_d": -1,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": 54.9092,
@@ -2240,7 +2240,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0319,
-   "earnings_d": 82,
+   "earnings_d": 81,
    "tactic": {
     "stop_pct": 7.4,
     "pb_price": null,
@@ -2562,7 +2562,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0016,
-   "earnings_d": 68,
+   "earnings_d": 67,
    "tactic": {
     "stop_pct": 3.7,
     "pb_price": null,
@@ -2618,7 +2618,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0049,
-   "earnings_d": 77,
+   "earnings_d": 76,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": null,
@@ -2646,7 +2646,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0042,
-   "earnings_d": 64,
+   "earnings_d": 63,
    "tactic": null
   },
   {
@@ -2772,7 +2772,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0041,
-   "earnings_d": 86,
+   "earnings_d": 85,
    "tactic": {
     "stop_pct": 6.0,
     "pb_price": 69.8771,
@@ -3003,7 +3003,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0028,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 6.1,
     "pb_price": 69.8159,
@@ -3108,7 +3108,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0024,
-   "earnings_d": 77,
+   "earnings_d": 76,
    "tactic": {
     "stop_pct": 4.4,
     "pb_price": 17.2875,
@@ -3241,7 +3241,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0035,
-   "earnings_d": 117,
+   "earnings_d": 116,
    "tactic": null
   },
   {
@@ -3465,7 +3465,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1254,
-   "earnings_d": 58,
+   "earnings_d": 57,
    "tactic": null
   },
   {
@@ -3864,7 +3864,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0745,
-   "earnings_d": 82,
+   "earnings_d": 81,
    "tactic": null
   },
   {
@@ -3885,7 +3885,7 @@
    "bear_share": 0.625,
    "fresh": false,
    "break_gap": 0.1211,
-   "earnings_d": 78,
+   "earnings_d": 77,
    "tactic": null
   },
   {
