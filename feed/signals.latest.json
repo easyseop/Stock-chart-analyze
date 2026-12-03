@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T07:16:17+09:00",
+ "generated_at": "2026-12-04T07:26:43+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -149,10 +149,10 @@
   }
  ],
  "shelf_debug": {
-  "ok": 12,
-  "watch": 130,
+  "ok": 13,
+  "watch": 129,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 683,
+   "밸류영역 밖(지지대 아님)": 682,
    "추락 중(범위 1%)": 196,
    "매물대 정보 없음": 176,
    "추락 중(범위 0%)": 143,
@@ -565,8 +565,8 @@
    "stage": 3,
    "price": 44.84,
    "entry": 44.84,
-   "stop": 41.5358,
-   "target": 51.4484,
+   "stop": 41.5344,
+   "target": 51.4513,
    "shares_1pct": 30,
    "range_pos": 0.1833,
    "norm": -31.1,
@@ -798,6 +798,25 @@
    "stage": 0,
    "norm": -35.8,
    "range_pos": 0.4672,
+   "b0_reject_reason": "200일선 아래(B1)",
+   "trend_above_200": false,
+   "fresh": false,
+   "tactic": "shadow"
+  },
+  {
+   "id": "LSTR-2026-12-04-b0-shadow",
+   "code": "LSTR",
+   "name": "Landstar System, Inc.",
+   "ccy": "USD",
+   "group": "shelf_shadow_b0",
+   "shadow": true,
+   "orderable": false,
+   "entry": 161.51,
+   "stop": 151.4492,
+   "target": 181.171,
+   "stage": 0,
+   "norm": -37.7,
+   "range_pos": 0.3216,
    "b0_reject_reason": "200일선 아래(B1)",
    "trend_above_200": false,
    "fresh": false,
@@ -1036,6 +1055,46 @@
    "earnings_d": 57,
    "tactic": "watch",
    "trend_above_200": false
+  },
+  {
+   "id": "SITE-2026-12-04-shelf-watch",
+   "code": "SITE",
+   "name": "SiteOne Landscape Supply, Inc.",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 116.36,
+   "entry": 116.36,
+   "stop": 111.0928,
+   "target": 127.0833,
+   "shares_1pct": 0,
+   "range_pos": 0.397,
+   "norm": -4.9,
+   "bear_share": 0.375,
+   "shelf": {
+    "poc": 112.6567,
+    "val": 87.41,
+    "vah": 127.0833,
+    "rr": 2.04,
+    "overhead": 0.372,
+    "reason": "반등 미확인(거래량)",
+    "history_bars": 1992,
+    "profile_pnl_proxy": 0.0102,
+    "runup252": -0.1314,
+    "checks": {
+     "터치": true,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": true
   },
   {
    "id": "031330-2026-12-04-shelf-watch",
@@ -1356,46 +1415,6 @@
    "earnings_d": null,
    "tactic": "watch",
    "trend_above_200": true
-  },
-  {
-   "id": "LSTR-2026-12-04-shelf-watch",
-   "code": "LSTR",
-   "name": "Landstar System, Inc.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 161.51,
-   "entry": 161.51,
-   "stop": 151.4492,
-   "target": 181.171,
-   "shares_1pct": 0,
-   "range_pos": 0.3216,
-   "norm": -37.7,
-   "bear_share": 0.5,
-   "shelf": {
-    "poc": 148.2744,
-    "val": 144.1623,
-    "vah": 181.171,
-    "rr": 1.95,
-    "overhead": 0.545,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1992,
-    "profile_pnl_proxy": -0.0489,
-    "runup252": 0.1627,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
   },
   {
    "id": "SLDB-2026-12-04-shelf-watch",
