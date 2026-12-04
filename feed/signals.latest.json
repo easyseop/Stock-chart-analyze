@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T19:56:26+09:00",
+ "generated_at": "2026-12-04T20:46:50+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -150,16 +150,16 @@
  ],
  "shelf_debug": {
   "ok": 11,
-  "watch": 130,
+  "watch": 131,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 666,
+   "밸류영역 밖(지지대 아님)": 667,
    "추락 중(범위 1%)": 197,
    "매물대 정보 없음": 176,
-   "추락 중(범위 0%)": 144,
-   "추락 중(범위 2%)": 137,
-   "추락 중(범위 5%)": 136,
-   "추락 중(범위 7%)": 126,
-   "추락 중(범위 3%)": 121
+   "추락 중(범위 0%)": 141,
+   "추락 중(범위 2%)": 138,
+   "추락 중(범위 5%)": 131,
+   "추락 중(범위 7%)": 123,
+   "추락 중(범위 3%)": 123
   }
  },
  "signals": [
@@ -489,7 +489,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0934,
-   "earnings_d": null,
+   "earnings_d": 95,
    "tactic": {
     "stop_pct": 10.0,
     "pb_price": null,
@@ -694,6 +694,25 @@
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.2% · 돌파후 진행) — <b>$21.29 눌림 지정가만</b>. 눌리면 손절폭 3.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
+  },
+  {
+   "id": "005830-2026-12-04-b0-shadow",
+   "code": "005830",
+   "name": "DB손해보험",
+   "ccy": "KRW",
+   "group": "shelf_shadow_b0",
+   "shadow": true,
+   "orderable": false,
+   "entry": 164500.0,
+   "stop": 156898.0,
+   "target": 192091.6667,
+   "stage": 0,
+   "norm": 5.7,
+   "range_pos": 0.4822,
+   "b0_reject_reason": "200일선 아래(B1)",
+   "trend_above_200": false,
+   "fresh": false,
+   "tactic": "shadow"
   },
   {
    "id": "PBH-2026-12-04-b0-shadow",
@@ -1225,46 +1244,6 @@
    "trend_above_200": false
   },
   {
-   "id": "ST-2026-12-04-shelf-watch",
-   "code": "ST",
-   "name": "Sensata Technologies Holding plc",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 40.13,
-   "entry": 40.13,
-   "stop": 38.2102,
-   "target": 44.8571,
-   "shares_1pct": 0,
-   "range_pos": 0.397,
-   "norm": -22.6,
-   "bear_share": 0.25,
-   "shelf": {
-    "poc": 42.0046,
-    "val": 33.4471,
-    "vah": 44.8571,
-    "rr": 2.46,
-    "overhead": 0.533,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1992,
-    "profile_pnl_proxy": -0.0245,
-    "runup252": 0.2201,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
    "id": "IVA-2026-12-04-shelf-watch",
    "code": "IVA",
    "name": "Inventiva S.A.",
@@ -1425,6 +1404,46 @@
    "trend_above_200": false
   },
   {
+   "id": "NEU-2026-12-04-shelf-watch",
+   "code": "NEU",
+   "name": "NewMarket Corp",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 714.84,
+   "entry": 714.84,
+   "stop": 690.8902,
+   "target": 805.9469,
+   "shares_1pct": 0,
+   "range_pos": 0.3357,
+   "norm": -41.0,
+   "bear_share": 0.375,
+   "shelf": {
+    "poc": 705.5394,
+    "val": 605.1319,
+    "vah": 805.9469,
+    "rr": 3.8,
+    "overhead": 0.537,
+    "reason": "반등 미확인(거래량)",
+    "history_bars": 1992,
+    "profile_pnl_proxy": -0.0435,
+    "runup252": -0.0551,
+    "checks": {
+     "터치": true,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
    "id": "COHR-2026-12-04-shelf-watch",
    "code": "COHR",
    "name": "Coherent Corp.",
@@ -1460,7 +1479,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": null,
+   "earnings_d": 61,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1474,7 +1493,7 @@
    "stage": 0,
    "price": 23.93,
    "entry": 23.93,
-   "stop": 23.2995,
+   "stop": 23.3044,
    "target": 25.9231,
    "shares_1pct": 0,
    "range_pos": 0.3919,
@@ -1484,7 +1503,7 @@
     "poc": 23.1844,
     "val": 21.2281,
     "vah": 25.9231,
-    "rr": 3.16,
+    "rr": 3.19,
     "overhead": 0.532,
     "reason": "반등 미확인(거래량)",
     "history_bars": 1992,
@@ -1627,7 +1646,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0399,
-   "earnings_d": null,
+   "earnings_d": 74,
    "tactic": null
   },
   {
@@ -1816,7 +1835,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0337,
-   "earnings_d": null,
+   "earnings_d": 76,
    "tactic": null
   },
   {
@@ -1907,7 +1926,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.062,
-   "earnings_d": null,
+   "earnings_d": 83,
    "tactic": null
   },
   {
@@ -2201,7 +2220,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0111,
-   "earnings_d": null,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 5.3,
     "pb_price": null,
@@ -2369,7 +2388,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.021,
-   "earnings_d": null,
+   "earnings_d": 82,
    "tactic": null
   },
   {
@@ -2418,7 +2437,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0066,
-   "earnings_d": null,
+   "earnings_d": 53,
    "tactic": {
     "stop_pct": 8.1,
     "pb_price": 159.0685,
@@ -2446,7 +2465,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0115,
-   "earnings_d": null,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 7.9,
     "pb_price": null,
@@ -2607,7 +2626,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0001,
-   "earnings_d": null,
+   "earnings_d": 97,
    "tactic": null
   },
   {
@@ -2863,21 +2882,21 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 9610.0,
-   "entry": 9610.0,
-   "stop": 9321.7,
-   "target": 10186.6,
+   "price": 9630.0,
+   "entry": 9630.0,
+   "stop": 9341.1,
+   "target": 10207.8,
    "shares_1pct": 346,
-   "range_pos": 0.1128,
+   "range_pos": 0.1206,
    "norm": -3.8,
    "bear_share": 0.25,
    "fresh": true,
-   "break_gap": -0.0118,
+   "break_gap": -0.0097,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 3.0,
     "pb_price": 9483.75,
-    "pb_stop_pct": 1.7,
+    "pb_stop_pct": 1.5,
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
@@ -2999,7 +3018,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0128,
-   "earnings_d": null,
+   "earnings_d": 74,
    "tactic": null
   },
   {
@@ -3038,21 +3057,21 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 18830.0,
-   "entry": 18830.0,
-   "stop": 17903.5204,
-   "target": 20682.9591,
+   "price": 18870.0,
+   "entry": 18870.0,
+   "stop": 17943.5204,
+   "target": 20722.9591,
    "shares_1pct": 107,
-   "range_pos": 0.0563,
+   "range_pos": 0.0599,
    "norm": -9.4,
    "bear_share": 0.375,
    "fresh": true,
-   "break_gap": -0.0121,
+   "break_gap": -0.01,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 4.9,
     "pb_price": 18706.6667,
-    "pb_stop_pct": 4.3,
+    "pb_stop_pct": 4.1,
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.9%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
@@ -3150,24 +3169,24 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 30550.0,
-   "entry": 30550.0,
-   "stop": 28087.7394,
-   "target": 35474.5212,
+   "price": 30450.0,
+   "entry": 30450.0,
+   "stop": 27987.7394,
+   "target": 35374.5212,
    "shares_1pct": 40,
-   "range_pos": 0.0622,
+   "range_pos": 0.0594,
    "norm": -15.1,
    "bear_share": 0.375,
    "fresh": true,
-   "break_gap": -0.0078,
+   "break_gap": -0.011,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 8.1,
     "pb_price": 30068.75,
-    "pb_stop_pct": 6.6,
+    "pb_stop_pct": 6.9,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 8.1%) — <b>30,069원 눌림 지정가만</b>. 눌리면 손절폭 6.6%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 8.1%) — <b>30,069원 눌림 지정가만</b>. 눌리면 손절폭 6.9%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -3300,7 +3319,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0141,
-   "earnings_d": null,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": 9.92,
@@ -3320,15 +3339,15 @@
    "stage": 1,
    "price": 115.92,
    "entry": 115.92,
-   "stop": 107.0782,
-   "target": 133.6036,
+   "stop": 107.0768,
+   "target": 133.6064,
    "shares_1pct": 11,
    "range_pos": 0.1437,
    "norm": -28.3,
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0179,
-   "earnings_d": null,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 7.6,
     "pb_price": null,
@@ -3356,7 +3375,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.01,
-   "earnings_d": null,
+   "earnings_d": 81,
    "tactic": {
     "stop_pct": 6.4,
     "pb_price": null,
@@ -3432,8 +3451,8 @@
    "stage": 1,
    "price": 117.4,
    "entry": 117.4,
-   "stop": 112.8851,
-   "target": 126.4297,
+   "stop": 112.8837,
+   "target": 126.4326,
    "shares_1pct": 22,
    "range_pos": 0.174,
    "norm": -32.1,
@@ -3502,8 +3521,8 @@
    "stage": 1,
    "price": 19.22,
    "entry": 19.22,
-   "stop": 17.7253,
-   "target": 22.2093,
+   "stop": 17.721,
+   "target": 22.2179,
    "shares_1pct": 66,
    "range_pos": 0.1169,
    "norm": -47.2,
@@ -3530,8 +3549,8 @@
    "stage": 1,
    "price": 101.95,
    "entry": 101.95,
-   "stop": 96.0828,
-   "target": 113.6844,
+   "stop": 96.0834,
+   "target": 113.6833,
    "shares_1pct": 17,
    "range_pos": 0.1397,
    "norm": -47.2,
@@ -3558,8 +3577,8 @@
    "stage": 1,
    "price": 3633.6399,
    "entry": 3633.6399,
-   "stop": 3448.4022,
-   "target": 4004.1153,
+   "stop": 3447.9808,
+   "target": 4004.9581,
    "shares_1pct": 0,
    "range_pos": 0.1211,
    "norm": -47.2,
@@ -3986,7 +4005,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.057,
-   "earnings_d": null,
+   "earnings_d": 95,
    "tactic": null
   },
   {
@@ -4259,7 +4278,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.5252,
-   "earnings_d": null,
+   "earnings_d": 76,
    "tactic": null
   },
   {
