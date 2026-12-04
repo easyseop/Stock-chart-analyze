@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T04:47:08.087456+09:00",
+ "generated_at": "2026-12-05T05:07:18.414728+09:00",
  "updated": "2026-12-05",
  "start": 100000000,
  "cash": 17917456,
- "equity": 98599757,
+ "equity": 98598697,
  "ret_pct": -1.4,
  "positions": [
   {
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 236.0399932861328,
+   "price": 235.83999633789062,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1509426,
-   "pl_pct": 43.58,
-   "price_age_min": 0.5
+   "pl_krw": 1505212,
+   "pl_pct": 43.45,
+   "price_age_min": 0.4
   },
   {
    "code": "PEG",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 28,
    "avg": 72.76,
-   "price": 76.31999969482422,
+   "price": 76.30500030517578,
    "stop": 73.27890061035156,
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 131264,
-   "pl_pct": 4.89,
-   "price_age_min": 0.5
+   "pl_krw": 130711,
+   "pl_pct": 4.87,
+   "price_age_min": 0.4
   },
   {
    "code": "323410",
@@ -49,7 +49,7 @@
    "opened": "2026-11-12",
    "pl_krw": 401850,
    "pl_pct": 11.58,
-   "price_age_min": 0.5
+   "price_age_min": 0.4
   },
   {
    "code": "BEPC",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.7400016784668,
+   "price": 34.625,
    "stop": 32.45139938964844,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 718210,
-   "pl_pct": 13.16,
-   "price_age_min": 0.5
+   "pl_krw": 697766,
+   "pl_pct": 12.79,
+   "price_age_min": 0.4
   },
   {
    "code": "WWD",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 366.0400085449219,
+   "price": 364.9750061035156,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 402963,
-   "pl_pct": 13.56,
-   "price_age_min": 0.5
+   "pl_krw": 393146,
+   "pl_pct": 13.23,
+   "price_age_min": 0.4
   },
   {
    "code": "097950",
@@ -94,7 +94,7 @@
    "opened": "2026-11-20",
    "pl_krw": 227900,
    "pl_pct": 2.89,
-   "price_age_min": 0.5
+   "price_age_min": 0.4
   },
   {
    "code": "COLL",
@@ -102,14 +102,14 @@
    "ccy": "USD",
    "q": 204,
    "avg": 25.325,
-   "price": 24.06999969482422,
+   "price": 24.059999465942383,
    "stop": 23.5582,
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -337140,
-   "pl_pct": -4.96,
-   "price_age_min": 0.5
+   "pl_krw": -339826,
+   "pl_pct": -5.0,
+   "price_age_min": 0.4
   },
   {
    "code": "ADC",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 74,
    "avg": 71.41,
-   "price": 72.62999725341797,
+   "price": 72.7249984741211,
    "stop": 68.8512,
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 118885,
-   "pl_pct": 1.71,
-   "price_age_min": 0.5
+   "pl_krw": 128143,
+   "pl_pct": 1.84,
+   "price_age_min": 0.4
   },
   {
    "code": "T",
@@ -132,14 +132,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.989999771118164,
+   "price": 23.014999389648438,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": 8533,
-   "pl_pct": 0.09,
-   "price_age_min": 0.5
+   "pl_krw": 19199,
+   "pl_pct": 0.2,
+   "price_age_min": 0.4
   },
   {
    "code": "WIT",
@@ -154,7 +154,7 @@
    "opened": "2026-12-02",
    "pl_krw": 122191,
    "pl_pct": 0.69,
-   "price_age_min": 0.5
+   "price_age_min": 0.4
   },
   {
    "code": "WDFC",
@@ -162,14 +162,14 @@
    "ccy": "USD",
    "q": 33,
    "avg": 222.775,
-   "price": 232.2449951171875,
+   "price": 232.6300048828125,
    "stop": 210.7758,
    "target": 246.7733,
    "half_done": false,
    "opened": "2026-12-03",
-   "pl_krw": 411529,
-   "pl_pct": 4.25,
-   "price_age_min": 0.5
+   "pl_krw": 428260,
+   "pl_pct": 4.42,
+   "price_age_min": 0.4
   }
  ],
  "pending": [
@@ -2040,7 +2040,7 @@
   },
   {
    "d": "2026-12-05",
-   "v": 98599757
+   "v": 98598697
   }
  ],
  "log": [
