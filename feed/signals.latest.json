@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T08:59:14+09:00",
+ "generated_at": "2026-12-04T09:22:17+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -181,7 +181,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0282,
-   "earnings_d": 76,
+   "earnings_d": 75,
    "tactic": {
     "stop_pct": 6.1,
     "pb_price": null,
@@ -573,7 +573,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0647,
-   "earnings_d": 81,
+   "earnings_d": 80,
    "tactic": {
     "stop_pct": 7.4,
     "pb_price": null,
@@ -972,7 +972,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -1052,7 +1052,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1532,7 +1532,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1575,7 +1575,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0281,
-   "earnings_d": 92,
+   "earnings_d": 91,
    "tactic": null
   },
   {
@@ -1596,7 +1596,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0073,
-   "earnings_d": 69,
+   "earnings_d": 68,
    "tactic": null
   },
   {
@@ -1659,7 +1659,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0333,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": null
   },
   {
@@ -1953,7 +1953,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0063,
-   "earnings_d": 85,
+   "earnings_d": 84,
    "tactic": {
     "stop_pct": 5.8,
     "pb_price": 69.8771,
@@ -2030,7 +2030,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0303,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": null,
@@ -2121,7 +2121,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0284,
-   "earnings_d": 60,
+   "earnings_d": 59,
    "tactic": {
     "stop_pct": 5.9,
     "pb_price": null,
@@ -2373,7 +2373,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0245,
-   "earnings_d": 75,
+   "earnings_d": 74,
    "tactic": null
   },
   {
@@ -2471,7 +2471,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0241,
-   "earnings_d": 116,
+   "earnings_d": 115,
    "tactic": null
   },
   {
@@ -2772,7 +2772,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.013,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 3.3,
     "pb_price": 69.2944,
@@ -2947,7 +2947,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0178,
-   "earnings_d": 68,
+   "earnings_d": 67,
    "tactic": {
     "stop_pct": 3.4,
     "pb_price": 71.0109,
@@ -3227,7 +3227,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0072,
-   "earnings_d": 67,
+   "earnings_d": 66,
    "tactic": {
     "stop_pct": 3.8,
     "pb_price": null,
@@ -3235,34 +3235,6 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
-  },
-  {
-   "id": "ORI-2026-12-04-watch",
-   "code": "ORI",
-   "name": "Old Republic International Corporation",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 39.69,
-   "entry": 39.69,
-   "stop": 38.068,
-   "target": 42.9339,
-   "shares_1pct": 61,
-   "range_pos": 0.3007,
-   "norm": -13.2,
-   "bear_share": 0.125,
-   "fresh": true,
-   "break_gap": -0.0162,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 4.1,
-    "pb_price": 39.073,
-    "pb_stop_pct": 2.6,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 4.1%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    }
   },
   {
@@ -3315,34 +3287,6 @@
    "tactic": null
   },
   {
-   "id": "CRUS-2026-12-04-watch",
-   "code": "CRUS",
-   "name": "Cirrus Logic, Inc.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 115.92,
-   "entry": 115.92,
-   "stop": 107.0782,
-   "target": 133.6036,
-   "shares_1pct": 11,
-   "range_pos": 0.1437,
-   "norm": -18.9,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0179,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.6,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.6% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
-  },
-  {
    "id": "STEP-2026-12-04-watch",
    "code": "STEP",
    "name": "StepStone Group Inc.",
@@ -3383,6 +3327,34 @@
    "break_gap": 0.0028,
    "earnings_d": null,
    "tactic": null
+  },
+  {
+   "id": "ORI-2026-12-04-watch",
+   "code": "ORI",
+   "name": "Old Republic International Corporation",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 39.69,
+   "entry": 39.69,
+   "stop": 38.068,
+   "target": 42.9339,
+   "shares_1pct": 61,
+   "range_pos": 0.3007,
+   "norm": -22.6,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": -0.0162,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 4.1,
+    "pb_price": 39.073,
+    "pb_stop_pct": 2.6,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 4.1%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   }
   },
   {
    "id": "TKR-2026-12-04-watch",
@@ -3431,6 +3403,34 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $9.92 지정가(거기선 손절폭 5.4%)"
+   }
+  },
+  {
+   "id": "CRUS-2026-12-04-watch",
+   "code": "CRUS",
+   "name": "Cirrus Logic, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 115.92,
+   "entry": 115.92,
+   "stop": 107.0782,
+   "target": 133.6036,
+   "shares_1pct": 11,
+   "range_pos": 0.1437,
+   "norm": -28.3,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": -0.0179,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.6,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.6% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
    }
   },
   {
@@ -3507,7 +3507,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0039,
-   "earnings_d": 76,
+   "earnings_d": 75,
    "tactic": {
     "stop_pct": 4.4,
     "pb_price": 17.2875,
@@ -3766,7 +3766,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.2509,
-   "earnings_d": 77,
+   "earnings_d": 76,
    "tactic": null
   },
   {
@@ -3787,7 +3787,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1373,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": null
   },
   {
@@ -3913,7 +3913,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1166,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": null
   },
   {
@@ -3997,7 +3997,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.0753,
-   "earnings_d": 88,
+   "earnings_d": 87,
    "tactic": null
   },
   {
@@ -4291,7 +4291,7 @@
    "bear_share": 0.625,
    "fresh": false,
    "break_gap": 0.2402,
-   "earnings_d": 111,
+   "earnings_d": 110,
    "tactic": null
   },
   {
@@ -4375,7 +4375,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1276,
-   "earnings_d": 81,
+   "earnings_d": 80,
    "tactic": null
   },
   {
