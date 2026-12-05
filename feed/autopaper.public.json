@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T23:59:13.690309+09:00",
- "updated": "2026-12-05",
+ "generated_at": "2026-12-06T00:41:54.806344+09:00",
+ "updated": "2026-12-06",
  "start": 100000000,
  "cash": 17917456,
- "equity": 98643497,
- "ret_pct": -1.36,
+ "equity": 98948900,
+ "ret_pct": -1.05,
  "positions": [
   {
    "code": "CRAI",
@@ -17,9 +17,9 @@
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1491938,
+   "pl_krw": 1498566,
    "pl_pct": 43.07,
-   "price_age_min": 6.6
+   "price_age_min": 4.7
   },
   {
    "code": "PEG",
@@ -32,9 +32,9 @@
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 129051,
+   "pl_krw": 129625,
    "pl_pct": 4.81,
-   "price_age_min": 6.6
+   "price_age_min": 4.7
   },
   {
    "code": "323410",
@@ -49,7 +49,7 @@
    "opened": "2026-11-12",
    "pl_krw": 401850,
    "pl_pct": 11.58,
-   "price_age_min": 6.6
+   "price_age_min": 4.7
   },
   {
    "code": "BEPC",
@@ -62,9 +62,9 @@
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 712877,
+   "pl_krw": 716043,
    "pl_pct": 13.06,
-   "price_age_min": 9.3
+   "price_age_min": 7.8
   },
   {
    "code": "WWD",
@@ -77,9 +77,9 @@
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 400935,
+   "pl_krw": 402716,
    "pl_pct": 13.49,
-   "price_age_min": 9.5
+   "price_age_min": 8.0
   },
   {
    "code": "097950",
@@ -94,7 +94,7 @@
    "opened": "2026-11-20",
    "pl_krw": 227900,
    "pl_pct": 2.89,
-   "price_age_min": 6.6
+   "price_age_min": 4.7
   },
   {
    "code": "COLL",
@@ -107,9 +107,9 @@
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -294158,
+   "pl_krw": -295465,
    "pl_pct": -4.32,
-   "price_age_min": 6.5
+   "price_age_min": 4.7
   },
   {
    "code": "ADC",
@@ -122,9 +122,9 @@
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 134477,
+   "pl_krw": 135074,
    "pl_pct": 1.93,
-   "price_age_min": 6.9
+   "price_age_min": 5.0
   },
   {
    "code": "T",
@@ -137,9 +137,9 @@
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -29866,
+   "pl_krw": -29999,
    "pl_pct": -0.3,
-   "price_age_min": 6.5
+   "price_age_min": 4.7
   },
   {
    "code": "WIT",
@@ -152,9 +152,9 @@
    "target": 2.4231,
    "half_done": false,
    "opened": "2026-12-02",
-   "pl_krw": 122191,
+   "pl_krw": 122734,
    "pl_pct": 0.69,
-   "price_age_min": 6.5
+   "price_age_min": 4.7
   },
   {
    "code": "WDFC",
@@ -167,9 +167,9 @@
    "target": 246.7733,
    "half_done": false,
    "opened": "2026-12-03",
-   "pl_krw": 462155,
+   "pl_krw": 464208,
    "pl_pct": 4.77,
-   "price_age_min": 9.5
+   "price_age_min": 8.0
   }
  ],
  "pending": [
@@ -206,7 +206,7 @@
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
- "fx": 1316.85,
+ "fx": 1322.7,
  "stats": {
   "all": {
    "n": 71,
@@ -2041,6 +2041,10 @@
   {
    "d": "2026-12-05",
    "v": 98643497
+  },
+  {
+   "d": "2026-12-06",
+   "v": 98948900
   }
  ],
  "log": [
