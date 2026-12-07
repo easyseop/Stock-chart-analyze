@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T16:57:51+09:00",
+ "generated_at": "2026-12-07T17:07:46+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -110,16 +110,16 @@
  ],
  "shelf_debug": {
   "ok": 6,
-  "watch": 117,
+  "watch": 116,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 638,
+   "밸류영역 밖(지지대 아님)": 637,
    "추락 중(범위 1%)": 212,
    "추락 중(범위 0%)": 179,
    "매물대 정보 없음": 175,
    "추락 중(범위 2%)": 156,
-   "추락 중(범위 4%)": 144,
-   "추락 중(범위 6%)": 137,
-   "추락 중(범위 3%)": 134
+   "추락 중(범위 4%)": 146,
+   "추락 중(범위 6%)": 138,
+   "추락 중(범위 3%)": 132
   }
  },
  "signals": [
@@ -1026,13 +1026,13 @@
    "group": "shelf_shadow_b2",
    "shadow": true,
    "orderable": false,
-   "entry": 103400.0,
+   "entry": 103200.0,
    "stop": 91140.0,
-   "target": 127920.0,
+   "target": 127320.0,
    "stage": 0,
    "norm": 19.7,
-   "range_pos": 0.2333,
-   "runup252": 0.2941,
+   "range_pos": 0.2314,
+   "runup252": 0.2916,
    "fresh": false,
    "tactic": "shadow"
   },
@@ -2731,21 +2731,21 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 9590.0,
-   "entry": 9590.0,
-   "stop": 9302.3,
-   "target": 10165.4,
-   "shares_1pct": 347,
-   "range_pos": 0.1051,
+   "price": 9570.0,
+   "entry": 9570.0,
+   "stop": 9282.9,
+   "target": 10144.2,
+   "shares_1pct": 348,
+   "range_pos": 0.0973,
    "norm": -3.8,
    "bear_share": 0.25,
    "fresh": true,
-   "break_gap": -0.0127,
+   "break_gap": -0.0147,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 3.0,
     "pb_price": 9483.75,
-    "pb_stop_pct": 1.9,
+    "pb_stop_pct": 2.1,
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
