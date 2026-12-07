@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T06:42:30+09:00",
+ "generated_at": "2026-12-08T07:29:42+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -128,14 +128,14 @@
   "ok": 3,
   "watch": 102,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 633,
+   "밸류영역 밖(지지대 아님)": 634,
    "추락 중(범위 1%)": 219,
    "추락 중(범위 0%)": 181,
    "매물대 정보 없음": 176,
    "추락 중(범위 2%)": 156,
    "추락 중(범위 4%)": 149,
    "추락 중(범위 3%)": 135,
-   "추락 중(범위 6%)": 131
+   "추락 중(범위 6%)": 132
   }
  },
  "signals": [
@@ -1069,46 +1069,6 @@
    "trend_above_200": false
   },
   {
-   "id": "GPGI-2026-12-08-shelf-watch",
-   "code": "GPGI",
-   "name": "GPGI, Inc.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 15.66,
-   "entry": 15.66,
-   "stop": 15.0038,
-   "target": 17.4606,
-   "shares_1pct": 0,
-   "range_pos": 0.3255,
-   "norm": 2.8,
-   "bear_share": 0.375,
-   "shelf": {
-    "poc": 16.791,
-    "val": 11.4344,
-    "vah": 17.4606,
-    "rr": 2.74,
-    "overhead": 0.529,
-    "reason": "반등 미확인(상단마감·거래량)",
-    "history_bars": 1518,
-    "profile_pnl_proxy": -0.0599,
-    "runup252": -0.2372,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": false,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": 94,
-   "tactic": "watch",
-   "trend_above_200": true
-  },
-  {
    "id": "BEPC-2026-12-08-shelf-watch",
    "code": "BEPC",
    "name": "Brookfield Renewable Corporation Brookfiel",
@@ -1259,6 +1219,46 @@
      "회복": true,
      "상단마감": false,
      "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
+   "id": "WD-2026-12-08-shelf-watch",
+   "code": "WD",
+   "name": "Walker & Dunlop, Inc",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 44.33,
+   "entry": 44.33,
+   "stop": 41.1012,
+   "target": 54.0494,
+   "shares_1pct": 0,
+   "range_pos": 0.3687,
+   "norm": -9.0,
+   "bear_share": 0.5,
+   "shelf": {
+    "poc": 40.8981,
+    "val": 36.5144,
+    "vah": 54.0494,
+    "rr": 3.01,
+    "overhead": 0.518,
+    "reason": "반등 미확인(상단마감)",
+    "history_bars": 1994,
+    "profile_pnl_proxy": -0.043,
+    "runup252": -0.2989,
+    "checks": {
+     "터치": true,
+     "회복": true,
+     "상단마감": false,
+     "거래량": true,
      "신저가아님": true
     }
    },
@@ -3152,16 +3152,16 @@
    "group": "watch",
    "entry_kind": "pullback",
    "stage": 3,
-   "price": 78600.0,
+   "price": 81200.0,
    "entry": 68900.0,
-   "stop": 59569.8115,
-   "target": 87560.3769,
+   "stop": 59607.6821,
+   "target": 87484.6357,
    "shares_1pct": 10,
-   "range_pos": 0.094,
+   "range_pos": 0.1192,
    "norm": -2.8,
    "bear_share": 0.25,
    "fresh": false,
-   "break_gap": 0.0515,
+   "break_gap": 0.0959,
    "earnings_d": null,
    "tactic": null
   },
@@ -3322,8 +3322,8 @@
    "stage": 3,
    "price": 89.91,
    "entry": 83.0423,
-   "stop": 74.6165,
-   "target": 99.894,
+   "stop": 74.6094,
+   "target": 99.9083,
    "shares_1pct": 11,
    "range_pos": 0.3509,
    "norm": -29.2,
