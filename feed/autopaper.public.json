@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T23:57:08.609304+09:00",
- "updated": "2026-12-09",
+ "generated_at": "2026-12-10T00:11:41.455083+09:00",
+ "updated": "2026-12-10",
  "start": 100000000,
- "cash": 26983225,
- "equity": 99355236,
- "ret_pct": -0.64,
+ "cash": 14906099,
+ "equity": 99350021,
+ "ret_pct": -0.65,
  "positions": [
   {
    "code": "CRAI",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 238.8300018310547,
+   "price": 238.74000549316406,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1571688,
-   "pl_pct": 45.27,
-   "price_age_min": 0.6
+   "pl_krw": 1568883,
+   "pl_pct": 45.22,
+   "price_age_min": 5.2
   },
   {
    "code": "PEG",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 28,
    "avg": 72.76,
-   "price": 76.12000274658203,
+   "price": 76.01000213623047,
    "stop": 73.27890061035156,
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 124164,
-   "pl_pct": 4.62,
-   "price_age_min": 0.6
+   "pl_krw": 120030,
+   "pl_pct": 4.47,
+   "price_age_min": 5.0
   },
   {
    "code": "323410",
@@ -49,7 +49,7 @@
    "opened": "2026-11-12",
    "pl_krw": 418950,
    "pl_pct": 12.07,
-   "price_age_min": 0.6
+   "price_age_min": 5.0
   },
   {
    "code": "BEPC",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.494998931884766,
+   "price": 34.45000076293945,
    "stop": 32.45139938964844,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 676151,
-   "pl_pct": 12.36,
-   "price_age_min": 0.6
+   "pl_krw": 667749,
+   "pl_pct": 12.21,
+   "price_age_min": 8.0
   },
   {
    "code": "WWD",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 365.2699890136719,
+   "price": 365.3349914550781,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 396743,
-   "pl_pct": 13.32,
-   "price_age_min": 0.6
+   "pl_krw": 397114,
+   "pl_pct": 13.34,
+   "price_age_min": 7.8
   },
   {
    "code": "097950",
@@ -94,7 +94,7 @@
    "opened": "2026-11-20",
    "pl_krw": 173800,
    "pl_pct": 4.31,
-   "price_age_min": 0.6
+   "price_age_min": 5.0
   },
   {
    "code": "COLL",
@@ -102,14 +102,14 @@
    "ccy": "USD",
    "q": 204,
    "avg": 25.325,
-   "price": 24.18000030517578,
+   "price": 24.280000686645508,
    "stop": 23.5582,
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -308272,
-   "pl_pct": -4.52,
-   "price_age_min": 0.6
+   "pl_krw": -281186,
+   "pl_pct": -4.13,
+   "price_age_min": 5.0
   },
   {
    "code": "ADC",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 74,
    "avg": 71.41,
-   "price": 72.04499816894531,
+   "price": 72.0999984741211,
    "stop": 68.8512,
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 62016,
-   "pl_pct": 0.89,
-   "price_age_min": 0.6
+   "pl_krw": 67349,
+   "pl_pct": 0.97,
+   "price_age_min": 6.0
   },
   {
    "code": "T",
@@ -132,14 +132,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.45509910583496,
+   "price": 22.489999771118164,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -220174,
-   "pl_pct": -2.24,
-   "price_age_min": 0.6
+   "pl_krw": -205133,
+   "pl_pct": -2.09,
+   "price_age_min": 5.0
   },
   {
    "code": "WIT",
@@ -152,9 +152,9 @@
    "target": 2.4231,
    "half_done": false,
    "opened": "2026-12-02",
-   "pl_krw": 816410,
+   "pl_krw": 815940,
    "pl_pct": 4.58,
-   "price_age_min": 0.6
+   "price_age_min": 5.0
   },
   {
    "code": "WDFC",
@@ -162,51 +162,38 @@
    "ccy": "USD",
    "q": 17,
    "avg": 222.775,
-   "price": 227.22000122070312,
+   "price": 227.1300048828125,
    "stop": 222.775,
    "target": 246.7733,
    "half_done": true,
    "opened": "2026-12-03",
-   "pl_krw": 99728,
-   "pl_pct": 2.0,
-   "price_age_min": 0.6
-  }
- ],
- "pending": [
+   "pl_krw": 97653,
+   "pl_pct": 1.95,
+   "price_age_min": 7.9
+  },
   {
-   "code": "TU",
-   "name": "Telus Corporation",
+   "code": "AQN",
+   "name": "Algonquin Power & Utilities Corp.",
    "ccy": "USD",
-   "limit": 9.45,
-   "stop": 8.9089,
-   "target": 10.8173,
-   "q": 226,
-   "created": "2026-11-19",
-   "atr": 0.3181,
-   "plan": {
-    "entry": 9.545,
-    "stop": 8.9089,
-    "target": 10.8173,
-    "pb": 9.45,
-    "tactic": "pullback"
-   },
-   "ctx": {
-    "mode": "pullback",
-    "fresh": true,
-    "stage": 3,
-    "rp": 28,
-    "rec": 4,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권28% · 체크4/6 · 손절폭6.7%"
-   },
-   "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권28% · 체크4/6 · 손절폭6.7%"
+   "q": 1591,
+   "avg": 5.755,
+   "price": 5.755000114440918,
+   "stop": 5.5522,
+   "target": 6.1606,
+   "half_done": false,
+   "opened": "2026-12-10",
+   "pl_krw": 0,
+   "pl_pct": 0.0,
+   "price_age_min": 7.9
   }
  ],
+ "pending": [],
  "trades": 71,
  "win_trades": 35,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
- "fx": 1319.77,
+ "fx": 1319.01,
  "stats": {
   "all": {
    "n": 71,
@@ -2057,9 +2044,37 @@
   {
    "d": "2026-12-09",
    "v": 99355236
+  },
+  {
+   "d": "2026-12-10",
+   "v": 99350021
   }
  ],
  "log": [
+  {
+   "d": "2026-12-10",
+   "type": "buy",
+   "code": "AQN",
+   "name": "Algonquin Power & Utilities Corp.",
+   "q": 1591,
+   "price": 5.755,
+   "ccy": "USD",
+   "amt": 12077126,
+   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭3.5%",
+   "stop": 5.5522,
+   "target": 6.1606
+  },
+  {
+   "d": "2026-12-10",
+   "type": "cancel",
+   "code": "TU",
+   "name": "Telus Corporation",
+   "q": 0,
+   "price": 10.05,
+   "ccy": "USD",
+   "amt": 0,
+   "note": "지정가 만료 — 눌림 안 옴(놓침≠손실)"
+  },
   {
    "d": "2026-12-09",
    "type": "sell",
@@ -2685,34 +2700,8 @@
    "pl": -797634,
    "pl_pct": -9.5,
    "r": -0.3
-  },
-  {
-   "d": "2026-11-03",
-   "type": "sell",
-   "code": "HLI",
-   "name": "Houlihan Lokey, Inc.",
-   "q": 20,
-   "price": 146.235,
-   "ccy": "USD",
-   "amt": 3926147,
-   "note": "+1R 절반 익절",
-   "pl": 239091,
-   "pl_pct": 6.5
-  },
-  {
-   "d": "2026-11-03",
-   "type": "sell",
-   "code": "ALC",
-   "name": "Alcon Inc.",
-   "q": 26,
-   "price": 74.025,
-   "ccy": "USD",
-   "amt": 2583670,
-   "note": "+1R 절반 익절",
-   "pl": 95808,
-   "pl_pct": 3.9
   }
  ],
- "lane": "fast",
+ "lane": "bulk",
  "data_stale": []
 }
