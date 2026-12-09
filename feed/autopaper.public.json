@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T10:14:36.811129+09:00",
+ "generated_at": "2026-12-09T10:25:46.360884+09:00",
  "updated": "2026-12-09",
  "start": 100000000,
- "cash": 22894525,
- "equity": 99428310,
- "ret_pct": -0.57,
+ "cash": 26983225,
+ "equity": 99449660,
+ "ret_pct": -0.55,
  "positions": [
   {
    "code": "CRAI",
@@ -19,7 +19,7 @@
    "opened": "2026-10-01",
    "pl_krw": 1521431,
    "pl_pct": 43.83,
-   "price_age_min": 69.3
+   "price_age_min": 5.1
   },
   {
    "code": "PEG",
@@ -34,7 +34,7 @@
    "opened": "2026-11-05",
    "pl_krw": 118251,
    "pl_pct": 4.4,
-   "price_age_min": 68.9
+   "price_age_min": 4.7
   },
   {
    "code": "323410",
@@ -42,14 +42,14 @@
    "ccy": "KRW",
    "q": 171,
    "avg": 20300.0,
-   "price": 22500.0,
+   "price": 22650.0,
    "stop": 21526.1689,
    "target": 22731.7747,
    "half_done": true,
    "opened": "2026-11-12",
-   "pl_krw": 376200,
-   "pl_pct": 10.84,
-   "price_age_min": 7.8
+   "pl_krw": 401850,
+   "pl_pct": 11.58,
+   "price_age_min": 4.7
   },
   {
    "code": "BEPC",
@@ -64,7 +64,7 @@
    "opened": "2026-11-13",
    "pl_krw": 593302,
    "pl_pct": 10.85,
-   "price_age_min": 71.5
+   "price_age_min": 7.3
   },
   {
    "code": "WWD",
@@ -79,22 +79,22 @@
    "opened": "2026-11-16",
    "pl_krw": 338448,
    "pl_pct": 11.37,
-   "price_age_min": 71.5
+   "price_age_min": 7.3
   },
   {
    "code": "097950",
    "name": "CJ제일제당",
    "ccy": "KRW",
-   "q": 43,
+   "q": 22,
    "avg": 183200.0,
-   "price": 194800.0,
-   "stop": 172500.5864,
+   "price": 194700.0,
+   "stop": 183200.0,
    "target": 204598.8272,
-   "half_done": false,
+   "half_done": true,
    "opened": "2026-11-20",
-   "pl_krw": 498800,
-   "pl_pct": 6.33,
-   "price_age_min": 7.4
+   "pl_krw": 253000,
+   "pl_pct": 6.28,
+   "price_age_min": 4.7
   },
   {
    "code": "COLL",
@@ -109,7 +109,7 @@
    "opened": "2026-11-21",
    "pl_krw": -316349,
    "pl_pct": -4.64,
-   "price_age_min": 69.6
+   "price_age_min": 5.5
   },
   {
    "code": "ADC",
@@ -124,7 +124,7 @@
    "opened": "2026-11-21",
    "pl_krw": 99616,
    "pl_pct": 1.43,
-   "price_age_min": 69.8
+   "price_age_min": 5.6
   },
   {
    "code": "T",
@@ -139,7 +139,7 @@
    "opened": "2026-11-27",
    "pl_krw": -34209,
    "pl_pct": -0.35,
-   "price_age_min": 68.9
+   "price_age_min": 4.7
   },
   {
    "code": "WIT",
@@ -154,7 +154,7 @@
    "opened": "2026-12-02",
    "pl_krw": 775589,
    "pl_pct": 4.35,
-   "price_age_min": 68.9
+   "price_age_min": 4.7
   },
   {
    "code": "WDFC",
@@ -169,7 +169,7 @@
    "opened": "2026-12-03",
    "pl_krw": 154697,
    "pl_pct": 3.1,
-   "price_age_min": 71.5
+   "price_age_min": 7.4
   }
  ],
  "pending": [
@@ -2056,10 +2056,23 @@
   },
   {
    "d": "2026-12-09",
-   "v": 99428310
+   "v": 99449660
   }
  ],
  "log": [
+  {
+   "d": "2026-12-09",
+   "type": "sell",
+   "code": "097950",
+   "name": "CJ제일제당",
+   "q": 21,
+   "price": 194700.0,
+   "ccy": "KRW",
+   "amt": 4088700,
+   "note": "+1R 절반 익절",
+   "pl": 241500,
+   "pl_pct": 6.3
+  },
   {
    "d": "2026-12-07",
    "type": "sell",
@@ -2698,20 +2711,6 @@
    "note": "+1R 절반 익절",
    "pl": 95808,
    "pl_pct": 3.9
-  },
-  {
-   "d": "2026-10-31",
-   "type": "sell",
-   "code": "CHKP",
-   "name": "Check Point Software Technologies Ltd.",
-   "q": 20,
-   "price": 148.39,
-   "ccy": "USD",
-   "amt": 3958838,
-   "note": "트레일 스탑",
-   "pl": 264252,
-   "pl_pct": 7.2,
-   "r": 1.21
   }
  ],
  "lane": "bulk",
