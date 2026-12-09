@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T06:57:01+09:00",
+ "generated_at": "2026-12-10T07:41:46+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -101,8 +101,8 @@
   }
  ],
  "shelf_debug": {
-  "ok": 4,
-  "watch": 94,
+  "ok": 5,
+  "watch": 93,
   "reasons": {
    "밸류영역 밖(지지대 아님)": 615,
    "추락 중(범위 1%)": 282,
@@ -153,8 +153,8 @@
    "stage": 4,
    "price": 28.66,
    "entry": 28.66,
-   "stop": 26.3688,
-   "target": 33.2424,
+   "stop": 26.3702,
+   "target": 33.2396,
    "shares_1pct": 43,
    "range_pos": 0.1845,
    "norm": -17.0,
@@ -770,6 +770,25 @@
    "tactic": "shadow"
   },
   {
+   "id": "SGHC-2026-12-10-b0-shadow",
+   "code": "SGHC",
+   "name": "Super Group (SGHC) Limited",
+   "ccy": "USD",
+   "group": "shelf_shadow_b0",
+   "shadow": true,
+   "orderable": false,
+   "entry": 11.63,
+   "stop": 11.2308,
+   "target": 13.5475,
+   "stage": 0,
+   "norm": -28.3,
+   "range_pos": 0.4284,
+   "b0_reject_reason": "200일선 아래(B1)",
+   "trend_above_200": false,
+   "fresh": false,
+   "tactic": "shadow"
+  },
+  {
    "id": "323410-2026-12-10-shelf-watch",
    "code": "323410",
    "name": "카카오뱅크",
@@ -1170,46 +1189,6 @@
    "trend_above_200": false
   },
   {
-   "id": "SGHC-2026-12-10-shelf-watch",
-   "code": "SGHC",
-   "name": "Super Group (SGHC) Limited",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 11.63,
-   "entry": 11.63,
-   "stop": 11.2308,
-   "target": 13.5475,
-   "shares_1pct": 0,
-   "range_pos": 0.4284,
-   "norm": -28.3,
-   "bear_share": 0.375,
-   "shelf": {
-    "poc": 11.0808,
-    "val": 10.1558,
-    "vah": 13.5475,
-    "rr": 4.8,
-    "overhead": 0.546,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1518,
-    "profile_pnl_proxy": -0.033,
-    "runup252": 0.0265,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
    "id": "BX-2026-12-10-shelf-watch",
    "code": "BX",
    "name": "Blackstone Inc.",
@@ -1406,6 +1385,46 @@
    "fresh": false,
    "break_gap": null,
    "earnings_d": 54,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
+   "id": "NTNX-2026-12-10-shelf-watch",
+   "code": "NTNX",
+   "name": "Nutanix, Inc.",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 47.65,
+   "entry": 47.65,
+   "stop": 45.0261,
+   "target": 54.1206,
+   "shares_1pct": 0,
+   "range_pos": 0.325,
+   "norm": -60.7,
+   "bear_share": 0.5,
+   "shelf": {
+    "poc": 40.1306,
+    "val": 38.3819,
+    "vah": 54.1206,
+    "rr": 2.47,
+    "overhead": 0.485,
+    "reason": "반등 미확인(터치·거래량)",
+    "history_bars": 1996,
+    "profile_pnl_proxy": -0.0471,
+    "runup252": 0.0089,
+    "checks": {
+     "터치": false,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2182,8 +2201,8 @@
    "stage": 1,
    "price": 72.81,
    "entry": 73.82,
-   "stop": 71.3934,
-   "target": 78.6733,
+   "stop": 71.3912,
+   "target": 78.6776,
    "shares_1pct": 41,
    "range_pos": 0.4775,
    "norm": 2.5,
