@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T01:56:16.663477+09:00",
+ "generated_at": "2026-12-11T02:16:14.238726+09:00",
  "updated": "2026-12-11",
  "start": 100000000,
  "cash": 14906099,
- "equity": 98508376,
- "ret_pct": -1.49,
+ "equity": 98452905,
+ "ret_pct": -1.55,
  "positions": [
   {
    "code": "CRAI",
@@ -12,13 +12,13 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 233.2100067138672,
+   "price": 234.25,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1458497,
-   "pl_pct": 41.86,
+   "pl_krw": 1480541,
+   "pl_pct": 42.49,
    "price_age_min": 0.5
   },
   {
@@ -27,13 +27,13 @@
    "ccy": "USD",
    "q": 28,
    "avg": 72.76,
-   "price": 74.09500122070312,
+   "price": 73.94000244140625,
    "stop": 73.27890061035156,
    "target": 78.0347,
    "half_done": true,
    "opened": "2026-11-05",
-   "pl_krw": 49519,
-   "pl_pct": 1.83,
+   "pl_krw": 43770,
+   "pl_pct": 1.62,
    "price_age_min": 0.5
   },
   {
@@ -57,13 +57,13 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.25,
+   "price": 34.11000061035156,
    "stop": 32.45139938964844,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 634886,
-   "pl_pct": 11.56,
+   "pl_krw": 609849,
+   "pl_pct": 11.11,
    "price_age_min": 0.5
   },
   {
@@ -72,13 +72,13 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 356.5849914550781,
+   "price": 354.9110107421875,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 317701,
-   "pl_pct": 10.63,
+   "pl_krw": 302178,
+   "pl_pct": 10.11,
    "price_age_min": 0.5
   },
   {
@@ -102,13 +102,13 @@
    "ccy": "USD",
    "q": 204,
    "avg": 25.325,
-   "price": 24.299999237060547,
+   "price": 24.295000076293945,
    "stop": 23.5582,
    "target": 28.8587,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": -277005,
-   "pl_pct": -4.05,
+   "pl_krw": -278356,
+   "pl_pct": -4.07,
    "price_age_min": 0.5
   },
   {
@@ -117,13 +117,13 @@
    "ccy": "USD",
    "q": 74,
    "avg": 71.41,
-   "price": 72.62999725341797,
+   "price": 72.54000091552734,
    "stop": 68.8512,
    "target": 76.5276,
    "half_done": false,
    "opened": "2026-11-21",
-   "pl_krw": 119598,
-   "pl_pct": 1.71,
+   "pl_krw": 110776,
+   "pl_pct": 1.58,
    "price_age_min": 0.5
   },
   {
@@ -132,13 +132,13 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.264999389648438,
+   "price": 22.25,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -302600,
-   "pl_pct": -3.07,
+   "pl_krw": -309038,
+   "pl_pct": -3.13,
    "price_age_min": 0.5
   },
   {
@@ -162,14 +162,14 @@
    "ccy": "USD",
    "q": 17,
    "avg": 222.775,
-   "price": 228.30999755859375,
+   "price": 228.1300048828125,
    "stop": 222.775,
    "target": 246.7733,
    "half_done": true,
    "opened": "2026-12-03",
-   "pl_krw": 124652,
-   "pl_pct": 2.48,
-   "price_age_min": 0.4
+   "pl_krw": 120599,
+   "pl_pct": 2.4,
+   "price_age_min": 0.5
   },
   {
    "code": "AQN",
@@ -177,14 +177,14 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.760000228881836,
+   "price": 5.755000114440918,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": 10539,
-   "pl_pct": 0.09,
-   "price_age_min": 0.4
+   "pl_krw": 0,
+   "pl_pct": 0.0,
+   "price_age_min": 0.5
   }
  ],
  "pending": [],
@@ -2051,7 +2051,7 @@
   },
   {
    "d": "2026-12-11",
-   "v": 98508376
+   "v": 98452905
   }
  ],
  "log": [
