@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T20:34:19+09:00",
+ "generated_at": "2026-12-10T21:14:21+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -124,6 +124,34 @@
  },
  "signals": [
   {
+   "id": "111770-2026-12-10-now",
+   "code": "111770",
+   "name": "영원무역",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 4,
+   "price": 72800.0,
+   "entry": 72800.0,
+   "stop": 66843.0576,
+   "target": 84713.8847,
+   "shares_1pct": 16,
+   "range_pos": 0.185,
+   "norm": 1.9,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": 0.039,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 8.2,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 8.2%) — 받칠 지지에 눌릴 때까지 대기"
+   }
+  },
+  {
    "id": "WSO-2026-12-10-now",
    "code": "WSO",
    "name": "Watsco, Inc.",
@@ -233,34 +261,6 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
-  },
-  {
-   "id": "111770-2026-12-10-now",
-   "code": "111770",
-   "name": "영원무역",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 72800.0,
-   "entry": 72800.0,
-   "stop": 66843.0576,
-   "target": 84713.8847,
-   "shares_1pct": 16,
-   "range_pos": 0.185,
-   "norm": -0.0,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": 0.039,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 8.2,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 8.2%) — 받칠 지지에 눌릴 때까지 대기"
    }
   },
   {
@@ -1074,7 +1074,7 @@
     "val": 18262.5,
     "vah": 20845.8333,
     "rr": 2.35,
-    "overhead": 0.433,
+    "overhead": 0.434,
     "reason": "반등 미확인(상단마감)",
     "history_bars": 1947,
     "profile_pnl_proxy": -0.0115,
@@ -4286,8 +4286,8 @@
    "stage": 3,
    "price": 459500.0,
    "entry": 459500.0,
-   "stop": 414433.8051,
-   "target": 549632.3898,
+   "stop": 414219.5194,
+   "target": 550060.9612,
    "shares_1pct": 2,
    "range_pos": 0.3639,
    "norm": -5.7,
@@ -4370,8 +4370,8 @@
    "stage": 3,
    "price": 156400.0,
    "entry": 155178.6333,
-   "stop": 135583.3258,
-   "target": 194369.2484,
+   "stop": 135640.4687,
+   "target": 194254.9627,
    "shares_1pct": 5,
    "range_pos": 0.2227,
    "norm": -9.8,
