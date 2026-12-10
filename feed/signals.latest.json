@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T23:29:31+09:00",
+ "generated_at": "2026-12-10T23:37:52+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -124,34 +124,6 @@
  },
  "signals": [
   {
-   "id": "111770-2026-12-10-now",
-   "code": "111770",
-   "name": "영원무역",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 4,
-   "price": 72800.0,
-   "entry": 72800.0,
-   "stop": 66843.0576,
-   "target": 84713.8847,
-   "shares_1pct": 16,
-   "range_pos": 0.185,
-   "norm": 1.9,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": 0.039,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 8.2,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 8.2%) — 받칠 지지에 눌릴 때까지 대기"
-   }
-  },
-  {
    "id": "WSO-2026-12-10-now",
    "code": "WSO",
    "name": "Watsco, Inc.",
@@ -261,6 +233,34 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   }
+  },
+  {
+   "id": "111770-2026-12-10-now",
+   "code": "111770",
+   "name": "영원무역",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 72800.0,
+   "entry": 72800.0,
+   "stop": 66843.0576,
+   "target": 84713.8847,
+   "shares_1pct": 16,
+   "range_pos": 0.185,
+   "norm": -0.0,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": 0.039,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 8.2,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 8.2%) — 받칠 지지에 눌릴 때까지 대기"
    }
   },
   {
@@ -1597,7 +1597,7 @@
     "overhead": 0.536,
     "reason": "반등 미확인(터치)",
     "history_bars": 1947,
-    "profile_pnl_proxy": -0.1845,
+    "profile_pnl_proxy": -0.1846,
     "runup252": 1.1864,
     "checks": {
      "터치": false,
@@ -3378,34 +3378,6 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.7%) — 받칠 지지에 눌릴 때까지 대기"
-   }
-  },
-  {
-   "id": "082920-2026-12-10-watch",
-   "code": "082920",
-   "name": "비츠로셀",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 22100.0,
-   "entry": 22100.0,
-   "stop": 19103.946,
-   "target": 28092.108,
-   "shares_1pct": 33,
-   "range_pos": 0.1291,
-   "norm": -24.5,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0053,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 13.6,
-    "pb_price": 19107.5,
-    "pb_stop_pct": 0.0,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 13.6% · 단기 이격) — <b>19,108원 눌림 지정가만</b>. 눌리면 손절폭 0.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
