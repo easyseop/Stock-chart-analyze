@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T01:29:22.921074+09:00",
+ "generated_at": "2026-12-12T01:46:29.588554+09:00",
  "updated": "2026-12-12",
  "start": 100000000,
- "cash": 20721247,
- "equity": 98675653,
- "ret_pct": -1.32,
+ "cash": 20793088,
+ "equity": 98862769,
+ "ret_pct": -1.14,
  "positions": [
   {
    "code": "CRAI",
@@ -12,29 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 236.59500122070312,
+   "price": 234.3699951171875,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1531654,
-   "pl_pct": 43.91,
-   "price_age_min": 8.2
-  },
-  {
-   "code": "PEG",
-   "name": "Public Service Enterprise Group Incorporat",
-   "ccy": "USD",
-   "q": 28,
-   "avg": 72.76,
-   "price": 73.24009704589844,
-   "stop": 73.27890061035156,
-   "target": 78.0347,
-   "half_done": true,
-   "opened": "2026-11-05",
-   "pl_krw": 17825,
-   "pl_pct": 0.66,
-   "price_age_min": 7.0
+   "pl_krw": 1484450,
+   "pl_pct": 42.56,
+   "price_age_min": 0.4
   },
   {
    "code": "323410",
@@ -49,7 +34,7 @@
    "opened": "2026-11-12",
    "pl_krw": 282150,
    "pl_pct": 8.13,
-   "price_age_min": 7.0
+   "price_age_min": 0.4
   },
   {
    "code": "BEPC",
@@ -57,14 +42,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.05500030517578,
+   "price": 34.130001068115234,
    "stop": 32.45139938964844,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 600565,
-   "pl_pct": 10.93,
-   "price_age_min": 6.9
+   "pl_krw": 613991,
+   "pl_pct": 11.17,
+   "price_age_min": 0.4
   },
   {
    "code": "WWD",
@@ -72,14 +57,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 365.45001220703125,
+   "price": 367.32000732421875,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 400277,
-   "pl_pct": 13.38,
-   "price_age_min": 8.8
+   "pl_krw": 417634,
+   "pl_pct": 13.96,
+   "price_age_min": 0.4
   },
   {
    "code": "097950",
@@ -94,7 +79,7 @@
    "opened": "2026-11-20",
    "pl_krw": 114400,
    "pl_pct": 2.84,
-   "price_age_min": 6.9
+   "price_age_min": 0.4
   },
   {
    "code": "T",
@@ -102,14 +87,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.7450008392334,
+   "price": 22.7833309173584,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -96663,
-   "pl_pct": -0.98,
-   "price_age_min": 6.9
+   "pl_krw": -80196,
+   "pl_pct": -0.81,
+   "price_age_min": 0.4
   },
   {
    "code": "WIT",
@@ -117,14 +102,14 @@
    "ccy": "USD",
    "q": 6186,
    "avg": 2.185,
-   "price": 2.1700000762939453,
+   "price": 2.190000057220459,
    "stop": 2.066,
    "target": 2.4231,
    "half_done": false,
    "opened": "2026-12-02",
-   "pl_krw": -123036,
-   "pl_pct": -0.69,
-   "price_age_min": 6.9
+   "pl_krw": 41013,
+   "pl_pct": 0.23,
+   "price_age_min": 0.4
   },
   {
    "code": "WDFC",
@@ -132,14 +117,14 @@
    "ccy": "USD",
    "q": 17,
    "avg": 222.775,
-   "price": 226.85000610351562,
+   "price": 227.64500427246094,
    "stop": 222.775,
    "target": 246.7733,
    "half_done": true,
    "opened": "2026-12-03",
-   "pl_krw": 91857,
-   "pl_pct": 1.83,
-   "price_age_min": 10.0
+   "pl_krw": 109777,
+   "pl_pct": 2.19,
+   "price_age_min": 0.4
   },
   {
    "code": "AQN",
@@ -154,7 +139,7 @@
    "opened": "2026-12-10",
    "pl_krw": 42193,
    "pl_pct": 0.35,
-   "price_age_min": 6.9
+   "price_age_min": 0.4
   },
   {
    "code": "GOLF",
@@ -162,14 +147,29 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 85.77999877929688,
+   "price": 85.8949966430664,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": 126232,
-   "pl_pct": 1.61,
-   "price_age_min": 9.4
+   "pl_krw": 136906,
+   "pl_pct": 1.75,
+   "price_age_min": 0.4
+  },
+  {
+   "code": "VTOL",
+   "name": "Bristow Group, Inc.",
+   "ccy": "USD",
+   "q": 49,
+   "avg": 40.66,
+   "price": 40.65999984741211,
+   "stop": 37.4295,
+   "target": 47.1211,
+   "half_done": false,
+   "opened": "2026-12-12",
+   "pl_krw": 0,
+   "pl_pct": -0.0,
+   "price_age_min": 0.4
   }
  ],
  "pending": [
@@ -201,25 +201,25 @@
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭6.2%"
   }
  ],
- "trades": 73,
- "win_trades": 36,
+ "trades": 74,
+ "win_trades": 37,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
  "fx": 1325.97,
  "stats": {
   "all": {
-   "n": 73,
-   "win": 36,
-   "win_rate": 49,
-   "avg_r": -0.03
+   "n": 74,
+   "win": 37,
+   "win_rate": 50,
+   "avg_r": -0.02
   },
   "by_mode": {
    "full": {
-    "n": 41,
-    "win": 20,
-    "win_rate": 49,
-    "avg_r": -0.01
+    "n": 42,
+    "win": 21,
+    "win_rate": 50,
+    "avg_r": 0.0
    },
    "half": {
     "n": 22,
@@ -235,10 +235,10 @@
    }
   },
   "fresh": {
-   "n": 71,
-   "win": 35,
-   "win_rate": 49,
-   "avg_r": -0.03
+   "n": 72,
+   "win": 36,
+   "win_rate": 50,
+   "avg_r": -0.02
   },
   "stale": {
    "n": 2,
@@ -248,10 +248,10 @@
   },
   "by_stage": {
    "3": {
-    "n": 71,
-    "win": 35,
-    "win_rate": 49,
-    "avg_r": -0.02
+    "n": 72,
+    "win": 36,
+    "win_rate": 50,
+    "avg_r": -0.01
    },
    "4": {
     "n": 2,
@@ -268,16 +268,58 @@
     "avg_r": -0.33
    },
    "USD": {
-    "n": 60,
-    "win": 32,
-    "win_rate": 53,
+    "n": 61,
+    "win": 33,
+    "win_rate": 54,
     "avg_r": 0.04
    }
   },
-  "slip_entry_pct": -0.36,
+  "slip_entry_pct": -0.35,
   "slip_stop_pct": -0.75
  },
  "closed": [
+  {
+   "code": "PEG",
+   "name": "Public Service Enterprise Group Incorporat",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 31,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권31% · 체크4/6 · 손절폭3.6%"
+   },
+   "plan": {
+    "entry": 72.76,
+    "stop": 70.1226,
+    "target": 78.0347,
+    "pb": 71.5365,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 72.76,
+    "q": 55
+   },
+   "exits": [
+    {
+     "d": "2026-11-14",
+     "q": 27,
+     "price": 75.47,
+     "note": "+1R 절반 익절"
+    },
+    {
+     "d": "2026-12-12",
+     "q": 28,
+     "price": 73.09,
+     "note": "트레일 스탑"
+    }
+   ],
+   "opened": "2026-11-05",
+   "closed": "2026-12-12",
+   "pl": 109978,
+   "r": 0.57
+  },
   {
    "code": "ADC",
    "name": "Agree Realty Corporation",
@@ -1387,42 +1429,6 @@
    "closed": "2026-10-12",
    "pl": -262257,
    "r": -0.33
-  },
-  {
-   "code": "017800",
-   "name": "현대엘리베이터",
-   "ccy": "KRW",
-   "ctx": {
-    "mode": "full",
-    "fresh": true,
-    "stage": 3,
-    "rp": 22,
-    "rec": 5,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권22% · 체크5/6 · 손절폭4.6%"
-   },
-   "plan": {
-    "entry": 73300.0,
-    "stop": 69956.0404,
-    "target": 79987.9193,
-    "pb": 71900.0,
-    "tactic": "full"
-   },
-   "fill": {
-    "avg": 73300.0,
-    "q": 283
-   },
-   "exits": [
-    {
-     "d": "2026-10-09",
-     "q": 283,
-     "price": 69900.0,
-     "note": "손절"
-    }
-   ],
-   "opened": "2026-10-07",
-   "closed": "2026-10-09",
-   "pl": -962200,
-   "r": -1.02
   }
  ],
  "hist": [
@@ -2068,10 +2074,37 @@
   },
   {
    "d": "2026-12-12",
-   "v": 98675653
+   "v": 98862769
   }
  ],
  "log": [
+  {
+   "d": "2026-12-12",
+   "type": "buy",
+   "code": "VTOL",
+   "name": "Bristow Group, Inc.",
+   "q": 49,
+   "price": 40.66,
+   "ccy": "USD",
+   "amt": 2641783,
+   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권34% · 체크4/6 · 손절폭7.9%",
+   "stop": 37.4295,
+   "target": 47.1211
+  },
+  {
+   "d": "2026-12-12",
+   "type": "sell",
+   "code": "PEG",
+   "name": "Public Service Enterprise Group Incorporat",
+   "q": 28,
+   "price": 73.09,
+   "ccy": "USD",
+   "amt": 2713624,
+   "note": "트레일 스탑",
+   "pl": 12252,
+   "pl_pct": 0.5,
+   "r": 0.57
+  },
   {
    "d": "2026-12-12",
    "type": "buy",
@@ -2695,34 +2728,8 @@
    "note": "+1R 절반 익절",
    "pl": 901207,
    "pl_pct": 9.4
-  },
-  {
-   "d": "2026-11-06",
-   "type": "sell",
-   "code": "TM",
-   "name": "Toyota Motor Corporation",
-   "q": 25,
-   "price": 220.99,
-   "ccy": "USD",
-   "amt": 7452225,
-   "note": "+1R 절반 익절",
-   "pl": 807305,
-   "pl_pct": 12.1
-  },
-  {
-   "d": "2026-11-05",
-   "type": "buy",
-   "code": "PEG",
-   "name": "Public Service Enterprise Group Incorporat",
-   "q": 55,
-   "price": 72.76,
-   "ccy": "USD",
-   "amt": 5359931,
-   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권31% · 체크4/6 · 손절폭3.6%",
-   "stop": 70.1226,
-   "target": 78.0347
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
