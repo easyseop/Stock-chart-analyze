@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T08:56:28+09:00",
+ "generated_at": "2026-12-11T09:20:12+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -166,16 +166,16 @@
  ],
  "shelf_debug": {
   "ok": 5,
-  "watch": 74,
+  "watch": 75,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 622,
+   "밸류영역 밖(지지대 아님)": 623,
    "추락 중(범위 1%)": 219,
    "추락 중(범위 0%)": 199,
-   "추락 중(범위 2%)": 195,
+   "추락 중(범위 2%)": 196,
    "매물대 정보 없음": 174,
    "추락 중(범위 3%)": 169,
    "추락 중(범위 4%)": 150,
-   "추락 중(범위 7%)": 129
+   "추락 중(범위 7%)": 128
   }
  },
  "signals": [
@@ -197,7 +197,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0121,
-   "earnings_d": 85,
+   "earnings_d": 84,
    "tactic": {
     "stop_pct": 3.6,
     "pb_price": null,
@@ -281,7 +281,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0157,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 5.6,
     "pb_price": null,
@@ -477,7 +477,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0083,
-   "earnings_d": 69,
+   "earnings_d": 68,
    "tactic": {
     "stop_pct": 4.1,
     "pb_price": null,
@@ -501,11 +501,11 @@
    "target": 123.8297,
    "shares_1pct": 8,
    "range_pos": 0.1477,
-   "norm": -18.9,
-   "bear_share": 0.25,
+   "norm": -28.3,
+   "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0187,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 11.2,
     "pb_price": 100.2184,
@@ -561,7 +561,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0494,
-   "earnings_d": 70,
+   "earnings_d": 69,
    "tactic": {
     "stop_pct": 8.8,
     "pb_price": 19.66,
@@ -645,7 +645,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1052,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": {
     "stop_pct": 5.6,
     "pb_price": 31.7988,
@@ -673,7 +673,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1281,
-   "earnings_d": 81,
+   "earnings_d": 80,
    "tactic": {
     "stop_pct": 11.1,
     "pb_price": null,
@@ -869,7 +869,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1199,
-   "earnings_d": 74,
+   "earnings_d": 73,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": null,
@@ -897,7 +897,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0619,
-   "earnings_d": 47,
+   "earnings_d": 46,
    "tactic": {
     "stop_pct": 7.7,
     "pb_price": 158.5356,
@@ -1119,7 +1119,7 @@
     "overhead": 0.418,
     "reason": "반등 미확인(상단마감)",
     "history_bars": 1947,
-    "profile_pnl_proxy": 0.0096,
+    "profile_pnl_proxy": 0.0098,
     "runup252": 0.8238,
     "checks": {
      "터치": true,
@@ -1171,7 +1171,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 91,
+   "earnings_d": 90,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -1239,7 +1239,7 @@
     "overhead": 0.462,
     "reason": "반등 미확인(터치)",
     "history_bars": 1947,
-    "profile_pnl_proxy": 0.003,
+    "profile_pnl_proxy": 0.0031,
     "runup252": 0.1315,
     "checks": {
      "터치": false,
@@ -1371,7 +1371,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 97,
+   "earnings_d": 96,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -1411,7 +1411,47 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 83,
+   "earnings_d": 82,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
+   "id": "319400-2026-12-11-shelf-watch",
+   "code": "319400",
+   "name": "현대무벡스",
+   "ccy": "KRW",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 19820.0,
+   "entry": 19820.0,
+   "stop": 17787.0,
+   "target": 29066.6667,
+   "shares_1pct": 0,
+   "range_pos": 0.2534,
+   "norm": -13.1,
+   "bear_share": 0.375,
+   "shelf": {
+    "poc": 13706.6667,
+    "val": 10293.3333,
+    "vah": 29066.6667,
+    "rr": 4.55,
+    "overhead": 0.545,
+    "reason": "반등 미확인(터치·상단마감)",
+    "history_bars": 1863,
+    "profile_pnl_proxy": -0.1318,
+    "runup252": 1.0518,
+    "checks": {
+     "터치": false,
+     "회복": true,
+     "상단마감": false,
+     "거래량": true,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1479,53 +1519,13 @@
     "overhead": 0.54,
     "reason": "반등 미확인(터치·상단마감)",
     "history_bars": 1947,
-    "profile_pnl_proxy": -0.1347,
+    "profile_pnl_proxy": -0.1348,
     "runup252": 0.815,
     "checks": {
      "터치": false,
      "회복": true,
      "상단마감": false,
      "거래량": true,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
-   "id": "URGN-2026-12-11-shelf-watch",
-   "code": "URGN",
-   "name": "UroGen Pharma Ltd.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 29.0,
-   "entry": 29.0,
-   "stop": 27.4596,
-   "target": 37.229,
-   "shares_1pct": 0,
-   "range_pos": 0.3643,
-   "norm": -44.3,
-   "bear_share": 0.375,
-   "shelf": {
-    "poc": 20.074,
-    "val": 18.6444,
-    "vah": 37.229,
-    "rr": 5.34,
-    "overhead": 0.477,
-    "reason": "반등 미확인(터치·거래량)",
-    "history_bars": 1996,
-    "profile_pnl_proxy": -0.0488,
-    "runup252": 0.2775,
-    "checks": {
-     "터치": false,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
      "신저가아님": true
     }
    },
@@ -1621,7 +1621,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0176,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": null
   },
   {
@@ -1873,7 +1873,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0169,
-   "earnings_d": 76,
+   "earnings_d": 75,
    "tactic": {
     "stop_pct": 10.7,
     "pb_price": null,
@@ -1985,7 +1985,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0127,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 3.3,
     "pb_price": 71.0417,
@@ -2083,7 +2083,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0029,
-   "earnings_d": 69,
+   "earnings_d": 68,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": 39.04,
@@ -2111,7 +2111,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0009,
-   "earnings_d": 77,
+   "earnings_d": 76,
    "tactic": {
     "stop_pct": 6.3,
     "pb_price": 80.002,
@@ -2195,7 +2195,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.018,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 3.7,
     "pb_price": 60.1728,
@@ -2279,7 +2279,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.001,
-   "earnings_d": 91,
+   "earnings_d": 90,
    "tactic": {
     "stop_pct": 6.4,
     "pb_price": 58.9689,
@@ -2363,7 +2363,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0165,
-   "earnings_d": 71,
+   "earnings_d": 70,
    "tactic": {
     "stop_pct": 8.6,
     "pb_price": 47.7497,
@@ -2447,7 +2447,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0095,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": {
     "stop_pct": 5.2,
     "pb_price": 18.63,
@@ -2531,7 +2531,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.001,
-   "earnings_d": 53,
+   "earnings_d": 52,
    "tactic": {
     "stop_pct": 4.5,
     "pb_price": 22.05,
@@ -2559,7 +2559,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0037,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 7.4,
     "pb_price": 164.3367,
@@ -2587,7 +2587,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0048,
-   "earnings_d": 46,
+   "earnings_d": 45,
    "tactic": {
     "stop_pct": 5.4,
     "pb_price": 9.58,
@@ -2804,7 +2804,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.1512,
-   "earnings_d": 89,
+   "earnings_d": 88,
    "tactic": null
   },
   {
@@ -2909,7 +2909,7 @@
    "bear_share": 0.625,
    "fresh": false,
    "break_gap": 0.4063,
-   "earnings_d": 82,
+   "earnings_d": 81,
    "tactic": null
   },
   {
