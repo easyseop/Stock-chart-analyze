@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T23:59:20+09:00",
+ "generated_at": "2026-12-12T00:07:33+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -166,7 +166,7 @@
  ],
  "shelf_debug": {
   "ok": 6,
-  "watch": 119,
+  "watch": 122,
   "reasons": {
    "밸류영역 밖(지지대 아님)": 635,
    "추락 중(범위 0%)": 324,
@@ -180,7 +180,7 @@
  },
  "signals": [
   {
-   "id": "SNPS-2026-12-11-now",
+   "id": "SNPS-2026-12-12-now",
    "code": "SNPS",
    "name": "Synopsys, Inc.",
    "ccy": "USD",
@@ -208,7 +208,7 @@
    }
   },
   {
-   "id": "111770-2026-12-11-now",
+   "id": "111770-2026-12-12-now",
    "code": "111770",
    "name": "영원무역",
    "ccy": "KRW",
@@ -236,7 +236,7 @@
    }
   },
   {
-   "id": "GOLF-2026-12-11-now",
+   "id": "GOLF-2026-12-12-now",
    "code": "GOLF",
    "name": "Acushnet Holdings Corp.",
    "ccy": "USD",
@@ -264,7 +264,7 @@
    }
   },
   {
-   "id": "MZTI-2026-12-11-now",
+   "id": "MZTI-2026-12-12-now",
    "code": "MZTI",
    "name": "The Marzetti Company",
    "ccy": "USD",
@@ -292,7 +292,7 @@
    }
   },
   {
-   "id": "ULS-2026-12-11-now",
+   "id": "ULS-2026-12-12-now",
    "code": "ULS",
    "name": "UL Solutions Inc.",
    "ccy": "USD",
@@ -320,7 +320,7 @@
    }
   },
   {
-   "id": "SFD-2026-12-11-now",
+   "id": "SFD-2026-12-12-now",
    "code": "SFD",
    "name": "Smithfield Foods, Inc.",
    "ccy": "USD",
@@ -348,7 +348,7 @@
    }
   },
   {
-   "id": "NFLX-2026-12-11-now",
+   "id": "NFLX-2026-12-12-now",
    "code": "NFLX",
    "name": "Netflix, Inc.",
    "ccy": "USD",
@@ -376,7 +376,7 @@
    }
   },
   {
-   "id": "RRR-2026-12-11-now",
+   "id": "RRR-2026-12-12-now",
    "code": "RRR",
    "name": "Red Rock Resorts, Inc.",
    "ccy": "USD",
@@ -404,7 +404,7 @@
    }
   },
   {
-   "id": "STC-2026-12-11-now",
+   "id": "STC-2026-12-12-now",
    "code": "STC",
    "name": "Stewart Information Services Corporation",
    "ccy": "USD",
@@ -432,7 +432,7 @@
    }
   },
   {
-   "id": "MCRI-2026-12-11-now",
+   "id": "MCRI-2026-12-12-now",
    "code": "MCRI",
    "name": "Monarch Casino & Resort, Inc.",
    "ccy": "USD",
@@ -460,7 +460,7 @@
    }
   },
   {
-   "id": "SSRM-2026-12-11-now",
+   "id": "SSRM-2026-12-12-now",
    "code": "SSRM",
    "name": "SSR Mining Inc.",
    "ccy": "USD",
@@ -488,7 +488,7 @@
    }
   },
   {
-   "id": "329180-2026-12-11-now",
+   "id": "329180-2026-12-12-now",
    "code": "329180",
    "name": "HD현대중공업",
    "ccy": "KRW",
@@ -516,7 +516,7 @@
    }
   },
   {
-   "id": "005490-2026-12-11-now",
+   "id": "005490-2026-12-12-now",
    "code": "005490",
    "name": "POSCO홀딩스",
    "ccy": "KRW",
@@ -544,7 +544,7 @@
    }
   },
   {
-   "id": "BWXT-2026-12-11-now",
+   "id": "BWXT-2026-12-12-now",
    "code": "BWXT",
    "name": "BWX Technologies, Inc.",
    "ccy": "USD",
@@ -572,7 +572,7 @@
    }
   },
   {
-   "id": "GTX-2026-12-11-now",
+   "id": "GTX-2026-12-12-now",
    "code": "GTX",
    "name": "Garrett Motion Inc.",
    "ccy": "USD",
@@ -600,7 +600,7 @@
    }
   },
   {
-   "id": "SGHC-2026-12-11-now",
+   "id": "SGHC-2026-12-12-now",
    "code": "SGHC",
    "name": "Super Group (SGHC) Limited",
    "ccy": "USD",
@@ -628,35 +628,7 @@
    }
   },
   {
-   "id": "023530-2026-12-11-now",
-   "code": "023530",
-   "name": "롯데쇼핑",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 79300.0,
-   "entry": 79300.0,
-   "stop": 71211.0937,
-   "target": 95477.8126,
-   "shares_1pct": 12,
-   "range_pos": 0.0803,
-   "norm": -34.0,
-   "bear_share": 0.375,
-   "fresh": false,
-   "break_gap": 0.1783,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 10.2,
-    "pb_price": 74800.0,
-    "pb_stop_pct": 4.8,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 10.2% · 돌파후 진행) — <b>74,800원 눌림 지정가만</b>. 눌리면 손절폭 4.8%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
-   "id": "ENVA-2026-12-11-now",
+   "id": "ENVA-2026-12-12-now",
    "code": "ENVA",
    "name": "Enova International, Inc.",
    "ccy": "USD",
@@ -684,7 +656,35 @@
    }
   },
   {
-   "id": "PINS-2026-12-11-b0-shadow",
+   "id": "023530-2026-12-12-now",
+   "code": "023530",
+   "name": "롯데쇼핑",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 79300.0,
+   "entry": 79300.0,
+   "stop": 71211.0937,
+   "target": 95477.8126,
+   "shares_1pct": 12,
+   "range_pos": 0.0803,
+   "norm": -43.4,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.1783,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 10.2,
+    "pb_price": 74800.0,
+    "pb_stop_pct": 4.8,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 10.2% · 돌파후 진행) — <b>74,800원 눌림 지정가만</b>. 눌리면 손절폭 4.8%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
+   "id": "PINS-2026-12-12-b0-shadow",
    "code": "PINS",
    "name": "Pinterest, Inc.",
    "ccy": "USD",
@@ -703,7 +703,7 @@
    "tactic": "shadow"
   },
   {
-   "id": "BORR-2026-12-11-b0-shadow",
+   "id": "BORR-2026-12-12-b0-shadow",
    "code": "BORR",
    "name": "Borr Drilling Limited",
    "ccy": "USD",
@@ -722,7 +722,7 @@
    "tactic": "shadow"
   },
   {
-   "id": "353200-2026-12-11-b0-shadow",
+   "id": "353200-2026-12-12-b0-shadow",
    "code": "353200",
    "name": "대덕전자",
    "ccy": "KRW",
@@ -733,7 +733,7 @@
    "stop": 79674.0,
    "target": 116515.625,
    "stage": 0,
-   "norm": -7.5,
+   "norm": -17.0,
    "range_pos": 0.2752,
    "b0_reject_reason": "200일선 아래(B1)",
    "trend_above_200": false,
@@ -741,7 +741,7 @@
    "tactic": "shadow"
   },
   {
-   "id": "031980-2026-12-11-b0-shadow",
+   "id": "031980-2026-12-12-b0-shadow",
    "code": "031980",
    "name": "피에스케이홀딩스",
    "ccy": "KRW",
@@ -760,7 +760,7 @@
    "tactic": "shadow"
   },
   {
-   "id": "GM-2026-12-11-b2-shadow",
+   "id": "GM-2026-12-12-b2-shadow",
    "code": "GM",
    "name": "General Motors Company",
    "ccy": "USD",
@@ -778,7 +778,7 @@
    "tactic": "shadow"
   },
   {
-   "id": "032640-2026-12-11-shelf-watch",
+   "id": "032640-2026-12-12-shelf-watch",
    "code": "032640",
    "name": "LG유플러스",
    "ccy": "KRW",
@@ -818,7 +818,7 @@
    "trend_above_200": true
   },
   {
-   "id": "LRN-2026-12-11-shelf-watch",
+   "id": "LRN-2026-12-12-shelf-watch",
    "code": "LRN",
    "name": "Stride, Inc.",
    "ccy": "USD",
@@ -858,7 +858,7 @@
    "trend_above_200": false
   },
   {
-   "id": "MMS-2026-12-11-shelf-watch",
+   "id": "MMS-2026-12-12-shelf-watch",
    "code": "MMS",
    "name": "Maximus, Inc.",
    "ccy": "USD",
@@ -898,7 +898,7 @@
    "trend_above_200": true
   },
   {
-   "id": "PHM-2026-12-11-shelf-watch",
+   "id": "PHM-2026-12-12-shelf-watch",
    "code": "PHM",
    "name": "PulteGroup, Inc.",
    "ccy": "USD",
@@ -938,7 +938,7 @@
    "trend_above_200": true
   },
   {
-   "id": "ULS-2026-12-11-shelf-watch",
+   "id": "ULS-2026-12-12-shelf-watch",
    "code": "ULS",
    "name": "UL Solutions Inc.",
    "ccy": "USD",
@@ -978,7 +978,7 @@
    "trend_above_200": false
   },
   {
-   "id": "ARES-2026-12-11-shelf-watch",
+   "id": "ARES-2026-12-12-shelf-watch",
    "code": "ARES",
    "name": "Ares Management Corporation",
    "ccy": "USD",
@@ -1018,7 +1018,7 @@
    "trend_above_200": true
   },
   {
-   "id": "LPX-2026-12-11-shelf-watch",
+   "id": "LPX-2026-12-12-shelf-watch",
    "code": "LPX",
    "name": "Louisiana-Pacific Corporation",
    "ccy": "USD",
@@ -1058,7 +1058,7 @@
    "trend_above_200": true
   },
   {
-   "id": "EYE-2026-12-11-shelf-watch",
+   "id": "EYE-2026-12-12-shelf-watch",
    "code": "EYE",
    "name": "National Vision Holdings, Inc.",
    "ccy": "USD",
@@ -1098,7 +1098,7 @@
    "trend_above_200": false
   },
   {
-   "id": "BZ-2026-12-11-shelf-watch",
+   "id": "BZ-2026-12-12-shelf-watch",
    "code": "BZ",
    "name": "KANZHUN LIMITED",
    "ccy": "USD",
@@ -1138,7 +1138,7 @@
    "trend_above_200": false
   },
   {
-   "id": "319400-2026-12-11-shelf-watch",
+   "id": "319400-2026-12-12-shelf-watch",
    "code": "319400",
    "name": "현대무벡스",
    "ccy": "KRW",
@@ -1178,7 +1178,7 @@
    "trend_above_200": false
   },
   {
-   "id": "WK-2026-12-11-shelf-watch",
+   "id": "WK-2026-12-12-shelf-watch",
    "code": "WK",
    "name": "Workiva Inc.",
    "ccy": "USD",
@@ -1218,7 +1218,7 @@
    "trend_above_200": true
   },
   {
-   "id": "WPM-2026-12-11-shelf-watch",
+   "id": "WPM-2026-12-12-shelf-watch",
    "code": "WPM",
    "name": "Wheaton Precious Metals Corp",
    "ccy": "USD",
@@ -1258,7 +1258,7 @@
    "trend_above_200": true
   },
   {
-   "id": "WES-2026-12-11-shelf-watch",
+   "id": "WES-2026-12-12-shelf-watch",
    "code": "WES",
    "name": "Western Midstream Partners, LP Common Unit",
    "ccy": "USD",
@@ -1298,7 +1298,7 @@
    "trend_above_200": false
   },
   {
-   "id": "MFG-2026-12-11-shelf-watch",
+   "id": "MFG-2026-12-12-shelf-watch",
    "code": "MFG",
    "name": "Mizuho Financial Group, Inc. Sponosred ADR",
    "ccy": "USD",
@@ -1338,7 +1338,7 @@
    "trend_above_200": false
   },
   {
-   "id": "PRLB-2026-12-11-shelf-watch",
+   "id": "PRLB-2026-12-12-shelf-watch",
    "code": "PRLB",
    "name": "Proto Labs, Inc.",
    "ccy": "USD",
@@ -1378,7 +1378,7 @@
    "trend_above_200": false
   },
   {
-   "id": "DVA-2026-12-11-shelf-watch",
+   "id": "DVA-2026-12-12-shelf-watch",
    "code": "DVA",
    "name": "DaVita Inc.",
    "ccy": "USD",
@@ -1418,7 +1418,7 @@
    "trend_above_200": false
   },
   {
-   "id": "BNL-2026-12-11-watch",
+   "id": "BNL-2026-12-12-watch",
    "code": "BNL",
    "name": "Broadstone Net Lease, Inc.",
    "ccy": "USD",
@@ -1439,7 +1439,7 @@
    "tactic": null
   },
   {
-   "id": "COO-2026-12-11-watch",
+   "id": "COO-2026-12-12-watch",
    "code": "COO",
    "name": "The Cooper Companies, Inc.",
    "ccy": "USD",
@@ -1467,7 +1467,7 @@
    }
   },
   {
-   "id": "145020-2026-12-11-watch",
+   "id": "145020-2026-12-12-watch",
    "code": "145020",
    "name": "휴젤",
    "ccy": "KRW",
@@ -1488,7 +1488,7 @@
    "tactic": null
   },
   {
-   "id": "IVR-2026-12-11-watch",
+   "id": "IVR-2026-12-12-watch",
    "code": "IVR",
    "name": "INVESCO MORTGAGE CAPITAL INC",
    "ccy": "USD",
@@ -1516,7 +1516,7 @@
    }
   },
   {
-   "id": "DX-2026-12-11-watch",
+   "id": "DX-2026-12-12-watch",
    "code": "DX",
    "name": "Dynex Capital, Inc.",
    "ccy": "USD",
@@ -1544,7 +1544,7 @@
    }
   },
   {
-   "id": "NLY-2026-12-11-watch",
+   "id": "NLY-2026-12-12-watch",
    "code": "NLY",
    "name": "Annaly Capital Management Inc.",
    "ccy": "USD",
@@ -1572,7 +1572,7 @@
    }
   },
   {
-   "id": "BMA-2026-12-11-watch",
+   "id": "BMA-2026-12-12-watch",
    "code": "BMA",
    "name": "Banco Macro S.A.  ADR",
    "ccy": "USD",
@@ -1600,7 +1600,7 @@
    }
   },
   {
-   "id": "FCFS-2026-12-11-watch",
+   "id": "FCFS-2026-12-12-watch",
    "code": "FCFS",
    "name": "FirstCash Holdings, Inc.",
    "ccy": "USD",
@@ -1628,7 +1628,7 @@
    }
   },
   {
-   "id": "AGNC-2026-12-11-watch",
+   "id": "AGNC-2026-12-12-watch",
    "code": "AGNC",
    "name": "AGNC Investment Corp.",
    "ccy": "USD",
@@ -1656,7 +1656,7 @@
    }
   },
   {
-   "id": "PEN-2026-12-11-watch",
+   "id": "PEN-2026-12-12-watch",
    "code": "PEN",
    "name": "Penumbra, Inc.",
    "ccy": "USD",
@@ -1684,7 +1684,7 @@
    }
   },
   {
-   "id": "ZTS-2026-12-11-watch",
+   "id": "ZTS-2026-12-12-watch",
    "code": "ZTS",
    "name": "Zoetis Inc.",
    "ccy": "USD",
@@ -1712,7 +1712,7 @@
    }
   },
   {
-   "id": "ELS-2026-12-11-watch",
+   "id": "ELS-2026-12-12-watch",
    "code": "ELS",
    "name": "Equity Lifestyle Properties, Inc.",
    "ccy": "USD",
@@ -1740,7 +1740,7 @@
    }
   },
   {
-   "id": "SOMN-2026-12-11-watch",
+   "id": "SOMN-2026-12-12-watch",
    "code": "SOMN",
    "name": "Southern Company (The) 2025 Series A Corpo",
    "ccy": "USD",
@@ -1768,7 +1768,7 @@
    }
   },
   {
-   "id": "CMS-2026-12-11-watch",
+   "id": "CMS-2026-12-12-watch",
    "code": "CMS",
    "name": "CMS Energy Corporation",
    "ccy": "USD",
@@ -1796,7 +1796,7 @@
    }
   },
   {
-   "id": "LDOS-2026-12-11-watch",
+   "id": "LDOS-2026-12-12-watch",
    "code": "LDOS",
    "name": "Leidos Holdings, Inc.",
    "ccy": "USD",
@@ -1824,7 +1824,7 @@
    }
   },
   {
-   "id": "SUI-2026-12-11-watch",
+   "id": "SUI-2026-12-12-watch",
    "code": "SUI",
    "name": "Sun Communities, Inc.",
    "ccy": "USD",
@@ -1852,7 +1852,7 @@
    }
   },
   {
-   "id": "ADC-2026-12-11-watch",
+   "id": "ADC-2026-12-12-watch",
    "code": "ADC",
    "name": "Agree Realty Corporation",
    "ccy": "USD",
@@ -1873,7 +1873,7 @@
    "tactic": null
   },
   {
-   "id": "HII-2026-12-11-watch",
+   "id": "HII-2026-12-12-watch",
    "code": "HII",
    "name": "Huntington Ingalls Industries, Inc.",
    "ccy": "USD",
@@ -1901,7 +1901,7 @@
    }
   },
   {
-   "id": "WD-2026-12-11-watch",
+   "id": "WD-2026-12-12-watch",
    "code": "WD",
    "name": "Walker & Dunlop, Inc",
    "ccy": "USD",
@@ -1929,7 +1929,7 @@
    }
   },
   {
-   "id": "088980-2026-12-11-watch",
+   "id": "088980-2026-12-12-watch",
    "code": "088980",
    "name": "맥쿼리인프라",
    "ccy": "KRW",
@@ -1957,7 +1957,7 @@
    }
   },
   {
-   "id": "VTOL-2026-12-11-watch",
+   "id": "VTOL-2026-12-12-watch",
    "code": "VTOL",
    "name": "Bristow Group, Inc.",
    "ccy": "USD",
@@ -1985,7 +1985,7 @@
    }
   },
   {
-   "id": "RUSHA-2026-12-11-watch",
+   "id": "RUSHA-2026-12-12-watch",
    "code": "RUSHA",
    "name": "Rush Enterprises, Inc.",
    "ccy": "USD",
@@ -2013,7 +2013,7 @@
    }
   },
   {
-   "id": "051900-2026-12-11-watch",
+   "id": "051900-2026-12-12-watch",
    "code": "051900",
    "name": "LG생활건강",
    "ccy": "KRW",
@@ -2041,7 +2041,7 @@
    }
   },
   {
-   "id": "GNTX-2026-12-11-watch",
+   "id": "GNTX-2026-12-12-watch",
    "code": "GNTX",
    "name": "Gentex Corporation",
    "ccy": "USD",
@@ -2069,7 +2069,7 @@
    }
   },
   {
-   "id": "MAA-2026-12-11-watch",
+   "id": "MAA-2026-12-12-watch",
    "code": "MAA",
    "name": "Mid-America Apartment Communities, Inc.",
    "ccy": "USD",
@@ -2097,63 +2097,7 @@
    }
   },
   {
-   "id": "035720-2026-12-11-watch",
-   "code": "035720",
-   "name": "카카오",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 30350.0,
-   "entry": 30350.0,
-   "stop": 27960.7581,
-   "target": 35128.4838,
-   "shares_1pct": 41,
-   "range_pos": 0.0566,
-   "norm": -15.1,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": -0.02,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.9,
-    "pb_price": 28300.0,
-    "pb_stop_pct": 1.2,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.9% — 절반은 현재가, 절반은 눌림 28,300원 지정가(거기선 손절폭 1.2%)"
-   }
-  },
-  {
-   "id": "028300-2026-12-11-watch",
-   "code": "028300",
-   "name": "HLB",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 26950.0,
-   "entry": 26950.0,
-   "stop": 23806.4677,
-   "target": 33237.0647,
-   "shares_1pct": 31,
-   "range_pos": 0.0622,
-   "norm": -21.7,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": 0.0049,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 11.7,
-    "pb_price": 26300.0,
-    "pb_stop_pct": 9.5,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 11.7%) — <b>26,300원 눌림 지정가만</b>. 눌리면 손절폭 9.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
-   "id": "PLD-2026-12-11-watch",
+   "id": "PLD-2026-12-12-watch",
    "code": "PLD",
    "name": "Prologis, Inc.",
    "ccy": "USD",
@@ -2181,7 +2125,7 @@
    }
   },
   {
-   "id": "SCHW-2026-12-11-watch",
+   "id": "SCHW-2026-12-12-watch",
    "code": "SCHW",
    "name": "Charles Schwab Corporation",
    "ccy": "USD",
@@ -2209,7 +2153,35 @@
    }
   },
   {
-   "id": "LSTR-2026-12-11-watch",
+   "id": "035720-2026-12-12-watch",
+   "code": "035720",
+   "name": "카카오",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 30350.0,
+   "entry": 30350.0,
+   "stop": 27960.7581,
+   "target": 35128.4838,
+   "shares_1pct": 41,
+   "range_pos": 0.0566,
+   "norm": -24.5,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": -0.02,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.9,
+    "pb_price": 28300.0,
+    "pb_stop_pct": 1.2,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.9% — 절반은 현재가, 절반은 눌림 28,300원 지정가(거기선 손절폭 1.2%)"
+   }
+  },
+  {
+   "id": "LSTR-2026-12-12-watch",
    "code": "LSTR",
    "name": "Landstar System, Inc.",
    "ccy": "USD",
@@ -2237,7 +2209,7 @@
    }
   },
   {
-   "id": "WLDN-2026-12-11-watch",
+   "id": "WLDN-2026-12-12-watch",
    "code": "WLDN",
    "name": "Willdan Group, Inc.",
    "ccy": "USD",
@@ -2258,7 +2230,35 @@
    "tactic": null
   },
   {
-   "id": "CEVA-2026-12-11-watch",
+   "id": "028300-2026-12-12-watch",
+   "code": "028300",
+   "name": "HLB",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 26950.0,
+   "entry": 26950.0,
+   "stop": 23806.4677,
+   "target": 33237.0647,
+   "shares_1pct": 31,
+   "range_pos": 0.0622,
+   "norm": -33.0,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": 0.0049,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 11.7,
+    "pb_price": 26300.0,
+    "pb_stop_pct": 9.5,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 11.7%) — <b>26,300원 눌림 지정가만</b>. 눌리면 손절폭 9.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
+   "id": "CEVA-2026-12-12-watch",
    "code": "CEVA",
    "name": "CEVA, Inc.",
    "ccy": "USD",
@@ -2286,7 +2286,7 @@
    }
   },
   {
-   "id": "064350-2026-12-11-watch",
+   "id": "064350-2026-12-12-watch",
    "code": "064350",
    "name": "현대로템",
    "ccy": "KRW",
@@ -2314,7 +2314,7 @@
    }
   },
   {
-   "id": "CRS-2026-12-11-watch",
+   "id": "CRS-2026-12-12-watch",
    "code": "CRS",
    "name": "Carpenter Technology Corporation",
    "ccy": "USD",
@@ -2335,7 +2335,7 @@
    "tactic": null
   },
   {
-   "id": "BG-2026-12-11-watch",
+   "id": "BG-2026-12-12-watch",
    "code": "BG",
    "name": "Bunge Limited",
    "ccy": "USD",
@@ -2363,7 +2363,7 @@
    }
   },
   {
-   "id": "017800-2026-12-11-watch",
+   "id": "017800-2026-12-12-watch",
    "code": "017800",
    "name": "현대엘리베이터",
    "ccy": "KRW",
@@ -2384,7 +2384,28 @@
    "tactic": null
   },
   {
-   "id": "MMYT-2026-12-11-watch",
+   "id": "004990-2026-12-12-watch",
+   "code": "004990",
+   "name": "롯데지주",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 27050.0,
+   "entry": 25172.1333,
+   "stop": 23095.856,
+   "target": 29324.688,
+   "shares_1pct": 48,
+   "range_pos": 0.3271,
+   "norm": 6.6,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.2405,
+   "earnings_d": null,
+   "tactic": null
+  },
+  {
+   "id": "MMYT-2026-12-12-watch",
    "code": "MMYT",
    "name": "MakeMyTrip Limited",
    "ccy": "USD",
@@ -2405,7 +2426,7 @@
    "tactic": null
   },
   {
-   "id": "005850-2026-12-11-watch",
+   "id": "005850-2026-12-12-watch",
    "code": "005850",
    "name": "에스엘",
    "ccy": "KRW",
@@ -2426,7 +2447,7 @@
    "tactic": null
   },
   {
-   "id": "047050-2026-12-11-watch",
+   "id": "047050-2026-12-12-watch",
    "code": "047050",
    "name": "포스코인터내셔널",
    "ccy": "KRW",
@@ -2447,7 +2468,7 @@
    "tactic": null
   },
   {
-   "id": "051910-2026-12-11-watch",
+   "id": "051910-2026-12-12-watch",
    "code": "051910",
    "name": "LG화학",
    "ccy": "KRW",
@@ -2468,7 +2489,7 @@
    "tactic": null
   },
   {
-   "id": "EVLV-2026-12-11-watch",
+   "id": "EVLV-2026-12-12-watch",
    "code": "EVLV",
    "name": "Evolv Technologies Holdings, Inc.",
    "ccy": "USD",
@@ -2489,7 +2510,7 @@
    "tactic": null
   },
   {
-   "id": "MRCY-2026-12-11-watch",
+   "id": "MRCY-2026-12-12-watch",
    "code": "MRCY",
    "name": "Mercury Systems Inc",
    "ccy": "USD",
@@ -2510,28 +2531,7 @@
    "tactic": null
   },
   {
-   "id": "204320-2026-12-11-watch",
-   "code": "204320",
-   "name": "HL만도",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "pullback",
-   "stage": 3,
-   "price": 39700.0,
-   "entry": 29875.0,
-   "stop": 25601.756,
-   "target": 38421.488,
-   "shares_1pct": 23,
-   "range_pos": 0.2016,
-   "norm": -11.5,
-   "bear_share": 0.25,
-   "fresh": false,
-   "break_gap": 0.4376,
-   "earnings_d": null,
-   "tactic": null
-  },
-  {
-   "id": "HWM-2026-12-11-watch",
+   "id": "HWM-2026-12-12-watch",
    "code": "HWM",
    "name": "Howmet Aerospace Inc.",
    "ccy": "USD",
@@ -2548,6 +2548,27 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1309,
+   "earnings_d": null,
+   "tactic": null
+  },
+  {
+   "id": "204320-2026-12-12-watch",
+   "code": "204320",
+   "name": "HL만도",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 39700.0,
+   "entry": 29875.0,
+   "stop": 25601.756,
+   "target": 38421.488,
+   "shares_1pct": 23,
+   "range_pos": 0.2016,
+   "norm": -21.3,
+   "bear_share": 0.25,
+   "fresh": false,
+   "break_gap": 0.4376,
    "earnings_d": null,
    "tactic": null
   }
