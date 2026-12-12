@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T11:11:29+09:00",
+ "generated_at": "2026-12-12T11:28:59+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -142,7 +142,7 @@
  ],
  "shelf_debug": {
   "ok": 10,
-  "watch": 103,
+  "watch": 100,
   "reasons": {
    "밸류영역 밖(지지대 아님)": 635,
    "추락 중(범위 0%)": 327,
@@ -576,6 +576,34 @@
    }
   },
   {
+   "id": "023530-2026-12-12-now",
+   "code": "023530",
+   "name": "롯데쇼핑",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 79300.0,
+   "entry": 79300.0,
+   "stop": 71211.0937,
+   "target": 95477.8126,
+   "shares_1pct": 12,
+   "range_pos": 0.0803,
+   "norm": -34.0,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.1783,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 10.2,
+    "pb_price": 74800.0,
+    "pb_stop_pct": 4.8,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 10.2% · 돌파후 진행) — <b>74,800원 눌림 지정가만</b>. 눌리면 손절폭 4.8%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
    "id": "ENVA-2026-12-12-now",
    "code": "ENVA",
    "name": "Enova International, Inc.",
@@ -601,34 +629,6 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.4% · 돌파후 진행) — <b>$158.54 눌림 지정가만</b>. 눌리면 손절폭 3.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
-   "id": "023530-2026-12-12-now",
-   "code": "023530",
-   "name": "롯데쇼핑",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 79300.0,
-   "entry": 79300.0,
-   "stop": 71211.0937,
-   "target": 95477.8126,
-   "shares_1pct": 12,
-   "range_pos": 0.0803,
-   "norm": -43.4,
-   "bear_share": 0.375,
-   "fresh": false,
-   "break_gap": 0.1783,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 10.2,
-    "pb_price": 74800.0,
-    "pb_stop_pct": 4.8,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 10.2% · 돌파후 진행) — <b>74,800원 눌림 지정가만</b>. 눌리면 손절폭 4.8%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -713,7 +713,7 @@
    "stop": 79674.0,
    "target": 116515.625,
    "stage": 0,
-   "norm": -17.0,
+   "norm": -7.5,
    "range_pos": 0.2752,
    "b0_reject_reason": "200일선 아래(B1)",
    "trend_above_200": false,
@@ -2066,6 +2066,34 @@
    }
   },
   {
+   "id": "035720-2026-12-12-watch",
+   "code": "035720",
+   "name": "카카오",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 30350.0,
+   "entry": 30350.0,
+   "stop": 27960.7581,
+   "target": 35128.4838,
+   "shares_1pct": 41,
+   "range_pos": 0.0566,
+   "norm": -15.1,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": -0.02,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.9,
+    "pb_price": 28300.0,
+    "pb_stop_pct": 1.2,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.9% — 절반은 현재가, 절반은 눌림 28,300원 지정가(거기선 손절폭 1.2%)"
+   }
+  },
+  {
    "id": "WLDN-2026-12-12-watch",
    "code": "WLDN",
    "name": "Willdan Group, Inc.",
@@ -2094,6 +2122,34 @@
    }
   },
   {
+   "id": "028300-2026-12-12-watch",
+   "code": "028300",
+   "name": "HLB",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 26950.0,
+   "entry": 26950.0,
+   "stop": 23806.4677,
+   "target": 33237.0647,
+   "shares_1pct": 31,
+   "range_pos": 0.0622,
+   "norm": -21.7,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": 0.0049,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 11.7,
+    "pb_price": 26300.0,
+    "pb_stop_pct": 9.5,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 11.7%) — <b>26,300원 눌림 지정가만</b>. 눌리면 손절폭 9.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
    "id": "PLD-2026-12-12-watch",
    "code": "PLD",
    "name": "Prologis, Inc.",
@@ -2119,34 +2175,6 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
-  },
-  {
-   "id": "035720-2026-12-12-watch",
-   "code": "035720",
-   "name": "카카오",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 30350.0,
-   "entry": 30350.0,
-   "stop": 27960.7581,
-   "target": 35128.4838,
-   "shares_1pct": 41,
-   "range_pos": 0.0566,
-   "norm": -24.5,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": -0.02,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.9,
-    "pb_price": 28300.0,
-    "pb_stop_pct": 1.2,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.9% — 절반은 현재가, 절반은 눌림 28,300원 지정가(거기선 손절폭 1.2%)"
    }
   },
   {
@@ -2234,34 +2262,6 @@
    }
   },
   {
-   "id": "028300-2026-12-12-watch",
-   "code": "028300",
-   "name": "HLB",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 26950.0,
-   "entry": 26950.0,
-   "stop": 23806.4677,
-   "target": 33237.0647,
-   "shares_1pct": 31,
-   "range_pos": 0.0622,
-   "norm": -33.0,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": 0.0049,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 11.7,
-    "pb_price": 26300.0,
-    "pb_stop_pct": 9.5,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 11.7%) — <b>26,300원 눌림 지정가만</b>. 눌리면 손절폭 9.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
    "id": "064350-2026-12-12-watch",
    "code": "064350",
    "name": "현대로템",
@@ -2335,27 +2335,6 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1195,
-   "earnings_d": null,
-   "tactic": null
-  },
-  {
-   "id": "004990-2026-12-12-watch",
-   "code": "004990",
-   "name": "롯데지주",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "pullback",
-   "stage": 3,
-   "price": 27050.0,
-   "entry": 25172.1333,
-   "stop": 23095.856,
-   "target": 29324.688,
-   "shares_1pct": 48,
-   "range_pos": 0.3271,
-   "norm": 6.6,
-   "bear_share": 0.375,
-   "fresh": false,
-   "break_gap": 0.2405,
    "earnings_d": null,
    "tactic": null
   },
@@ -2520,7 +2499,7 @@
    "target": 38421.488,
    "shares_1pct": 23,
    "range_pos": 0.2016,
-   "norm": -21.3,
+   "norm": -11.5,
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.4376,
