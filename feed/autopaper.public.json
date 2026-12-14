@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T05:39:52.434113+09:00",
+ "generated_at": "2026-12-15T05:57:02.367549+09:00",
  "updated": "2026-12-15",
  "start": 100000000,
- "cash": 20793088,
- "equity": 98126964,
- "ret_pct": -1.87,
+ "cash": 20756803,
+ "equity": 98221991,
+ "ret_pct": -1.78,
  "positions": [
   {
    "code": "CRAI",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 231.3300018310547,
+   "price": 232.75999450683594,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1417610,
-   "pl_pct": 40.71,
-   "price_age_min": 4.4
+   "pl_krw": 1447898,
+   "pl_pct": 41.58,
+   "price_age_min": 0.5
   },
   {
    "code": "323410",
@@ -34,7 +34,7 @@
    "opened": "2026-11-12",
    "pl_krw": 333450,
    "pl_pct": 9.61,
-   "price_age_min": 3.6
+   "price_age_min": 0.5
   },
   {
    "code": "BEPC",
@@ -42,14 +42,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 35.14500045776367,
+   "price": 35.04499816894531,
    "stop": 32.51640183105469,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 794367,
-   "pl_pct": 14.48,
-   "price_age_min": 3.6
+   "pl_krw": 776496,
+   "pl_pct": 14.15,
+   "price_age_min": 0.5
   },
   {
    "code": "WWD",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 361.5799865722656,
+   "price": 361.6050109863281,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 363755,
-   "pl_pct": 12.18,
-   "price_age_min": 5.6
+   "pl_krw": 363987,
+   "pl_pct": 12.19,
+   "price_age_min": 0.5
   },
   {
    "code": "097950",
@@ -79,7 +79,7 @@
    "opened": "2026-11-20",
    "pl_krw": 129800,
    "pl_pct": 3.22,
-   "price_age_min": 3.6
+   "price_age_min": 0.5
   },
   {
    "code": "T",
@@ -87,14 +87,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.5049991607666,
+   "price": 22.55500030517578,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -199441,
-   "pl_pct": -2.02,
-   "price_age_min": 3.6
+   "pl_krw": -177995,
+   "pl_pct": -1.81,
+   "price_age_min": 0.5
   },
   {
    "code": "WIT",
@@ -102,14 +102,14 @@
    "ccy": "USD",
    "q": 6186,
    "avg": 2.185,
-   "price": 2.1600000858306885,
+   "price": 2.1649999618530273,
    "stop": 2.066,
    "target": 2.4231,
    "half_done": false,
    "opened": "2026-12-02",
-   "pl_krw": -204722,
-   "pl_pct": -1.14,
-   "price_age_min": 3.5
+   "pl_krw": -163778,
+   "pl_pct": -0.92,
+   "price_age_min": 0.5
   },
   {
    "code": "WDFC",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 17,
    "avg": 222.775,
-   "price": 228.3300018310547,
+   "price": 229.99000549316406,
    "stop": 222.775,
    "target": 246.7733,
    "half_done": true,
    "opened": "2026-12-03",
-   "pl_krw": 125011,
-   "pl_pct": 2.49,
-   "price_age_min": 3.5
+   "pl_krw": 162368,
+   "pl_pct": 3.24,
+   "price_age_min": 0.5
   },
   {
    "code": "AQN",
@@ -132,14 +132,14 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.784999847412109,
+   "price": 5.769999980926514,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": 63184,
-   "pl_pct": 0.52,
-   "price_age_min": 3.5
+   "pl_krw": 31592,
+   "pl_pct": 0.26,
+   "price_age_min": 0.5
   },
   {
    "code": "GOLF",
@@ -147,29 +147,29 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 83.73999786376953,
+   "price": 84.0999984741211,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -63012,
-   "pl_pct": -0.81,
-   "price_age_min": 7.1
+   "pl_krw": -29653,
+   "pl_pct": -0.38,
+   "price_age_min": 0.5
   },
   {
-   "code": "VTOL",
-   "name": "Bristow Group, Inc.",
+   "code": "ULS",
+   "name": "UL Solutions Inc.",
    "ccy": "USD",
-   "q": 49,
-   "avg": 40.66,
-   "price": 37.23500061035156,
-   "stop": 37.4295,
-   "target": 47.1211,
+   "q": 23,
+   "avg": 79.89,
+   "price": 79.88999938964844,
+   "stop": 74.3847,
+   "target": 90.9006,
    "half_done": false,
-   "opened": "2026-12-12",
-   "pl_krw": -222163,
-   "pl_pct": -8.42,
-   "price_age_min": 3.5
+   "opened": "2026-12-15",
+   "pl_krw": 0,
+   "pl_pct": -0.0,
+   "price_age_min": 0.4
   }
  ],
  "pending": [
@@ -199,9 +199,36 @@
     "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭6.2%"
    },
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭6.2%"
+  },
+  {
+   "code": "ULS",
+   "name": "UL Solutions Inc.",
+   "ccy": "USD",
+   "limit": 75.6929,
+   "stop": 74.3847,
+   "target": 90.9006,
+   "q": 1,
+   "created": "2026-12-15",
+   "atr": 2.7526,
+   "plan": {
+    "entry": 79.89,
+    "stop": 74.3847,
+    "target": 90.9006,
+    "pb": 75.6929,
+    "tactic": "half"
+   },
+   "ctx": {
+    "mode": "half",
+    "fresh": true,
+    "stage": 3,
+    "rp": 38,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%"
+   },
+   "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%"
   }
  ],
- "trades": 74,
+ "trades": 75,
  "win_trades": 37,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
@@ -209,10 +236,10 @@
  "fx": 1323.78,
  "stats": {
   "all": {
-   "n": 74,
+   "n": 75,
    "win": 37,
-   "win_rate": 50,
-   "avg_r": -0.02
+   "win_rate": 49,
+   "avg_r": -0.04
   },
   "by_mode": {
    "full": {
@@ -222,10 +249,10 @@
     "avg_r": 0.0
    },
    "half": {
-    "n": 22,
+    "n": 23,
     "win": 12,
-    "win_rate": 55,
-    "avg_r": 0.09
+    "win_rate": 52,
+    "avg_r": 0.04
    },
    "pullback": {
     "n": 10,
@@ -235,10 +262,10 @@
    }
   },
   "fresh": {
-   "n": 72,
+   "n": 73,
    "win": 36,
-   "win_rate": 50,
-   "avg_r": -0.02
+   "win_rate": 49,
+   "avg_r": -0.04
   },
   "stale": {
    "n": 2,
@@ -248,10 +275,10 @@
   },
   "by_stage": {
    "3": {
-    "n": 72,
+    "n": 73,
     "win": 36,
-    "win_rate": 50,
-    "avg_r": -0.01
+    "win_rate": 49,
+    "avg_r": -0.03
    },
    "4": {
     "n": 2,
@@ -268,16 +295,52 @@
     "avg_r": -0.33
    },
    "USD": {
-    "n": 61,
+    "n": 62,
     "win": 33,
-    "win_rate": 54,
-    "avg_r": 0.04
+    "win_rate": 53,
+    "avg_r": 0.02
    }
   },
   "slip_entry_pct": -0.35,
-  "slip_stop_pct": -0.75
+  "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "VTOL",
+   "name": "Bristow Group, Inc.",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "half",
+    "fresh": true,
+    "stage": 3,
+    "rp": 34,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권34% · 체크4/6 · 손절폭7.9%"
+   },
+   "plan": {
+    "entry": 40.66,
+    "stop": 37.4295,
+    "target": 47.1211,
+    "pb": 38.772,
+    "tactic": "half"
+   },
+   "fill": {
+    "avg": 40.66,
+    "q": 49
+   },
+   "exits": [
+    {
+     "d": "2026-12-15",
+     "q": 49,
+     "price": 36.94,
+     "note": "손절"
+    }
+   ],
+   "opened": "2026-12-12",
+   "closed": "2026-12-15",
+   "pl": -241299,
+   "r": -1.15
+  },
   {
    "code": "PEG",
    "name": "Public Service Enterprise Group Incorporat",
@@ -1393,42 +1456,6 @@
    "closed": "2026-10-12",
    "pl": -502906,
    "r": -1.19
-  },
-  {
-   "code": "064400",
-   "name": "LG씨엔에스",
-   "ccy": "KRW",
-   "ctx": {
-    "mode": "pullback",
-    "fresh": false,
-    "stage": 3,
-    "rp": 16,
-    "rec": 4,
-    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권16% · 체크4/6 · 손절폭8.7%"
-   },
-   "plan": {
-    "entry": 69600.0,
-    "stop": 63538.1081,
-    "target": 81723.7838,
-    "pb": 69457.1429,
-    "tactic": "pullback"
-   },
-   "fill": {
-    "avg": 69457.1429,
-    "q": 134
-   },
-   "exits": [
-    {
-     "d": "2026-10-12",
-     "q": 134,
-     "price": 67500.0,
-     "note": "타임 스탑(+1R 미도달)"
-    }
-   ],
-   "opened": "2026-09-21",
-   "closed": "2026-10-12",
-   "pl": -262257,
-   "r": -0.33
   }
  ],
  "hist": [
@@ -2086,10 +2113,37 @@
   },
   {
    "d": "2026-12-15",
-   "v": 98126964
+   "v": 98221991
   }
  ],
  "log": [
+  {
+   "d": "2026-12-15",
+   "type": "buy",
+   "code": "ULS",
+   "name": "UL Solutions Inc.",
+   "q": 23,
+   "price": 79.89,
+   "ccy": "USD",
+   "amt": 2432406,
+   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%",
+   "stop": 74.3847,
+   "target": 90.9006
+  },
+  {
+   "d": "2026-12-15",
+   "type": "sell",
+   "code": "VTOL",
+   "name": "Bristow Group, Inc.",
+   "q": 49,
+   "price": 36.94,
+   "ccy": "USD",
+   "amt": 2396121,
+   "note": "손절",
+   "pl": -241299,
+   "pl_pct": -9.1,
+   "r": -1.15
+  },
   {
    "d": "2026-12-12",
    "type": "buy",
@@ -2713,35 +2767,8 @@
    "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권22% · 체크4/6 · 손절폭6.3%",
    "stop": 77.8186,
    "target": 93.5428
-  },
-  {
-   "d": "2026-11-06",
-   "type": "sell",
-   "code": "BKE",
-   "name": "Buckle, Inc.",
-   "q": 48,
-   "price": 44.98,
-   "ccy": "USD",
-   "amt": 2912286,
-   "note": "트레일 스탑",
-   "pl": 122370,
-   "pl_pct": 4.4,
-   "r": 1.08
-  },
-  {
-   "d": "2026-11-06",
-   "type": "sell",
-   "code": "ECVT",
-   "name": "Ecovyst Inc.",
-   "q": 707,
-   "price": 11.03,
-   "ccy": "USD",
-   "amt": 10518849,
-   "note": "+1R 절반 익절",
-   "pl": 901207,
-   "pl_pct": 9.4
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
