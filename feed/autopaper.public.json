@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T10:25:33.580763+09:00",
+ "generated_at": "2026-12-15T10:41:12.026840+09:00",
  "updated": "2026-12-15",
  "start": 100000000,
- "cash": 20756803,
- "equity": 98006092,
- "ret_pct": -1.99,
+ "cash": 24382003,
+ "equity": 97967742,
+ "ret_pct": -2.03,
  "positions": [
   {
    "code": "CRAI",
@@ -19,22 +19,7 @@
    "opened": "2026-10-01",
    "pl_krw": 1452346,
    "pl_pct": 41.71,
-   "price_age_min": 5.4
-  },
-  {
-   "code": "323410",
-   "name": "카카오뱅크",
-   "ccy": "KRW",
-   "q": 171,
-   "avg": 20300.0,
-   "price": 21450.0,
-   "stop": 21526.1689,
-   "target": 22731.7747,
-   "half_done": true,
-   "opened": "2026-11-12",
-   "pl_krw": 196650,
-   "pl_pct": 5.67,
-   "price_age_min": 4.6
+   "price_age_min": 5.7
   },
   {
    "code": "BEPC",
@@ -49,7 +34,7 @@
    "opened": "2026-11-13",
    "pl_krw": 770241,
    "pl_pct": 14.04,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "WWD",
@@ -64,7 +49,7 @@
    "opened": "2026-11-16",
    "pl_krw": 362365,
    "pl_pct": 12.13,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "097950",
@@ -72,14 +57,14 @@
    "ccy": "KRW",
    "q": 22,
    "avg": 183200.0,
-   "price": 185300.0,
+   "price": 185500.0,
    "stop": 183200.0,
    "target": 204598.8272,
    "half_done": true,
    "opened": "2026-11-20",
-   "pl_krw": 46200,
-   "pl_pct": 1.15,
-   "price_age_min": 4.6
+   "pl_krw": 50600,
+   "pl_pct": 1.26,
+   "price_age_min": 4.8
   },
   {
    "code": "T",
@@ -94,7 +79,7 @@
    "opened": "2026-11-27",
    "pl_krw": -180140,
    "pl_pct": -1.83,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "WIT",
@@ -109,7 +94,7 @@
    "opened": "2026-12-02",
    "pl_krw": -122833,
    "pl_pct": -0.69,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "WDFC",
@@ -124,7 +109,7 @@
    "opened": "2026-12-03",
    "pl_krw": 165069,
    "pl_pct": 3.29,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "AQN",
@@ -139,7 +124,7 @@
    "opened": "2026-12-10",
    "pl_krw": 31592,
    "pl_pct": 0.26,
-   "price_age_min": 4.6
+   "price_age_min": 4.8
   },
   {
    "code": "GOLF",
@@ -154,7 +139,7 @@
    "opened": "2026-12-12",
    "pl_krw": -56526,
    "pl_pct": -0.72,
-   "price_age_min": 7.3
+   "price_age_min": 7.7
   },
   {
    "code": "ULS",
@@ -169,7 +154,7 @@
    "opened": "2026-12-15",
    "pl_krw": -6698,
    "pl_pct": -0.28,
-   "price_age_min": 7.4
+   "price_age_min": 7.8
   }
  ],
  "pending": [
@@ -228,25 +213,25 @@
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%"
   }
  ],
- "trades": 75,
- "win_trades": 37,
+ "trades": 76,
+ "win_trades": 38,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
  "fx": 1323.78,
  "stats": {
   "all": {
-   "n": 75,
-   "win": 37,
-   "win_rate": 49,
-   "avg_r": -0.04
+   "n": 76,
+   "win": 38,
+   "win_rate": 50,
+   "avg_r": -0.03
   },
   "by_mode": {
    "full": {
-    "n": 42,
-    "win": 21,
-    "win_rate": 50,
-    "avg_r": 0.0
+    "n": 43,
+    "win": 22,
+    "win_rate": 51,
+    "avg_r": 0.02
    },
    "half": {
     "n": 23,
@@ -262,10 +247,10 @@
    }
   },
   "fresh": {
-   "n": 73,
-   "win": 36,
-   "win_rate": 49,
-   "avg_r": -0.04
+   "n": 74,
+   "win": 37,
+   "win_rate": 50,
+   "avg_r": -0.03
   },
   "stale": {
    "n": 2,
@@ -275,10 +260,10 @@
   },
   "by_stage": {
    "3": {
-    "n": 73,
-    "win": 36,
-    "win_rate": 49,
-    "avg_r": -0.03
+    "n": 74,
+    "win": 37,
+    "win_rate": 50,
+    "avg_r": -0.02
    },
    "4": {
     "n": 2,
@@ -289,10 +274,10 @@
   },
   "by_ccy": {
    "KRW": {
-    "n": 13,
-    "win": 4,
-    "win_rate": 31,
-    "avg_r": -0.33
+    "n": 14,
+    "win": 5,
+    "win_rate": 36,
+    "avg_r": -0.25
    },
    "USD": {
     "n": 62,
@@ -305,6 +290,48 @@
   "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "323410",
+   "name": "카카오뱅크",
+   "ccy": "KRW",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 12,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권12% · 체크4/6 · 손절폭6.0%"
+   },
+   "plan": {
+    "entry": 20300.0,
+    "stop": 19084.1126,
+    "target": 22731.7747,
+    "pb": 19470.0,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 20300.0,
+    "q": 342
+   },
+   "exits": [
+    {
+     "d": "2026-11-20",
+     "q": 171,
+     "price": 21600.0,
+     "note": "+1R 절반 익절"
+    },
+    {
+     "d": "2026-12-15",
+     "q": 171,
+     "price": 21200.0,
+     "note": "트레일 스탑(급락 즉시)"
+    }
+   ],
+   "opened": "2026-11-12",
+   "closed": "2026-12-15",
+   "pl": 376200,
+   "r": 0.9
+  },
   {
    "code": "VTOL",
    "name": "Bristow Group, Inc.",
@@ -1420,42 +1447,6 @@
    "closed": "2026-10-19",
    "pl": -480,
    "r": -0.02
-  },
-  {
-   "code": "204320",
-   "name": "HL만도",
-   "ccy": "KRW",
-   "ctx": {
-    "mode": "pullback",
-    "fresh": true,
-    "stage": 3,
-    "rp": 34,
-    "rec": 4,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권34% · 체크4/6 · 손절폭9.9%"
-   },
-   "plan": {
-    "entry": 48000.0,
-    "stop": 43257.4781,
-    "target": 57485.0438,
-    "pb": 46756.25,
-    "tactic": "pullback"
-   },
-   "fill": {
-    "avg": 46756.25,
-    "q": 121
-   },
-   "exits": [
-    {
-     "d": "2026-10-12",
-     "q": 121,
-     "price": 42600.0,
-     "note": "손절"
-    }
-   ],
-   "opened": "2026-09-22",
-   "closed": "2026-10-12",
-   "pl": -502906,
-   "r": -1.19
   }
  ],
  "hist": [
@@ -2113,10 +2104,24 @@
   },
   {
    "d": "2026-12-15",
-   "v": 98006092
+   "v": 97967742
   }
  ],
  "log": [
+  {
+   "d": "2026-12-15",
+   "type": "sell",
+   "code": "323410",
+   "name": "카카오뱅크",
+   "q": 171,
+   "price": 21200.0,
+   "ccy": "KRW",
+   "amt": 3625200,
+   "note": "트레일 스탑(급락 즉시)",
+   "pl": 153900,
+   "pl_pct": 4.4,
+   "r": 0.9
+  },
   {
    "d": "2026-12-15",
    "type": "buy",
@@ -2754,19 +2759,6 @@
    "pl": -23841,
    "pl_pct": -0.2,
    "r": 0.91
-  },
-  {
-   "d": "2026-11-06",
-   "type": "buy",
-   "code": "ZTS",
-   "name": "Zoetis Inc.",
-   "q": 70,
-   "price": 83.06,
-   "ccy": "USD",
-   "amt": 7842658,
-   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권22% · 체크4/6 · 손절폭6.3%",
-   "stop": 77.8186,
-   "target": 93.5428
   }
  ],
  "lane": "bulk",
