@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T01:24:58.141971+09:00",
+ "generated_at": "2026-12-17T01:41:10.456215+09:00",
  "updated": "2026-12-17",
  "start": 100000000,
  "cash": 38271759,
- "equity": 97310218,
- "ret_pct": -2.69,
+ "equity": 97557511,
+ "ret_pct": -2.44,
  "positions": [
   {
    "code": "BEPC",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.47999954223633,
+   "price": 34.619998931884766,
    "stop": 33.13640076293945,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 691553,
-   "pl_pct": 12.31,
-   "price_age_min": 4.1
+   "pl_krw": 717166,
+   "pl_pct": 12.77,
+   "price_age_min": 0.4
   },
   {
    "code": "WWD",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 355.1499938964844,
+   "price": 356.4849853515625,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 311389,
-   "pl_pct": 10.18,
-   "price_age_min": 4.1
+   "pl_krw": 324053,
+   "pl_pct": 10.6,
+   "price_age_min": 0.4
   },
   {
    "code": "T",
@@ -42,14 +42,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.135099411010742,
+   "price": 22.200899124145508,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -366589,
-   "pl_pct": -3.63,
-   "price_age_min": 4.1
+   "pl_krw": -337698,
+   "pl_pct": -3.35,
+   "price_age_min": 0.4
   },
   {
    "code": "AQN",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.724999904632568,
+   "price": 5.744999885559082,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": -64683,
-   "pl_pct": -0.52,
-   "price_age_min": 4.1
+   "pl_krw": -21561,
+   "pl_pct": -0.17,
+   "price_age_min": 0.4
   },
   {
    "code": "GOLF",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 81.52999877929688,
+   "price": 82.2699966430664,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -274155,
-   "pl_pct": -3.42,
-   "price_age_min": 5.8
+   "pl_krw": -203956,
+   "pl_pct": -2.55,
+   "price_age_min": 0.4
   },
   {
    "code": "ULS",
@@ -87,14 +87,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 77.42500305175781,
+   "price": 77.69000244140625,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": -76832,
-   "pl_pct": -3.09,
-   "price_age_min": 4.1
+   "pl_krw": -68573,
+   "pl_pct": -2.75,
+   "price_age_min": 0.3
   },
   {
    "code": "BNL",
@@ -102,14 +102,14 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 17.975000381469727,
+   "price": 18.06999969482422,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": -8470,
-   "pl_pct": -0.14,
-   "price_age_min": 7.0
+   "pl_krw": 23716,
+   "pl_pct": 0.39,
+   "price_age_min": 0.3
   },
   {
    "code": "WD",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 82,
    "avg": 45.27,
-   "price": 45.119998931884766,
+   "price": 45.01499938964844,
    "stop": 41.9594,
    "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": -16669,
-   "pl_pct": -0.33,
-   "price_age_min": 6.8
+   "pl_krw": -28337,
+   "pl_pct": -0.56,
+   "price_age_min": 0.3
   },
   {
    "code": "WLDN",
@@ -132,14 +132,14 @@
    "ccy": "USD",
    "q": 61,
    "avg": 74.6,
-   "price": 73.1500015258789,
+   "price": 73.61000061035156,
    "stop": 68.7882,
    "target": 86.2235,
    "half_done": false,
    "opened": "2026-12-17",
-   "pl_krw": -119866,
-   "pl_pct": -1.94,
-   "price_age_min": 5.9
+   "pl_krw": -81840,
+   "pl_pct": -1.33,
+   "price_age_min": 0.3
   }
  ],
  "pending": [
@@ -2142,7 +2142,7 @@
   },
   {
    "d": "2026-12-17",
-   "v": 97310218
+   "v": 97557511
   }
  ],
  "log": [
@@ -2797,6 +2797,6 @@
    "r": 3.15
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
