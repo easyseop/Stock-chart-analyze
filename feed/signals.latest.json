@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T21:41:35+09:00",
+ "generated_at": "2026-12-16T22:29:05+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -1331,6 +1331,34 @@
    "tactic": null
   },
   {
+   "id": "MAA-2026-12-16-watch",
+   "code": "MAA",
+   "name": "Mid-America Apartment Communities, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 2,
+   "price": 116.65,
+   "entry": 116.65,
+   "stop": 112.3157,
+   "target": 125.3187,
+   "shares_1pct": 23,
+   "range_pos": 0.1511,
+   "norm": -5.7,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": 0.0056,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 3.7,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 3.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   }
+  },
+  {
    "id": "001450-2026-12-16-watch",
    "code": "001450",
    "name": "현대해상",
@@ -1356,34 +1384,6 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.5% · 단기 이격) — <b>37,235원 눌림 지정가만</b>. 눌리면 손절폭 6.1%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
-   "id": "MAA-2026-12-16-watch",
-   "code": "MAA",
-   "name": "Mid-America Apartment Communities, Inc.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 2,
-   "price": 116.65,
-   "entry": 116.65,
-   "stop": 112.3157,
-   "target": 125.3187,
-   "shares_1pct": 23,
-   "range_pos": 0.1511,
-   "norm": -15.1,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": 0.0056,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 3.7,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 3.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    }
   },
   {
@@ -1786,6 +1786,34 @@
    }
   },
   {
+   "id": "NRG-2026-12-16-watch",
+   "code": "NRG",
+   "name": "NRG Energy, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 100.94,
+   "entry": 100.94,
+   "stop": 91.4069,
+   "target": 120.0062,
+   "shares_1pct": 10,
+   "range_pos": 0.193,
+   "norm": -0.0,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": -0.0165,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 9.4,
+    "pb_price": 99.6315,
+    "pb_stop_pct": 8.3,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 9.4%) — <b>$99.63 눌림 지정가만</b>. 눌리면 손절폭 8.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
    "id": "ROL-2026-12-16-watch",
    "code": "ROL",
    "name": "Rollins, Inc.",
@@ -1842,31 +1870,31 @@
    }
   },
   {
-   "id": "NRG-2026-12-16-watch",
-   "code": "NRG",
-   "name": "NRG Energy, Inc.",
+   "id": "GOLF-2026-12-16-watch",
+   "code": "GOLF",
+   "name": "Acushnet Holdings Corp.",
    "ccy": "USD",
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 100.94,
-   "entry": 100.94,
-   "stop": 91.4069,
-   "target": 120.0062,
-   "shares_1pct": 10,
-   "range_pos": 0.193,
+   "price": 82.12,
+   "entry": 82.12,
+   "stop": 76.8472,
+   "target": 92.6657,
+   "shares_1pct": 18,
+   "range_pos": 0.121,
    "norm": -9.4,
-   "bear_share": 0.25,
+   "bear_share": 0.375,
    "fresh": true,
-   "break_gap": -0.0165,
-   "earnings_d": null,
+   "break_gap": -0.0102,
+   "earnings_d": 71,
    "tactic": {
-    "stop_pct": 9.4,
-    "pb_price": 99.6315,
-    "pb_stop_pct": 8.3,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 9.4%) — <b>$99.63 눌림 지정가만</b>. 눌리면 손절폭 8.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "stop_pct": 6.4,
+    "pb_price": 79.8994,
+    "pb_stop_pct": 3.8,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 6.4% — 절반은 현재가, 절반은 눌림 $79.90 지정가(거기선 손절폭 3.8%)"
    }
   },
   {
@@ -1982,6 +2010,34 @@
    }
   },
   {
+   "id": "PFSI-2026-12-16-watch",
+   "code": "PFSI",
+   "name": "PennyMac Financial Services, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 61.24,
+   "entry": 61.24,
+   "stop": 56.8344,
+   "target": 70.0512,
+   "shares_1pct": 22,
+   "range_pos": 0.0362,
+   "norm": -15.1,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": -0.0021,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.2,
+    "pb_price": 58.058,
+    "pb_stop_pct": 2.1,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.2% — 절반은 현재가, 절반은 눌림 $58.06 지정가(거기선 손절폭 2.1%)"
+   }
+  },
+  {
    "id": "DCO-2026-12-16-watch",
    "code": "DCO",
    "name": "Ducommun Incorporated",
@@ -2010,34 +2066,6 @@
    }
   },
   {
-   "id": "GOLF-2026-12-16-watch",
-   "code": "GOLF",
-   "name": "Acushnet Holdings Corp.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 82.12,
-   "entry": 82.12,
-   "stop": 76.8472,
-   "target": 92.6657,
-   "shares_1pct": 18,
-   "range_pos": 0.121,
-   "norm": -18.9,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": -0.0102,
-   "earnings_d": 71,
-   "tactic": {
-    "stop_pct": 6.4,
-    "pb_price": 79.8994,
-    "pb_stop_pct": 3.8,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 6.4% — 절반은 현재가, 절반은 눌림 $79.90 지정가(거기선 손절폭 3.8%)"
-   }
-  },
-  {
    "id": "PLD-2026-12-16-watch",
    "code": "PLD",
    "name": "Prologis, Inc.",
@@ -2057,34 +2085,6 @@
    "break_gap": -0.0082,
    "earnings_d": null,
    "tactic": null
-  },
-  {
-   "id": "PFSI-2026-12-16-watch",
-   "code": "PFSI",
-   "name": "PennyMac Financial Services, Inc.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 61.24,
-   "entry": 61.24,
-   "stop": 56.8344,
-   "target": 70.0512,
-   "shares_1pct": 22,
-   "range_pos": 0.0362,
-   "norm": -24.5,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0021,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.2,
-    "pb_price": 58.058,
-    "pb_stop_pct": 2.1,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.2% — 절반은 현재가, 절반은 눌림 $58.06 지정가(거기선 손절폭 2.1%)"
-   }
   },
   {
    "id": "MCRI-2026-12-16-watch",
@@ -2415,7 +2415,7 @@
    "target": 10.7643,
    "shares_1pct": 100,
    "range_pos": 0.2943,
-   "norm": -18.9,
+   "norm": -9.4,
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1149,
