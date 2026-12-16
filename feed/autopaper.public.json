@@ -1,39 +1,24 @@
 {
- "generated_at": "2026-12-17T00:16:07.937827+09:00",
+ "generated_at": "2026-12-17T00:36:11.675152+09:00",
  "updated": "2026-12-17",
  "start": 100000000,
- "cash": 22424841,
- "equity": 97475973,
- "ret_pct": -2.52,
+ "cash": 38271759,
+ "equity": 97452998,
+ "ret_pct": -2.55,
  "positions": [
-  {
-   "code": "CRAI",
-   "name": "CRA International,Inc.",
-   "ccy": "USD",
-   "q": 16,
-   "avg": 164.4,
-   "price": 222.5,
-   "stop": 223.74529572753906,
-   "target": 186.8795,
-   "half_done": true,
-   "opened": "2026-10-01",
-   "pl_krw": 1259785,
-   "pl_pct": 35.34,
-   "price_age_min": 0.4
-  },
   {
    "code": "BEPC",
    "name": "Brookfield Renewable Corporation Brookfiel",
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.720001220703125,
+   "price": 34.5,
    "stop": 33.13640076293945,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 735462,
-   "pl_pct": 13.09,
+   "pl_krw": 695212,
+   "pl_pct": 12.38,
    "price_age_min": 0.4
   },
   {
@@ -42,13 +27,13 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 356.2300109863281,
+   "price": 354.6499938964844,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 321634,
-   "pl_pct": 10.52,
+   "pl_krw": 306646,
+   "pl_pct": 10.03,
    "price_age_min": 0.4
   },
   {
@@ -57,28 +42,13 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.125,
+   "price": 22.075000762939453,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -371024,
-   "pl_pct": -3.68,
-   "price_age_min": 0.4
-  },
-  {
-   "code": "WIT",
-   "name": "Wipro Limited",
-   "ccy": "USD",
-   "q": 6186,
-   "avg": 2.185,
-   "price": 2.0450000762939453,
-   "stop": 2.066,
-   "target": 2.4231,
-   "half_done": false,
-   "opened": "2026-12-02",
-   "pl_krw": -1173648,
-   "pl_pct": -6.41,
+   "pl_krw": -392978,
+   "pl_pct": -3.9,
    "price_age_min": 0.4
   },
   {
@@ -87,13 +57,13 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.775000095367432,
+   "price": 5.75,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": 43122,
-   "pl_pct": 0.35,
+   "pl_krw": -10781,
+   "pl_pct": -0.09,
    "price_age_min": 0.4
   },
   {
@@ -102,14 +72,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 80.6500015258789,
+   "price": 81.0250015258789,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -357634,
-   "pl_pct": -4.47,
-   "price_age_min": 0.4
+   "pl_krw": -322061,
+   "pl_pct": -4.02,
+   "price_age_min": 0.3
   },
   {
    "code": "ULS",
@@ -117,14 +87,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 77.54000091552734,
+   "price": 77.80999755859375,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": -73248,
-   "pl_pct": -2.94,
-   "price_age_min": 0.4
+   "pl_krw": -64832,
+   "pl_pct": -2.6,
+   "price_age_min": 0.3
   },
   {
    "code": "BNL",
@@ -132,14 +102,14 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 17.989999771118164,
+   "price": 18.0049991607666,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": -3388,
-   "pl_pct": -0.06,
-   "price_age_min": 0.4
+   "pl_krw": 1694,
+   "pl_pct": 0.03,
+   "price_age_min": 0.3
   },
   {
    "code": "WD",
@@ -147,14 +117,29 @@
    "ccy": "USD",
    "q": 82,
    "avg": 45.27,
-   "price": 45.20000076293945,
+   "price": 45.31999969482422,
    "stop": 41.9594,
    "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": -7779,
-   "pl_pct": -0.15,
-   "price_age_min": 0.4
+   "pl_krw": 5556,
+   "pl_pct": 0.11,
+   "price_age_min": 0.3
+  },
+  {
+   "code": "WLDN",
+   "name": "Willdan Group, Inc.",
+   "ccy": "USD",
+   "q": 61,
+   "avg": 74.6,
+   "price": 74.5999984741211,
+   "stop": 68.7882,
+   "target": 86.2235,
+   "half_done": false,
+   "opened": "2026-12-17",
+   "pl_krw": 0,
+   "pl_pct": -0.0,
+   "price_age_min": 0.3
   }
  ],
  "pending": [
@@ -211,33 +196,60 @@
     "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%"
    },
    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%"
+  },
+  {
+   "code": "WLDN",
+   "name": "Willdan Group, Inc.",
+   "ccy": "USD",
+   "limit": 70.5867,
+   "stop": 68.7882,
+   "target": 86.2235,
+   "q": 62,
+   "created": "2026-12-17",
+   "atr": 2.9059,
+   "plan": {
+    "entry": 74.6,
+    "stop": 68.7882,
+    "target": 86.2235,
+    "pb": 70.5867,
+    "tactic": "half"
+   },
+   "ctx": {
+    "mode": "half",
+    "fresh": true,
+    "stage": 3,
+    "rp": 17,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭7.8%"
+   },
+   "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭7.8%"
   }
  ],
- "trades": 78,
- "win_trades": 40,
+ "trades": 80,
+ "win_trades": 41,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
  "fx": 1355.19,
  "stats": {
   "all": {
-   "n": 78,
-   "win": 40,
+   "n": 80,
+   "win": 41,
    "win_rate": 51,
-   "avg_r": -0.01
+   "avg_r": 0.01
   },
   "by_mode": {
    "full": {
-    "n": 45,
+    "n": 46,
     "win": 24,
-    "win_rate": 53,
-    "avg_r": 0.04
+    "win_rate": 52,
+    "avg_r": 0.02
    },
    "half": {
-    "n": 23,
-    "win": 12,
-    "win_rate": 52,
-    "avg_r": 0.04
+    "n": 24,
+    "win": 13,
+    "win_rate": 54,
+    "avg_r": 0.17
    },
    "pullback": {
     "n": 10,
@@ -247,10 +259,10 @@
    }
   },
   "fresh": {
-   "n": 76,
-   "win": 39,
+   "n": 78,
+   "win": 40,
    "win_rate": 51,
-   "avg_r": -0.01
+   "avg_r": 0.01
   },
   "stale": {
    "n": 2,
@@ -260,10 +272,10 @@
   },
   "by_stage": {
    "3": {
-    "n": 76,
-    "win": 39,
+    "n": 78,
+    "win": 40,
     "win_rate": 51,
-    "avg_r": -0.01
+    "avg_r": 0.02
    },
    "4": {
     "n": 2,
@@ -280,16 +292,94 @@
     "avg_r": -0.2
    },
    "USD": {
-    "n": 63,
-    "win": 34,
+    "n": 65,
+    "win": 35,
     "win_rate": 54,
-    "avg_r": 0.03
+    "avg_r": 0.06
    }
   },
-  "slip_entry_pct": -0.34,
+  "slip_entry_pct": -0.33,
   "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "WIT",
+   "name": "Wipro Limited",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 40,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권40% · 체크4/6 · 손절폭5.4%"
+   },
+   "plan": {
+    "entry": 2.185,
+    "stop": 2.066,
+    "target": 2.4231,
+    "pb": null,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 2.185,
+    "q": 6186
+   },
+   "exits": [
+    {
+     "d": "2026-12-17",
+     "q": 6186,
+     "price": 2.05,
+     "note": "손절"
+    }
+   ],
+   "opened": "2026-12-02",
+   "closed": "2026-12-17",
+   "pl": -1131733,
+   "r": -1.16
+  },
+  {
+   "code": "CRAI",
+   "name": "CRA International,Inc.",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "half",
+    "fresh": true,
+    "stage": 3,
+    "rp": 34,
+    "rec": 6,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권34% · 체크6/6 · 손절폭6.8%"
+   },
+   "plan": {
+    "entry": 164.4,
+    "stop": 153.1602,
+    "target": 186.8795,
+    "pb": 153.8019,
+    "tactic": "half"
+   },
+   "fill": {
+    "avg": 164.4,
+    "q": 31
+   },
+   "exits": [
+    {
+     "d": "2026-10-09",
+     "q": 15,
+     "price": 176.17,
+     "note": "+1R 절반 익절"
+    },
+    {
+     "d": "2026-12-17",
+     "q": 16,
+     "price": 222.6752,
+     "note": "트레일 스탑"
+    }
+   ],
+   "opened": "2026-10-01",
+   "closed": "2026-12-17",
+   "pl": 1500510,
+   "r": 3.18
+  },
   {
    "code": "WDFC",
    "name": "WD-40 Company",
@@ -1387,78 +1477,6 @@
    "closed": "2026-10-22",
    "pl": -317842,
    "r": -0.68
-  },
-  {
-   "code": "088980",
-   "name": "맥쿼리인프라",
-   "ccy": "KRW",
-   "ctx": {
-    "mode": "full",
-    "fresh": true,
-    "stage": 3,
-    "rp": 18,
-    "rec": 6,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권18% · 체크6/6 · 손절폭3.0%"
-   },
-   "plan": {
-    "entry": 9790.0,
-    "stop": 9496.3,
-    "target": 10377.4,
-    "pb": 9690.0,
-    "tactic": "full"
-   },
-   "fill": {
-    "avg": 9790.0,
-    "q": 642
-   },
-   "exits": [
-    {
-     "d": "2026-10-22",
-     "q": 642,
-     "price": 9730.0,
-     "note": "타임 스탑(+1R 미도달)"
-    }
-   ],
-   "opened": "2026-10-01",
-   "closed": "2026-10-22",
-   "pl": -38520,
-   "r": -0.2
-  },
-  {
-   "code": "DOV",
-   "name": "Dover Corporation",
-   "ccy": "USD",
-   "ctx": {
-    "mode": "full",
-    "fresh": true,
-    "stage": 3,
-    "rp": 39,
-    "rec": 4,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권39% · 체크4/6 · 손절폭4.3%"
-   },
-   "plan": {
-    "entry": 189.45,
-    "stop": 181.2117,
-    "target": 205.9266,
-    "pb": 184.82,
-    "tactic": "full"
-   },
-   "fill": {
-    "avg": 189.45,
-    "q": 31
-   },
-   "exits": [
-    {
-     "d": "2026-10-21",
-     "q": 31,
-     "price": 197.88,
-     "note": "타임 스탑(+1R 미도달)"
-    }
-   ],
-   "opened": "2026-09-30",
-   "closed": "2026-10-21",
-   "pl": 346534,
-   "r": 1.0
   }
  ],
  "hist": [
@@ -2124,10 +2142,51 @@
   },
   {
    "d": "2026-12-17",
-   "v": 97475973
+   "v": 97452998
   }
  ],
  "log": [
+  {
+   "d": "2026-12-17",
+   "type": "buy",
+   "code": "WLDN",
+   "name": "Willdan Group, Inc.",
+   "q": 61,
+   "price": 74.6,
+   "ccy": "USD",
+   "amt": 6166927,
+   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭7.8%",
+   "stop": 68.7882,
+   "target": 86.2235
+  },
+  {
+   "d": "2026-12-17",
+   "type": "sell",
+   "code": "WIT",
+   "name": "Wipro Limited",
+   "q": 6186,
+   "price": 2.05,
+   "ccy": "USD",
+   "amt": 17185570,
+   "note": "손절",
+   "pl": -1131733,
+   "pl_pct": -6.2,
+   "r": -1.16
+  },
+  {
+   "d": "2026-12-17",
+   "type": "sell",
+   "code": "CRAI",
+   "name": "CRA International,Inc.",
+   "q": 16,
+   "price": 222.6752,
+   "ccy": "USD",
+   "amt": 4828275,
+   "note": "트레일 스탑",
+   "pl": 1263583,
+   "pl_pct": 35.4,
+   "r": 3.18
+  },
   {
    "d": "2026-12-16",
    "type": "buy",
@@ -2736,46 +2795,6 @@
    "pl": 471977,
    "pl_pct": 7.2,
    "r": 3.15
-  },
-  {
-   "d": "2026-11-12",
-   "type": "buy",
-   "code": "323410",
-   "name": "카카오뱅크",
-   "q": 342,
-   "price": 20300.0,
-   "ccy": "KRW",
-   "amt": 6942600,
-   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권12% · 체크4/6 · 손절폭6.0%",
-   "stop": 19084.1126,
-   "target": 22731.7747
-  },
-  {
-   "d": "2026-11-12",
-   "type": "sell",
-   "code": "251270",
-   "name": "넷마블",
-   "q": 206,
-   "price": 33200.0,
-   "ccy": "KRW",
-   "amt": 6839200,
-   "note": "타임 스탑(+1R 미도달)",
-   "pl": -257500,
-   "pl_pct": -3.6,
-   "r": -0.55
-  },
-  {
-   "d": "2026-11-11",
-   "type": "buy",
-   "code": "DOLE",
-   "name": "Dole plc",
-   "q": 154,
-   "price": 14.0,
-   "ccy": "USD",
-   "amt": 2894840,
-   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권35% · 체크4/6 · 손절폭5.8%",
-   "stop": 13.1868,
-   "target": 15.6265
   }
  ],
  "lane": "fast",
