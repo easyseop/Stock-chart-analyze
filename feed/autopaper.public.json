@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T23:31:23.358790+09:00",
+ "generated_at": "2026-12-16T23:51:11.379960+09:00",
  "updated": "2026-12-16",
  "start": 100000000,
- "cash": 22374858,
- "equity": 97272344,
- "ret_pct": -2.73,
+ "cash": 22424841,
+ "equity": 97240662,
+ "ret_pct": -2.76,
  "positions": [
   {
    "code": "CRAI",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 16,
    "avg": 164.4,
-   "price": 227.0,
+   "price": 225.6999969482422,
    "stop": 223.74529572753906,
    "target": 186.8795,
    "half_done": true,
    "opened": "2026-10-01",
-   "pl_krw": 1342354,
-   "pl_pct": 38.08,
-   "price_age_min": 0.5
+   "pl_krw": 1314478,
+   "pl_pct": 37.29,
+   "price_age_min": 0.4
   },
   {
    "code": "BEPC",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.83000183105469,
+   "price": 35.064998626708984,
    "stop": 33.13640076293945,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 747234,
-   "pl_pct": 13.45,
-   "price_age_min": 0.5
+   "pl_krw": 789752,
+   "pl_pct": 14.22,
+   "price_age_min": 0.4
   },
   {
    "code": "WWD",
@@ -42,14 +42,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 357.260009765625,
+   "price": 353.260009765625,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 327742,
-   "pl_pct": 10.84,
-   "price_age_min": 0.5
+   "pl_krw": 290216,
+   "pl_pct": 9.6,
+   "price_age_min": 0.4
   },
   {
    "code": "T",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 324,
    "avg": 22.97,
-   "price": 22.299999237060547,
+   "price": 22.2450008392334,
    "stop": 21.8435,
    "target": 25.2229,
    "half_done": false,
    "opened": "2026-11-27",
-   "pl_krw": -290933,
-   "pl_pct": -2.92,
-   "price_age_min": 0.5
+   "pl_krw": -314815,
+   "pl_pct": -3.16,
+   "price_age_min": 0.4
   },
   {
    "code": "WIT",
@@ -72,28 +72,13 @@
    "ccy": "USD",
    "q": 6186,
    "avg": 2.185,
-   "price": 2.0899999141693115,
+   "price": 2.0799999237060547,
    "stop": 2.066,
    "target": 2.4231,
    "half_done": false,
    "opened": "2026-12-02",
-   "pl_krw": -787602,
-   "pl_pct": -4.35,
-   "price_age_min": 0.5
-  },
-  {
-   "code": "WDFC",
-   "name": "WD-40 Company",
-   "ccy": "USD",
-   "q": 17,
-   "avg": 222.775,
-   "price": 222.2100067138672,
-   "stop": 222.775,
-   "target": 246.7733,
-   "half_done": true,
-   "opened": "2026-12-03",
-   "pl_krw": -12873,
-   "pl_pct": -0.25,
+   "pl_krw": -870507,
+   "pl_pct": -4.81,
    "price_age_min": 0.4
   },
   {
@@ -102,13 +87,13 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.760000228881836,
+   "price": 5.78000020980835,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": 10662,
-   "pl_pct": 0.09,
+   "pl_krw": 53307,
+   "pl_pct": 0.43,
    "price_age_min": 0.4
   },
   {
@@ -117,13 +102,13 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 80.8949966430664,
+   "price": 81.95999908447266,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -330697,
-   "pl_pct": -4.18,
+   "pl_krw": -230784,
+   "pl_pct": -2.91,
    "price_age_min": 0.4
   },
   {
@@ -132,13 +117,13 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 77.9000015258789,
+   "price": 77.45999908447266,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": -61341,
-   "pl_pct": -2.49,
+   "pl_krw": -74904,
+   "pl_pct": -3.04,
    "price_age_min": 0.4
   },
   {
@@ -147,9 +132,24 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 18.0,
+   "price": 18.020000457763672,
    "stop": 17.2786,
    "target": 19.4429,
+   "half_done": false,
+   "opened": "2026-12-16",
+   "pl_krw": 6701,
+   "pl_pct": 0.11,
+   "price_age_min": 0.4
+  },
+  {
+   "code": "WD",
+   "name": "Walker & Dunlop, Inc",
+   "ccy": "USD",
+   "q": 82,
+   "avg": 45.27,
+   "price": 45.27000045776367,
+   "stop": 41.9594,
+   "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
    "pl_krw": 0,
@@ -213,25 +213,25 @@
    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%"
   }
  ],
- "trades": 77,
- "win_trades": 39,
+ "trades": 78,
+ "win_trades": 40,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
  "fx": 1340.21,
  "stats": {
   "all": {
-   "n": 77,
-   "win": 39,
+   "n": 78,
+   "win": 40,
    "win_rate": 51,
-   "avg_r": -0.02
+   "avg_r": -0.01
   },
   "by_mode": {
    "full": {
-    "n": 44,
-    "win": 23,
-    "win_rate": 52,
-    "avg_r": 0.03
+    "n": 45,
+    "win": 24,
+    "win_rate": 53,
+    "avg_r": 0.04
    },
    "half": {
     "n": 23,
@@ -247,10 +247,10 @@
    }
   },
   "fresh": {
-   "n": 75,
-   "win": 38,
+   "n": 76,
+   "win": 39,
    "win_rate": 51,
-   "avg_r": -0.02
+   "avg_r": -0.01
   },
   "stale": {
    "n": 2,
@@ -260,8 +260,8 @@
   },
   "by_stage": {
    "3": {
-    "n": 75,
-    "win": 38,
+    "n": 76,
+    "win": 39,
     "win_rate": 51,
     "avg_r": -0.01
    },
@@ -280,16 +280,58 @@
     "avg_r": -0.2
    },
    "USD": {
-    "n": 62,
-    "win": 33,
-    "win_rate": 53,
-    "avg_r": 0.02
+    "n": 63,
+    "win": 34,
+    "win_rate": 54,
+    "avg_r": 0.03
    }
   },
   "slip_entry_pct": -0.34,
   "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "WDFC",
+   "name": "WD-40 Company",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 38,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭5.4%"
+   },
+   "plan": {
+    "entry": 222.775,
+    "stop": 210.7758,
+    "target": 246.7733,
+    "pb": null,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 222.775,
+    "q": 33
+   },
+   "exits": [
+    {
+     "d": "2026-12-07",
+     "q": 16,
+     "price": 236.0,
+     "note": "+1R 절반 익절"
+    },
+    {
+     "d": "2026-12-16",
+     "q": 17,
+     "price": 220.555,
+     "note": "본전 스탑"
+    }
+   ],
+   "opened": "2026-12-03",
+   "closed": "2026-12-16",
+   "pl": 228326,
+   "r": 0.43
+  },
   {
    "code": "097950",
    "name": "CJ제일제당",
@@ -1417,42 +1459,6 @@
    "closed": "2026-10-21",
    "pl": 346534,
    "r": 1.0
-  },
-  {
-   "code": "TEL",
-   "name": "TE Connectivity plc",
-   "ccy": "USD",
-   "ctx": {
-    "mode": "full",
-    "fresh": true,
-    "stage": 3,
-    "rp": 38,
-    "rec": 6,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크6/6 · 손절폭5.4%"
-   },
-   "plan": {
-    "entry": 213.675,
-    "stop": 202.2342,
-    "target": 236.5566,
-    "pb": null,
-    "tactic": "full"
-   },
-   "fill": {
-    "avg": 213.675,
-    "q": 18
-   },
-   "exits": [
-    {
-     "d": "2026-10-21",
-     "q": 18,
-     "price": 213.76,
-     "note": "타임 스탑(+1R 미도달)"
-    }
-   ],
-   "opened": "2026-09-30",
-   "closed": "2026-10-21",
-   "pl": 2029,
-   "r": 0.01
   }
  ],
  "hist": [
@@ -2114,10 +2120,37 @@
   },
   {
    "d": "2026-12-16",
-   "v": 97272344
+   "v": 97240662
   }
  ],
  "log": [
+  {
+   "d": "2026-12-16",
+   "type": "buy",
+   "code": "WD",
+   "name": "Walker & Dunlop, Inc",
+   "q": 82,
+   "price": 45.27,
+   "ccy": "USD",
+   "amt": 4975047,
+   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권40% · 체크4/6 · 손절폭7.3%",
+   "stop": 41.9594,
+   "target": 51.8912
+  },
+  {
+   "d": "2026-12-16",
+   "type": "sell",
+   "code": "WDFC",
+   "name": "WD-40 Company",
+   "q": 17,
+   "price": 220.555,
+   "ccy": "USD",
+   "amt": 5025030,
+   "note": "본전 스탑",
+   "pl": -50580,
+   "pl_pct": -1.0,
+   "r": 0.43
+  },
   {
    "d": "2026-12-16",
    "type": "buy",
@@ -2739,33 +2772,6 @@
    "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권35% · 체크4/6 · 손절폭5.8%",
    "stop": 13.1868,
    "target": 15.6265
-  },
-  {
-   "d": "2026-11-11",
-   "type": "sell",
-   "code": "ALC",
-   "name": "Alcon Inc.",
-   "q": 27,
-   "price": 73.6975,
-   "ccy": "USD",
-   "amt": 2671728,
-   "note": "트레일 스탑",
-   "pl": 87641,
-   "pl_pct": 3.4,
-   "r": 1.0
-  },
-  {
-   "d": "2026-11-09",
-   "type": "buy",
-   "code": "SGI",
-   "name": "Somnigroup International Inc.",
-   "q": 135,
-   "price": 64.7551,
-   "ccy": "USD",
-   "amt": 11920945,
-   "note": "눌림 지정가 체결 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭8.0%",
-   "stop": 61.4085,
-   "target": 77.433
   }
  ],
  "lane": "fast",
