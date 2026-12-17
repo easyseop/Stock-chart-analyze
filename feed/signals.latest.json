@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T12:43:02+09:00",
+ "generated_at": "2026-12-17T12:51:05+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -72,13 +72,13 @@
   "ok": 17,
   "watch": 109,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 596,
+   "밸류영역 밖(지지대 아님)": 594,
    "추락 중(범위 1%)": 366,
-   "추락 중(범위 0%)": 299,
-   "추락 중(범위 2%)": 263,
+   "추락 중(범위 0%)": 300,
+   "추락 중(범위 2%)": 261,
    "추락 중(범위 3%)": 194,
+   "추락 중(범위 4%)": 172,
    "매물대 정보 없음": 171,
-   "추락 중(범위 4%)": 170,
    "추락 중(범위 5%)": 150
   }
  },
@@ -259,24 +259,24 @@
    "group": "now",
    "entry_kind": "now",
    "stage": 3,
-   "price": 68000.0,
-   "entry": 68000.0,
-   "stop": 62877.7689,
-   "target": 78244.4622,
+   "price": 68100.0,
+   "entry": 68100.0,
+   "stop": 62977.7689,
+   "target": 78344.4622,
    "shares_1pct": 19,
-   "range_pos": 0.176,
+   "range_pos": 0.1779,
    "norm": 4.7,
    "bear_share": 0.25,
    "fresh": false,
-   "break_gap": 0.0587,
+   "break_gap": 0.0603,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 7.5,
     "pb_price": 66433.3333,
-    "pb_stop_pct": 5.4,
+    "pb_stop_pct": 5.2,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — <b>66,433원 눌림 지정가만</b>. 눌리면 손절폭 5.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — <b>66,433원 눌림 지정가만</b>. 눌리면 손절폭 5.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -1525,34 +1525,6 @@
    "tactic": null
   },
   {
-   "id": "088350-2026-12-17-watch",
-   "code": "088350",
-   "name": "한화생명",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 2,
-   "price": 3855.0,
-   "entry": 3855.0,
-   "stop": 3490.5598,
-   "target": 4583.8803,
-   "shares_1pct": 274,
-   "range_pos": 0.1875,
-   "norm": -43.4,
-   "bear_share": 0.5,
-   "fresh": true,
-   "break_gap": 0.0056,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 9.5,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 9.5% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
-  },
-  {
    "id": "ALNY-2026-12-17-watch",
    "code": "ALNY",
    "name": "Alnylam Pharmaceuticals, Inc.",
@@ -1644,24 +1616,24 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 2,
-   "price": 177000.0,
-   "entry": 177000.0,
-   "stop": 154581.5362,
-   "target": 221836.9277,
+   "price": 176800.0,
+   "entry": 176800.0,
+   "stop": 154381.5362,
+   "target": 221636.9277,
    "shares_1pct": 4,
-   "range_pos": 0.0963,
+   "range_pos": 0.0955,
    "norm": -59.0,
    "bear_share": 0.5,
    "fresh": true,
-   "break_gap": 0.01,
+   "break_gap": 0.0088,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 12.7,
     "pb_price": 172233.3333,
-    "pb_stop_pct": 10.2,
+    "pb_stop_pct": 10.4,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 12.7%) — <b>172,233원 눌림 지정가만</b>. 눌리면 손절폭 10.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 12.7%) — <b>172,233원 눌림 지정가만</b>. 눌리면 손절폭 10.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -2050,21 +2022,21 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 9460.0,
-   "entry": 9460.0,
-   "stop": 9176.2,
-   "target": 10027.6,
-   "shares_1pct": 352,
-   "range_pos": 0.0545,
+   "price": 9470.0,
+   "entry": 9470.0,
+   "stop": 9185.9,
+   "target": 10038.2,
+   "shares_1pct": 351,
+   "range_pos": 0.0584,
    "norm": -0.0,
    "bear_share": 0.25,
    "fresh": true,
-   "break_gap": -0.0148,
+   "break_gap": -0.0138,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 3.0,
     "pb_price": 9380.0,
-    "pb_stop_pct": 2.2,
+    "pb_stop_pct": 2.1,
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
@@ -2509,6 +2481,34 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.5%) — <b>$12.28 눌림 지정가만</b>. 눌리면 손절폭 3.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   }
+  },
+  {
+   "id": "088350-2026-12-17-watch",
+   "code": "088350",
+   "name": "한화생명",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 3850.0,
+   "entry": 3850.0,
+   "stop": 3485.5598,
+   "target": 4578.8803,
+   "shares_1pct": 274,
+   "range_pos": 0.1864,
+   "norm": -38.7,
+   "bear_share": 0.5,
+   "fresh": true,
+   "break_gap": 0.0042,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 9.5,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 9.5% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
    }
   },
   {
