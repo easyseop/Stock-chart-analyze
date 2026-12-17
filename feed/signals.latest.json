@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T06:41:00+09:00",
+ "generated_at": "2026-12-18T07:23:53+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -52,34 +52,6 @@
  },
  "signals": [
   {
-   "id": "145020-2026-12-18-now",
-   "code": "145020",
-   "name": "휴젤",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 207500.0,
-   "entry": 207500.0,
-   "stop": 189219.4978,
-   "target": 244061.0044,
-   "shares_1pct": 5,
-   "range_pos": 0.3025,
-   "norm": -0.0,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": 0.0402,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 8.8,
-    "pb_price": 198936.4,
-    "pb_stop_pct": 4.9,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 8.8%) — <b>198,936원 눌림 지정가만</b>. 눌리면 손절폭 4.9%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
-  },
-  {
    "id": "BNL-2026-12-18-now",
    "code": "BNL",
    "name": "Broadstone Net Lease, Inc.",
@@ -105,6 +77,34 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   }
+  },
+  {
+   "id": "145020-2026-12-18-now",
+   "code": "145020",
+   "name": "휴젤",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 202500.0,
+   "entry": 202500.0,
+   "stop": 183982.3908,
+   "target": 239535.2183,
+   "shares_1pct": 5,
+   "range_pos": 0.268,
+   "norm": -9.4,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": 0.0207,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 9.1,
+    "pb_price": 198936.4,
+    "pb_stop_pct": 7.5,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 9.1%) — <b>198,936원 눌림 지정가만</b>. 눌리면 손절폭 7.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -806,6 +806,46 @@
    "trend_above_200": false
   },
   {
+   "id": "WD-2026-12-18-shelf-watch",
+   "code": "WD",
+   "name": "Walker & Dunlop, Inc",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 46.93,
+   "entry": 46.93,
+   "stop": 44.0118,
+   "target": 54.0494,
+   "shares_1pct": 0,
+   "range_pos": 0.4428,
+   "norm": -5.7,
+   "bear_share": 0.5,
+   "shelf": {
+    "poc": 40.8981,
+    "val": 37.9756,
+    "vah": 54.0494,
+    "rr": 2.44,
+    "overhead": 0.397,
+    "reason": "반등 미확인(터치)",
+    "history_bars": 2002,
+    "profile_pnl_proxy": 0.0233,
+    "runup252": -0.2362,
+    "checks": {
+     "터치": false,
+     "회복": true,
+     "상단마감": true,
+     "거래량": true,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": true
+  },
+  {
    "id": "066570-2026-12-18-shelf-watch",
    "code": "066570",
    "name": "LG전자",
@@ -964,46 +1004,6 @@
    "earnings_d": null,
    "tactic": "watch",
    "trend_above_200": true
-  },
-  {
-   "id": "036930-2026-12-18-shelf-watch",
-   "code": "036930",
-   "name": "주성엔지니어링",
-   "ccy": "KRW",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 154100.0,
-   "entry": 154100.0,
-   "stop": 136220.0,
-   "target": 257192.7083,
-   "shares_1pct": 0,
-   "range_pos": 0.4952,
-   "norm": -9.4,
-   "bear_share": 0.25,
-   "shelf": {
-    "poc": 182132.2917,
-    "val": 96348.9583,
-    "vah": 257192.7083,
-    "rr": 5.77,
-    "overhead": 0.531,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1952,
-    "profile_pnl_proxy": 0.0436,
-    "runup252": 4.2684,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
   },
   {
    "id": "NUS-2026-12-18-shelf-watch",
