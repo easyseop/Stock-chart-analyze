@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T23:58:49.998647+09:00",
- "updated": "2026-12-17",
+ "generated_at": "2026-12-18T00:16:30.813807+09:00",
+ "updated": "2026-12-18",
  "start": 100000000,
- "cash": 30592159,
- "equity": 97918318,
- "ret_pct": -2.08,
+ "cash": 33246416,
+ "equity": 97550050,
+ "ret_pct": -2.45,
  "positions": [
   {
    "code": "BEPC",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 34.630001068115234,
+   "price": 34.75,
    "stop": 33.13640076293945,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 718996,
-   "pl_pct": 12.8,
-   "price_age_min": 6.7
+   "pl_krw": 735608,
+   "pl_pct": 13.19,
+   "price_age_min": 0.5
   },
   {
    "code": "WWD",
@@ -27,29 +27,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 359.7149963378906,
+   "price": 361.4049987792969,
    "stop": 334.12309389648436,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 354694,
-   "pl_pct": 11.6,
-   "price_age_min": 6.7
-  },
-  {
-   "code": "T",
-   "name": "AT&T Inc.",
-   "ccy": "USD",
-   "q": 324,
-   "avg": 22.97,
-   "price": 22.3799991607666,
-   "stop": 21.8435,
-   "target": 25.2229,
-   "half_done": false,
-   "opened": "2026-11-27",
-   "pl_krw": -259058,
-   "pl_pct": -2.57,
-   "price_age_min": 6.7
+   "pl_krw": 368053,
+   "pl_pct": 12.12,
+   "price_age_min": 0.4
   },
   {
    "code": "AQN",
@@ -57,14 +42,14 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.683199882507324,
+   "price": 5.695000171661377,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": -154809,
-   "pl_pct": -1.25,
-   "price_age_min": 6.7
+   "pl_krw": -128433,
+   "pl_pct": -1.04,
+   "price_age_min": 0.4
   },
   {
    "code": "GOLF",
@@ -72,14 +57,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 83.4000015258789,
+   "price": 81.87999725341797,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -96760,
-   "pl_pct": -1.21,
-   "price_age_min": 8.7
+   "pl_krw": -239216,
+   "pl_pct": -3.01,
+   "price_age_min": 0.4
   },
   {
    "code": "ULS",
@@ -87,14 +72,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 78.45500183105469,
+   "price": 78.9625015258789,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": -44728,
-   "pl_pct": -1.8,
-   "price_age_min": 6.6
+   "pl_krw": -28701,
+   "pl_pct": -1.16,
+   "price_age_min": 0.4
   },
   {
    "code": "BNL",
@@ -102,14 +87,14 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 18.209999084472656,
+   "price": 18.1299991607666,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 71147,
-   "pl_pct": 1.17,
-   "price_age_min": 9.6
+   "pl_krw": 43726,
+   "pl_pct": 0.72,
+   "price_age_min": 0.4
   },
   {
    "code": "WD",
@@ -117,14 +102,14 @@
    "ccy": "USD",
    "q": 82,
    "avg": 45.27,
-   "price": 45.36000061035156,
+   "price": 46.442100524902344,
    "stop": 41.9594,
    "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 10001,
-   "pl_pct": 0.2,
-   "price_age_min": 9.4
+   "pl_krw": 129311,
+   "pl_pct": 2.59,
+   "price_age_min": 0.4
   },
   {
    "code": "WLDN",
@@ -132,14 +117,14 @@
    "ccy": "USD",
    "q": 61,
    "avg": 74.6,
-   "price": 74.55999755859375,
+   "price": 74.47000122070312,
    "stop": 68.7882,
    "target": 86.2235,
    "half_done": false,
    "opened": "2026-12-17",
-   "pl_krw": -3307,
-   "pl_pct": -0.05,
-   "price_age_min": 9.5
+   "pl_krw": -10669,
+   "pl_pct": -0.17,
+   "price_age_min": 0.4
   },
   {
    "code": "028300",
@@ -154,7 +139,22 @@
    "opened": "2026-12-17",
    "pl_krw": 87600,
    "pl_pct": 1.14,
-   "price_age_min": 9.1
+   "price_age_min": 0.4
+  },
+  {
+   "code": "RRR",
+   "name": "Red Rock Resorts, Inc.",
+   "ccy": "USD",
+   "q": 114,
+   "avg": 46.565,
+   "price": 46.564998626708984,
+   "stop": 43.4007,
+   "target": 52.8936,
+   "half_done": false,
+   "opened": "2026-12-18",
+   "pl_krw": 0,
+   "pl_pct": -0.0,
+   "price_age_min": 0.4
   }
  ],
  "pending": [
@@ -211,17 +211,44 @@
     "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭7.8%"
    },
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권17% · 체크4/6 · 손절폭7.8%"
+  },
+  {
+   "code": "RRR",
+   "name": "Red Rock Resorts, Inc.",
+   "ccy": "USD",
+   "limit": 44.9148,
+   "stop": 43.4007,
+   "target": 52.8936,
+   "q": 115,
+   "created": "2026-12-18",
+   "atr": 1.5821,
+   "plan": {
+    "entry": 46.565,
+    "stop": 43.4007,
+    "target": 52.8936,
+    "pb": 44.9148,
+    "tactic": "half"
+   },
+   "ctx": {
+    "mode": "half",
+    "fresh": true,
+    "stage": 3,
+    "rp": 14,
+    "rec": 3,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권14% · 체크3/6 · 손절폭6.8%"
+   },
+   "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권14% · 체크3/6 · 손절폭6.8%"
   }
  ],
- "trades": 80,
+ "trades": 81,
  "win_trades": 41,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
- "fx": 1355.19,
+ "fx": 1345.42,
  "stats": {
   "all": {
-   "n": 80,
+   "n": 81,
    "win": 41,
    "win_rate": 51,
    "avg_r": 0.01
@@ -234,10 +261,10 @@
     "avg_r": 0.02
    },
    "half": {
-    "n": 24,
+    "n": 25,
     "win": 13,
-    "win_rate": 54,
-    "avg_r": 0.17
+    "win_rate": 52,
+    "avg_r": 0.14
    },
    "pullback": {
     "n": 10,
@@ -253,14 +280,14 @@
    "avg_r": 0.01
   },
   "stale": {
-   "n": 2,
+   "n": 3,
    "win": 1,
-   "win_rate": 50,
-   "avg_r": 0.02
+   "win_rate": 33,
+   "avg_r": -0.13
   },
   "by_stage": {
    "3": {
-    "n": 78,
+    "n": 79,
     "win": 40,
     "win_rate": 51,
     "avg_r": 0.02
@@ -280,16 +307,52 @@
     "avg_r": -0.2
    },
    "USD": {
-    "n": 65,
+    "n": 66,
     "win": 35,
-    "win_rate": 54,
-    "avg_r": 0.06
+    "win_rate": 53,
+    "avg_r": 0.05
    }
   },
-  "slip_entry_pct": -0.33,
+  "slip_entry_pct": -0.32,
   "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "T",
+   "name": "AT&T Inc.",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "half",
+    "fresh": false,
+    "stage": 3,
+    "rp": 32,
+    "rec": 3,
+    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권32% · 체크3/6 · 손절폭4.9%"
+   },
+   "plan": {
+    "entry": 22.97,
+    "stop": 21.8435,
+    "target": 25.2229,
+    "pb": 22.1609,
+    "tactic": "half"
+   },
+   "fill": {
+    "avg": 22.97,
+    "q": 324
+   },
+   "exits": [
+    {
+     "d": "2026-12-18",
+     "q": 324,
+     "price": 22.4729,
+     "note": "타임 스탑(+1R 미도달)"
+    }
+   ],
+   "opened": "2026-11-27",
+   "closed": "2026-12-18",
+   "pl": -216694,
+   "r": -0.44
+  },
   {
    "code": "WIT",
    "name": "Wipro Limited",
@@ -1423,48 +1486,6 @@
    "closed": "2026-10-28",
    "pl": -17114,
    "r": -0.04
-  },
-  {
-   "code": "TSCO",
-   "name": "Tractor Supply Company",
-   "ccy": "USD",
-   "ctx": {
-    "mode": "half",
-    "fresh": true,
-    "stage": 3,
-    "rp": 15,
-    "rec": 6,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권15% · 체크6/6 · 손절폭6.0%"
-   },
-   "plan": {
-    "entry": 32.84,
-    "stop": 30.8609,
-    "target": 36.7983,
-    "pb": null,
-    "tactic": "half"
-   },
-   "fill": {
-    "avg": 32.84,
-    "q": 175
-   },
-   "exits": [
-    {
-     "d": "2026-10-21",
-     "q": 87,
-     "price": 32.91,
-     "note": "어닝 축소 — 절반(MFE<1R)"
-    },
-    {
-     "d": "2026-10-22",
-     "q": 88,
-     "price": 30.05,
-     "note": "손절(급락 즉시)"
-    }
-   ],
-   "opened": "2026-10-12",
-   "closed": "2026-10-22",
-   "pl": -317842,
-   "r": -0.68
   }
  ],
  "hist": [
@@ -2131,9 +2152,40 @@
   {
    "d": "2026-12-17",
    "v": 97918318
+  },
+  {
+   "d": "2026-12-18",
+   "v": 97550050
   }
  ],
  "log": [
+  {
+   "d": "2026-12-18",
+   "type": "buy",
+   "code": "RRR",
+   "name": "Red Rock Resorts, Inc.",
+   "q": 114,
+   "price": 46.565,
+   "ccy": "USD",
+   "amt": 7142041,
+   "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권14% · 체크3/6 · 손절폭6.8%",
+   "stop": 43.4007,
+   "target": 52.8936
+  },
+  {
+   "d": "2026-12-18",
+   "type": "sell",
+   "code": "T",
+   "name": "AT&T Inc.",
+   "q": 324,
+   "price": 22.4729,
+   "ccy": "USD",
+   "amt": 9796299,
+   "note": "타임 스탑(+1R 미도달)",
+   "pl": -216694,
+   "pl_pct": -2.2,
+   "r": -0.44
+  },
   {
    "d": "2026-12-17",
    "type": "buy",
@@ -2755,35 +2807,8 @@
    "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권18% · 체크3/6 · 손절폭5.8%",
    "stop": 28.9076,
    "target": 34.2848
-  },
-  {
-   "d": "2026-11-13",
-   "type": "sell",
-   "code": "SGI",
-   "name": "Somnigroup International Inc.",
-   "q": 135,
-   "price": 61.185,
-   "ccy": "USD",
-   "amt": 11020541,
-   "note": "손절",
-   "pl": -643040,
-   "pl_pct": -5.5,
-   "r": -1.04
-  },
-  {
-   "d": "2026-11-13",
-   "type": "buy",
-   "code": "LNN",
-   "name": "Lindsay Corporation",
-   "q": 49,
-   "price": 109.32,
-   "ccy": "USD",
-   "amt": 7146936,
-   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권24% · 체크3/6 · 손절폭6.0%",
-   "stop": 102.7678,
-   "target": 122.4243
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
