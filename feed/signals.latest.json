@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T12:51:05+09:00",
+ "generated_at": "2026-12-17T13:16:52+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -70,16 +70,16 @@
  ],
  "shelf_debug": {
   "ok": 17,
-  "watch": 109,
+  "watch": 110,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 594,
-   "추락 중(범위 1%)": 366,
+   "밸류영역 밖(지지대 아님)": 596,
+   "추락 중(범위 1%)": 365,
    "추락 중(범위 0%)": 300,
-   "추락 중(범위 2%)": 261,
-   "추락 중(범위 3%)": 194,
-   "추락 중(범위 4%)": 172,
+   "추락 중(범위 2%)": 264,
+   "추락 중(범위 3%)": 192,
+   "추락 중(범위 4%)": 176,
    "매물대 정보 없음": 171,
-   "추락 중(범위 5%)": 150
+   "추락 중(범위 6%)": 147
   }
  },
  "signals": [
@@ -259,24 +259,24 @@
    "group": "now",
    "entry_kind": "now",
    "stage": 3,
-   "price": 68100.0,
-   "entry": 68100.0,
-   "stop": 62977.7689,
-   "target": 78344.4622,
+   "price": 68200.0,
+   "entry": 68200.0,
+   "stop": 63077.7689,
+   "target": 78444.4622,
    "shares_1pct": 19,
-   "range_pos": 0.1779,
+   "range_pos": 0.1797,
    "norm": 4.7,
    "bear_share": 0.25,
    "fresh": false,
-   "break_gap": 0.0603,
+   "break_gap": 0.0618,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 7.5,
     "pb_price": 66433.3333,
-    "pb_stop_pct": 5.2,
+    "pb_stop_pct": 5.1,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — <b>66,433원 눌림 지정가만</b>. 눌리면 손절폭 5.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — <b>66,433원 눌림 지정가만</b>. 눌리면 손절폭 5.1%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -315,24 +315,24 @@
    "group": "now",
    "entry_kind": "now",
    "stage": 3,
-   "price": 26400.0,
-   "entry": 26400.0,
-   "stop": 23571.7506,
-   "target": 32056.4987,
+   "price": 26300.0,
+   "entry": 26300.0,
+   "stop": 23471.7506,
+   "target": 31956.4987,
    "shares_1pct": 35,
-   "range_pos": 0.0499,
+   "range_pos": 0.0477,
    "norm": -10.4,
    "bear_share": 0.375,
    "fresh": false,
-   "break_gap": 0.0651,
+   "break_gap": 0.0611,
    "earnings_d": null,
    "tactic": {
-    "stop_pct": 10.7,
-    "pb_price": 26300.0,
-    "pb_stop_pct": 10.4,
+    "stop_pct": 10.8,
+    "pb_price": null,
+    "pb_stop_pct": null,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 10.7% · 돌파후 진행) — <b>26,300원 눌림 지정가만</b>. 눌리면 손절폭 10.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 10.8% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
    }
   },
   {
@@ -371,24 +371,24 @@
    "group": "now",
    "entry_kind": "now",
    "stage": 3,
-   "price": 259500.0,
-   "entry": 259500.0,
-   "stop": 233388.7917,
-   "target": 311722.4166,
+   "price": 258500.0,
+   "entry": 258500.0,
+   "stop": 232317.3631,
+   "target": 310865.2738,
    "shares_1pct": 3,
-   "range_pos": 0.0453,
+   "range_pos": 0.0434,
    "norm": -48.1,
    "bear_share": 0.375,
    "fresh": false,
-   "break_gap": 0.0879,
+   "break_gap": 0.0837,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 10.1,
     "pb_price": 235500.0,
-    "pb_stop_pct": 0.9,
+    "pb_stop_pct": 1.4,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 10.1% · 돌파후 진행) — <b>235,500원 눌림 지정가만</b>. 눌리면 손절폭 0.9%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 10.1% · 돌파후 진행) — <b>235,500원 눌림 지정가만</b>. 눌리면 손절폭 1.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -1525,6 +1525,34 @@
    "tactic": null
   },
   {
+   "id": "088350-2026-12-17-watch",
+   "code": "088350",
+   "name": "한화생명",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 2,
+   "price": 3855.0,
+   "entry": 3855.0,
+   "stop": 3490.5598,
+   "target": 4583.8803,
+   "shares_1pct": 274,
+   "range_pos": 0.1875,
+   "norm": -43.4,
+   "bear_share": 0.5,
+   "fresh": true,
+   "break_gap": 0.0056,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 9.5,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 9.5% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
+   }
+  },
+  {
    "id": "ALNY-2026-12-17-watch",
    "code": "ALNY",
    "name": "Alnylam Pharmaceuticals, Inc.",
@@ -1616,24 +1644,24 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 2,
-   "price": 176800.0,
-   "entry": 176800.0,
-   "stop": 154381.5362,
-   "target": 221636.9277,
+   "price": 176300.0,
+   "entry": 176300.0,
+   "stop": 153881.5362,
+   "target": 221136.9277,
    "shares_1pct": 4,
-   "range_pos": 0.0955,
+   "range_pos": 0.0935,
    "norm": -59.0,
    "bear_share": 0.5,
    "fresh": true,
-   "break_gap": 0.0088,
+   "break_gap": 0.006,
    "earnings_d": null,
    "tactic": {
     "stop_pct": 12.7,
     "pb_price": 172233.3333,
-    "pb_stop_pct": 10.4,
+    "pb_stop_pct": 10.7,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 12.7%) — <b>172,233원 눌림 지정가만</b>. 눌리면 손절폭 10.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+    "desc": "지금 추격 금지(손절폭 12.7%) — <b>172,233원 눌림 지정가만</b>. 눌리면 손절폭 10.7%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -2484,34 +2512,6 @@
    }
   },
   {
-   "id": "088350-2026-12-17-watch",
-   "code": "088350",
-   "name": "한화생명",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 3850.0,
-   "entry": 3850.0,
-   "stop": 3485.5598,
-   "target": 4578.8803,
-   "shares_1pct": 274,
-   "range_pos": 0.1864,
-   "norm": -38.7,
-   "bear_share": 0.5,
-   "fresh": true,
-   "break_gap": 0.0042,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 9.5,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 9.5% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
-  },
-  {
    "id": "ROG-2026-12-17-watch",
    "code": "ROG",
    "name": "Rogers Corporation",
@@ -2698,6 +2698,27 @@
    "fresh": false,
    "break_gap": 0.2533,
    "earnings_d": 82,
+   "tactic": null
+  },
+  {
+   "id": "051910-2026-12-17-watch",
+   "code": "051910",
+   "name": "LG화학",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 264500.0,
+   "entry": 248743.0667,
+   "stop": 220480.4684,
+   "target": 305268.2633,
+   "shares_1pct": 3,
+   "range_pos": 0.3072,
+   "norm": -3.8,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.2215,
+   "earnings_d": null,
    "tactic": null
   },
   {

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T12:50:54.637124+09:00",
+ "generated_at": "2026-12-17T13:16:43.229646+09:00",
  "updated": "2026-12-17",
  "start": 100000000,
- "cash": 38271759,
+ "cash": 30592159,
  "equity": 97761032,
  "ret_pct": -2.24,
  "positions": [
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 697042,
    "pl_pct": 12.41,
-   "price_age_min": 83.7
+   "price_age_min": 109.5
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 313286,
    "pl_pct": 10.25,
-   "price_age_min": 54.0
+   "price_age_min": 79.8
   },
   {
    "code": "T",
@@ -49,7 +49,7 @@
    "opened": "2026-11-27",
    "pl_krw": -237104,
    "pl_pct": -2.35,
-   "price_age_min": 57.9
+   "price_age_min": 83.7
   },
   {
    "code": "AQN",
@@ -64,7 +64,7 @@
    "opened": "2026-12-10",
    "pl_krw": -118586,
    "pl_pct": -0.96,
-   "price_age_min": 85.2
+   "price_age_min": 111.0
   },
   {
    "code": "GOLF",
@@ -79,7 +79,7 @@
    "opened": "2026-12-12",
    "pl_krw": -185932,
    "pl_pct": -2.32,
-   "price_age_min": 74.1
+   "price_age_min": 99.9
   },
   {
    "code": "ULS",
@@ -94,7 +94,7 @@
    "opened": "2026-12-15",
    "pl_krw": -48624,
    "pl_pct": -1.95,
-   "price_age_min": 56.0
+   "price_age_min": 81.8
   },
   {
    "code": "BNL",
@@ -109,7 +109,7 @@
    "opened": "2026-12-16",
    "pl_krw": 50819,
    "pl_pct": 0.83,
-   "price_age_min": 82.9
+   "price_age_min": 108.8
   },
   {
    "code": "WD",
@@ -124,7 +124,7 @@
    "opened": "2026-12-16",
    "pl_krw": 58896,
    "pl_pct": 1.17,
-   "price_age_min": 54.6
+   "price_age_min": 80.5
   },
   {
    "code": "WLDN",
@@ -139,7 +139,22 @@
    "opened": "2026-12-17",
    "pl_krw": -3307,
    "pl_pct": -0.05,
-   "price_age_min": 54.4
+   "price_age_min": 80.2
+  },
+  {
+   "code": "028300",
+   "name": "HLB",
+   "ccy": "KRW",
+   "q": 292,
+   "avg": 26300.0,
+   "price": 26300.0,
+   "stop": 24311.9543,
+   "target": 32976.0915,
+   "half_done": false,
+   "opened": "2026-12-17",
+   "pl_krw": 0,
+   "pl_pct": 0.0,
+   "price_age_min": 4.9
   }
  ],
  "pending": [
@@ -169,33 +184,6 @@
     "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%"
    },
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭6.9%"
-  },
-  {
-   "code": "028300",
-   "name": "HLB",
-   "ccy": "KRW",
-   "limit": 26300.0,
-   "stop": 24311.9543,
-   "target": 32976.0915,
-   "q": 292,
-   "created": "2026-12-15",
-   "atr": 1444.0229,
-   "plan": {
-    "entry": 27200.0,
-    "stop": 24311.9543,
-    "target": 32976.0915,
-    "pb": 26300.0,
-    "tactic": "pullback"
-   },
-   "ctx": {
-    "mode": "pullback",
-    "fresh": false,
-    "stage": 3,
-    "rp": 7,
-    "rec": 3,
-    "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%"
-   },
-   "basis": "↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%"
   },
   {
    "code": "WLDN",
@@ -2149,6 +2137,19 @@
   {
    "d": "2026-12-17",
    "type": "buy",
+   "code": "028300",
+   "name": "HLB",
+   "q": 292,
+   "price": 26300.0,
+   "ccy": "KRW",
+   "amt": 7679600,
+   "note": "눌림 지정가 체결 — ↗ 돌파후 진행(승률↓) · ③ 돌파후 횡보(대기) · 저점권7% · 체크3/6 · 손절폭10.6%",
+   "stop": 24311.9543,
+   "target": 32976.0915
+  },
+  {
+   "d": "2026-12-17",
+   "type": "buy",
    "code": "WLDN",
    "name": "Willdan Group, Inc.",
    "q": 61,
@@ -2781,20 +2782,6 @@
    "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권24% · 체크3/6 · 손절폭6.0%",
    "stop": 102.7678,
    "target": 122.4243
-  },
-  {
-   "d": "2026-11-13",
-   "type": "sell",
-   "code": "TM",
-   "name": "Toyota Motor Corporation",
-   "q": 25,
-   "price": 211.2,
-   "ccy": "USD",
-   "amt": 7044628,
-   "note": "트레일 스탑",
-   "pl": 471977,
-   "pl_pct": 7.2,
-   "r": 3.15
   }
  ],
  "lane": "bulk",
