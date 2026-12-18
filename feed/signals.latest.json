@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T08:25:30+09:00",
+ "generated_at": "2026-12-18T09:08:37+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -40,14 +40,14 @@
   "ok": 8,
   "watch": 98,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 609,
+   "밸류영역 밖(지지대 아님)": 611,
    "추락 중(범위 1%)": 356,
    "추락 중(범위 0%)": 297,
    "추락 중(범위 2%)": 259,
    "추락 중(범위 3%)": 198,
    "추락 중(범위 4%)": 176,
    "매물대 정보 없음": 170,
-   "추락 중(범위 5%)": 147
+   "추락 중(범위 5%)": 146
   }
  },
  "signals": [
@@ -69,7 +69,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0274,
-   "earnings_d": 62,
+   "earnings_d": 61,
    "tactic": {
     "stop_pct": 4.0,
     "pb_price": 18.1096,
@@ -209,7 +209,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0313,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 7.6,
     "pb_price": 164.3367,
@@ -321,7 +321,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.153,
-   "earnings_d": 40,
+   "earnings_d": 39,
    "tactic": {
     "stop_pct": 7.0,
     "pb_price": 158.5356,
@@ -566,6 +566,46 @@
    "trend_above_200": false
   },
   {
+   "id": "WWD-2026-12-18-shelf-watch",
+   "code": "WWD",
+   "name": "Woodward, Inc.",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 361.25,
+   "entry": 361.25,
+   "stop": 344.911,
+   "target": 392.394,
+   "shares_1pct": 0,
+   "range_pos": 0.4574,
+   "norm": 15.1,
+   "bear_share": 0.125,
+   "shelf": {
+    "poc": 364.8523,
+    "val": 323.5398,
+    "vah": 392.394,
+    "rr": 1.91,
+    "overhead": 0.459,
+    "reason": "반등 미확인(거래량)",
+    "history_bars": 2002,
+    "profile_pnl_proxy": 0.0064,
+    "runup252": 0.255,
+    "checks": {
+     "터치": true,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": true
+  },
+  {
    "id": "AVY-2026-12-18-shelf-watch",
    "code": "AVY",
    "name": "Avery Dennison Corporation",
@@ -601,7 +641,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -631,46 +671,6 @@
     "history_bars": 2002,
     "profile_pnl_proxy": -0.0417,
     "runup252": -0.2613,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": true
-  },
-  {
-   "id": "WWD-2026-12-18-shelf-watch",
-   "code": "WWD",
-   "name": "Woodward, Inc.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 361.25,
-   "entry": 361.25,
-   "stop": 344.911,
-   "target": 392.394,
-   "shares_1pct": 0,
-   "range_pos": 0.4574,
-   "norm": 5.7,
-   "bear_share": 0.125,
-   "shelf": {
-    "poc": 364.8523,
-    "val": 323.5398,
-    "vah": 392.394,
-    "rr": 1.91,
-    "overhead": 0.459,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 2002,
-    "profile_pnl_proxy": 0.0064,
-    "runup252": 0.255,
     "checks": {
      "터치": true,
      "회복": true,
@@ -761,7 +761,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -786,10 +786,10 @@
     "val": 114431.25,
     "vah": 166406.25,
     "rr": 1.51,
-    "overhead": 0.514,
+    "overhead": 0.515,
     "reason": "반등 미확인(거래량)",
     "history_bars": 1952,
-    "profile_pnl_proxy": -0.1003,
+    "profile_pnl_proxy": -0.1004,
     "runup252": 0.092,
     "checks": {
      "터치": true,
@@ -869,7 +869,7 @@
     "overhead": 0.541,
     "reason": "반등 미확인(터치)",
     "history_bars": 1952,
-    "profile_pnl_proxy": -0.1052,
+    "profile_pnl_proxy": -0.1053,
     "runup252": 0.6632,
     "checks": {
      "터치": false,
@@ -961,7 +961,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -1081,7 +1081,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 70,
+   "earnings_d": 69,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -1234,7 +1234,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0074,
-   "earnings_d": 62,
+   "earnings_d": 61,
    "tactic": null
   },
   {
@@ -1276,7 +1276,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0294,
-   "earnings_d": 70,
+   "earnings_d": 69,
    "tactic": {
     "stop_pct": 7.3,
     "pb_price": 23.4644,
@@ -1346,7 +1346,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0726,
-   "earnings_d": 90,
+   "earnings_d": 89,
    "tactic": {
     "stop_pct": 7.3,
     "pb_price": null,
@@ -1374,7 +1374,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0059,
-   "earnings_d": 70,
+   "earnings_d": 69,
    "tactic": {
     "stop_pct": 6.4,
     "pb_price": 79.9853,
@@ -1486,7 +1486,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0169,
-   "earnings_d": 46,
+   "earnings_d": 45,
    "tactic": {
     "stop_pct": 4.9,
     "pb_price": 21.74,
@@ -1514,7 +1514,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.1145,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": null
   },
   {
@@ -1640,7 +1640,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0248,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 9.1,
     "pb_price": null,
@@ -1668,7 +1668,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0831,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": null
   },
   {
@@ -1822,7 +1822,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0852,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 8.6,
     "pb_price": null,
@@ -1850,7 +1850,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0131,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 6.4,
     "pb_price": 83.6,
@@ -1878,7 +1878,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0649,
-   "earnings_d": 71,
+   "earnings_d": 70,
    "tactic": {
     "stop_pct": 10.8,
     "pb_price": 53.7892,
@@ -1917,6 +1917,34 @@
    }
   },
   {
+   "id": "WWD-2026-12-18-watch",
+   "code": "WWD",
+   "name": "Woodward, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 361.25,
+   "entry": 361.25,
+   "stop": 335.165,
+   "target": 413.42,
+   "shares_1pct": 3,
+   "range_pos": 0.4574,
+   "norm": 15.1,
+   "bear_share": 0.125,
+   "fresh": true,
+   "break_gap": -0.0151,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.2,
+    "pb_price": 349.3977,
+    "pb_stop_pct": 4.1,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.2% — 절반은 현재가, 절반은 눌림 $349.40 지정가(거기선 손절폭 4.1%)"
+   }
+  },
+  {
    "id": "ADC-2026-12-18-watch",
    "code": "ADC",
    "name": "Agree Realty Corporation",
@@ -1934,7 +1962,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0161,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": {
     "stop_pct": 3.5,
     "pb_price": 71.0417,
@@ -1942,62 +1970,6 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.5%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
-  },
-  {
-   "id": "WWD-2026-12-18-watch",
-   "code": "WWD",
-   "name": "Woodward, Inc.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 361.25,
-   "entry": 361.25,
-   "stop": 335.165,
-   "target": 413.42,
-   "shares_1pct": 3,
-   "range_pos": 0.4574,
-   "norm": 5.7,
-   "bear_share": 0.125,
-   "fresh": true,
-   "break_gap": -0.0151,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.2,
-    "pb_price": 349.3977,
-    "pb_stop_pct": 4.1,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.2% — 절반은 현재가, 절반은 눌림 $349.40 지정가(거기선 손절폭 4.1%)"
-   }
-  },
-  {
-   "id": "051900-2026-12-18-watch",
-   "code": "051900",
-   "name": "LG생활건강",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 243500.0,
-   "entry": 243500.0,
-   "stop": 225052.3288,
-   "target": 280395.3425,
-   "shares_1pct": 5,
-   "range_pos": 0.2669,
-   "norm": -0.0,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0195,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 7.6,
-    "pb_price": 236385.6667,
-    "pb_stop_pct": 4.8,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 7.6% — 절반은 현재가, 절반은 눌림 236,386원 지정가(거기선 손절폭 4.8%)"
    }
   },
   {
@@ -2078,6 +2050,34 @@
    "tactic": null
   },
   {
+   "id": "051900-2026-12-18-watch",
+   "code": "051900",
+   "name": "LG생활건강",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 243500.0,
+   "entry": 243500.0,
+   "stop": 225052.3288,
+   "target": 280395.3425,
+   "shares_1pct": 5,
+   "range_pos": 0.2669,
+   "norm": -9.4,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": -0.0195,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 7.6,
+    "pb_price": 236385.6667,
+    "pb_stop_pct": 4.8,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 7.6% — 절반은 현재가, 절반은 눌림 236,386원 지정가(거기선 손절폭 4.8%)"
+   }
+  },
+  {
    "id": "EGP-2026-12-18-watch",
    "code": "EGP",
    "name": "EastGroup Properties, Inc.",
@@ -2095,7 +2095,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.01,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 4.1,
     "pb_price": 195.5263,
@@ -2151,7 +2151,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0045,
-   "earnings_d": 39,
+   "earnings_d": 38,
    "tactic": {
     "stop_pct": 5.6,
     "pb_price": 9.58,
@@ -2179,7 +2179,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0054,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 4.9,
     "pb_price": 36.3815,
@@ -2270,7 +2270,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0969,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": null
   },
   {
@@ -2291,7 +2291,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.1499,
-   "earnings_d": 69,
+   "earnings_d": 68,
    "tactic": null
   },
   {
@@ -2312,7 +2312,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.1801,
-   "earnings_d": 67,
+   "earnings_d": 66,
    "tactic": null
   }
  ]
