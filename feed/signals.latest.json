@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T06:25:11+09:00",
+ "generated_at": "2026-12-19T06:59:25+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -89,34 +89,6 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.2% — 절반은 현재가, 절반은 눌림 $25.13 지정가(거기선 손절폭 6.7%)"
-   }
-  },
-  {
-   "id": "145020-2026-12-19-now",
-   "code": "145020",
-   "name": "휴젤",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 202500.0,
-   "entry": 202500.0,
-   "stop": 183982.3908,
-   "target": 239535.2183,
-   "shares_1pct": 5,
-   "range_pos": 0.268,
-   "norm": -9.4,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": 0.0207,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 9.1,
-    "pb_price": 198936.4,
-    "pb_stop_pct": 7.5,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 9.1%) — <b>198,936원 눌림 지정가만</b>. 눌리면 손절폭 7.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    }
   },
   {
@@ -1330,16 +1302,16 @@
    "group": "watch",
    "entry_kind": "breakout",
    "stage": 2,
-   "price": 128.88,
+   "price": 128.86,
    "entry": 130.48,
    "stop": 125.2921,
    "target": 140.8557,
    "shares_1pct": 19,
-   "range_pos": 0.215,
+   "range_pos": 0.2143,
    "norm": -24.5,
    "bear_share": 0.25,
    "fresh": true,
-   "break_gap": 0.0104,
+   "break_gap": 0.0103,
    "earnings_d": null,
    "tactic": null
   },
@@ -1990,8 +1962,8 @@
    "stage": 3,
    "price": 312.96,
    "entry": 249.3222,
-   "stop": 219.2115,
-   "target": 309.5435,
+   "stop": 219.3144,
+   "target": 309.3378,
    "shares_1pct": 3,
    "range_pos": 0.478,
    "norm": -11.5,
