@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T01:39:42.385367+09:00",
+ "generated_at": "2026-12-22T01:57:05.776675+09:00",
  "updated": "2026-12-22",
  "start": 100000000,
  "cash": 37392816,
- "equity": 98820335,
- "ret_pct": -1.18,
+ "equity": 98766009,
+ "ret_pct": -1.23,
  "positions": [
   {
    "code": "BEPC",
@@ -12,14 +12,14 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 36.30500030517578,
+   "price": 36.31999969482422,
    "stop": 33.90140015258789,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 1009851,
-   "pl_pct": 18.26,
-   "price_age_min": 4.1
+   "pl_krw": 1012553,
+   "pl_pct": 18.31,
+   "price_age_min": 0.6
   },
   {
    "code": "WWD",
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 370.0199890136719,
+   "price": 370.2699890136719,
    "stop": 334.13310366210936,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 445573,
-   "pl_pct": 14.8,
-   "price_age_min": 5.7
+   "pl_krw": 447908,
+   "pl_pct": 14.87,
+   "price_age_min": 0.6
   },
   {
    "code": "AQN",
@@ -42,14 +42,14 @@
    "ccy": "USD",
    "q": 1591,
    "avg": 5.755,
-   "price": 5.71999979019165,
+   "price": 5.735000133514404,
    "stop": 5.5522,
    "target": 6.1606,
    "half_done": false,
    "opened": "2026-12-10",
-   "pl_krw": -74317,
-   "pl_pct": -0.61,
-   "price_age_min": 4.0
+   "pl_krw": -42466,
+   "pl_pct": -0.35,
+   "price_age_min": 0.6
   },
   {
    "code": "GOLF",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 83.86000061035156,
+   "price": 83.95989990234375,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -52316,
-   "pl_pct": -0.66,
-   "price_age_min": 4.0
+   "pl_krw": -42983,
+   "pl_pct": -0.55,
+   "price_age_min": 0.6
   },
   {
    "code": "ULS",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 80.4000015258789,
+   "price": 80.08999633789062,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": 15655,
-   "pl_pct": 0.64,
-   "price_age_min": 4.0
+   "pl_krw": 6139,
+   "pl_pct": 0.25,
+   "price_age_min": 0.6
   },
   {
    "code": "BNL",
@@ -87,14 +87,14 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 18.15999984741211,
+   "price": 18.125,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 53384,
-   "pl_pct": 0.89,
-   "price_age_min": 5.3
+   "pl_krw": 41706,
+   "pl_pct": 0.69,
+   "price_age_min": 0.6
   },
   {
    "code": "WD",
@@ -102,14 +102,14 @@
    "ccy": "USD",
    "q": 82,
    "avg": 45.27,
-   "price": 48.41999816894531,
+   "price": 48.09000015258789,
    "stop": 41.9594,
    "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 344724,
-   "pl_pct": 6.96,
-   "price_age_min": 6.6
+   "pl_krw": 308611,
+   "pl_pct": 6.23,
+   "price_age_min": 0.6
   },
   {
    "code": "WLDN",
@@ -117,14 +117,14 @@
    "ccy": "USD",
    "q": 61,
    "avg": 74.6,
-   "price": 74.92500305175781,
+   "price": 74.80500030517578,
    "stop": 68.7882,
    "target": 86.2235,
    "half_done": false,
    "opened": "2026-12-17",
-   "pl_krw": 26458,
-   "pl_pct": 0.44,
-   "price_age_min": 6.8
+   "pl_krw": 16689,
+   "pl_pct": 0.27,
+   "price_age_min": 0.6
   },
   {
    "code": "028300",
@@ -139,7 +139,7 @@
    "opened": "2026-12-17",
    "pl_krw": 401500,
    "pl_pct": 10.46,
-   "price_age_min": 6.0
+   "price_age_min": 0.6
   },
   {
    "code": "RRR",
@@ -147,14 +147,14 @@
    "ccy": "USD",
    "q": 114,
    "avg": 46.565,
-   "price": 47.869998931884766,
+   "price": 47.650001525878906,
    "stop": 43.4007,
    "target": 52.8936,
    "half_done": false,
    "opened": "2026-12-18",
-   "pl_krw": 198547,
-   "pl_pct": 2.8,
-   "price_age_min": 6.6
+   "pl_krw": 165076,
+   "pl_pct": 2.33,
+   "price_age_min": 0.5
   }
  ],
  "pending": [
@@ -2171,7 +2171,7 @@
   },
   {
    "d": "2026-12-22",
-   "v": 98820335
+   "v": 98766009
   }
  ],
  "log": [
@@ -2825,6 +2825,6 @@
    "pl_pct": 3.7
   }
  ],
- "lane": "bulk",
+ "lane": "fast",
  "data_stale": []
 }
