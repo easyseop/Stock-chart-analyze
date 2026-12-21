@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T09:37:46.245568+09:00",
+ "generated_at": "2026-12-21T09:44:31.238457+09:00",
  "updated": "2026-12-21",
  "start": 100000000,
- "cash": 33246416,
- "equity": 98970327,
- "ret_pct": -1.03,
+ "cash": 37392816,
+ "equity": 98984927,
+ "ret_pct": -1.02,
  "positions": [
   {
    "code": "BEPC",
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 1038335,
    "pl_pct": 18.6,
-   "price_age_min": 60.2
+   "price_age_min": 66.9
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 394557,
    "pl_pct": 12.98,
-   "price_age_min": 61.4
+   "price_age_min": 68.2
   },
   {
    "code": "AQN",
@@ -49,7 +49,7 @@
    "opened": "2026-12-10",
    "pl_krw": -10715,
    "pl_pct": -0.09,
-   "price_age_min": 60.1
+   "price_age_min": 66.9
   },
   {
    "code": "GOLF",
@@ -64,7 +64,7 @@
    "opened": "2026-12-12",
    "pl_krw": -143321,
    "pl_pct": -1.8,
-   "price_age_min": 60.1
+   "price_age_min": 66.9
   },
   {
    "code": "ULS",
@@ -79,7 +79,7 @@
    "opened": "2026-12-15",
    "pl_krw": 10224,
    "pl_pct": 0.41,
-   "price_age_min": 60.1
+   "price_age_min": 66.9
   },
   {
    "code": "BNL",
@@ -94,7 +94,7 @@
    "opened": "2026-12-16",
    "pl_krw": 47145,
    "pl_pct": 0.78,
-   "price_age_min": 63.2
+   "price_age_min": 70.0
   },
   {
    "code": "WD",
@@ -109,7 +109,7 @@
    "opened": "2026-12-16",
    "pl_krw": 248522,
    "pl_pct": 4.97,
-   "price_age_min": 62.8
+   "price_age_min": 69.6
   },
   {
    "code": "WLDN",
@@ -124,22 +124,22 @@
    "opened": "2026-12-17",
    "pl_krw": 32867,
    "pl_pct": 0.54,
-   "price_age_min": 62.9
+   "price_age_min": 69.7
   },
   {
    "code": "028300",
    "name": "HLB",
    "ccy": "KRW",
-   "q": 292,
+   "q": 146,
    "avg": 26300.0,
-   "price": 28350.0,
-   "stop": 24311.9543,
+   "price": 28400.0,
+   "stop": 26300.0,
    "target": 32976.0915,
-   "half_done": false,
+   "half_done": true,
    "opened": "2026-12-17",
-   "pl_krw": 598600,
-   "pl_pct": 7.79,
-   "price_age_min": 4.9
+   "pl_krw": 306600,
+   "pl_pct": 7.98,
+   "price_age_min": 4.7
   },
   {
    "code": "RRR",
@@ -154,7 +154,7 @@
    "opened": "2026-12-18",
    "pl_krw": 95974,
    "pl_pct": 1.34,
-   "price_age_min": 62.9
+   "price_age_min": 69.7
   }
  ],
  "pending": [
@@ -2167,10 +2167,23 @@
   },
   {
    "d": "2026-12-21",
-   "v": 98970327
+   "v": 98984927
   }
  ],
  "log": [
+  {
+   "d": "2026-12-21",
+   "type": "sell",
+   "code": "028300",
+   "name": "HLB",
+   "q": 146,
+   "price": 28400.0,
+   "ccy": "KRW",
+   "amt": 4146400,
+   "note": "+1R 절반 익절",
+   "pl": 306600,
+   "pl_pct": 8.0
+  },
   {
    "d": "2026-12-18",
    "type": "buy",
@@ -2806,19 +2819,6 @@
    "note": "+1R 절반 익절",
    "pl": 97727,
    "pl_pct": 3.7
-  },
-  {
-   "d": "2026-11-13",
-   "type": "buy",
-   "code": "BEPC",
-   "name": "Brookfield Renewable Corporation Brookfiel",
-   "q": 269,
-   "price": 30.7,
-   "ccy": "USD",
-   "amt": 11018306,
-   "note": "즉시 분할 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권18% · 체크3/6 · 손절폭5.8%",
-   "stop": 28.9076,
-   "target": 34.2848
   }
  ],
  "lane": "bulk",
