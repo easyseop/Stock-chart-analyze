@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T23:40:50+09:00",
+ "generated_at": "2026-12-22T23:44:46+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -165,6 +165,18 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.9% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.7002,
+    "vol_confirmed": false,
+    "rsi": 54.1,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.7002,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -193,6 +205,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.2%) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.9294,
+    "vol_confirmed": false,
+    "rsi": 49.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.9294,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -221,6 +245,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.6%) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.6423,
+    "vol_confirmed": false,
+    "rsi": 46.0,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.6423,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -249,6 +285,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.3%) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 1.3766,
+    "vol_confirmed": true,
+    "rsi": 45.9,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 1.3766,
+    "prev_vol_confirmed": true
    }
   },
   {
@@ -277,6 +325,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.2% · 단기 이격) — <b>$350.50 눌림 지정가만</b>. 눌리면 손절폭 7.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.7035,
+    "vol_confirmed": false,
+    "rsi": 50.3,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.7035,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -305,6 +365,18 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.2% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.8431,
+    "vol_confirmed": false,
+    "rsi": 47.5,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8431,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -333,6 +405,18 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $83.60 지정가(거기선 손절폭 1.8%)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.7178,
+    "vol_confirmed": false,
+    "rsi": 40.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.7178,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -361,6 +445,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.1%) — <b>$16.80 눌림 지정가만</b>. 눌리면 손절폭 5.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.6638,
+    "vol_confirmed": false,
+    "rsi": 36.1,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.6638,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -389,6 +485,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.2% · 돌파후 진행) — <b>$5.53 눌림 지정가만</b>. 눌리면 손절폭 0.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.8399,
+    "vol_confirmed": false,
+    "rsi": 62.0,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8399,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -417,6 +525,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.0% · 돌파후 진행) — <b>$25.13 눌림 지정가만</b>. 눌리면 손절폭 3.8%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.5898,
+    "vol_confirmed": false,
+    "rsi": 62.6,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.5898,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -445,6 +565,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.0% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.7744,
+    "vol_confirmed": false,
+    "rsi": 50.9,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.7744,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -473,6 +605,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 6.8% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 1.0937,
+    "vol_confirmed": false,
+    "rsi": 59.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 1.0937,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -501,6 +645,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 6.9% · 돌파후 진행) — <b>$44.91 눌림 지정가만</b>. 눌리면 손절폭 1.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.688,
+    "vol_confirmed": false,
+    "rsi": 52.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.688,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -529,6 +685,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.6% · 돌파후 진행) — <b>$25.15 눌림 지정가만</b>. 눌리면 손절폭 4.7%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.8664,
+    "vol_confirmed": false,
+    "rsi": 54.3,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8664,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -557,6 +725,18 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 5.1% · 돌파후 진행 — 절반만 현재가, 나머지는 눌림 확인 후 추가"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.733,
+    "vol_confirmed": false,
+    "rsi": 56.3,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.733,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -585,6 +765,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.1% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.877,
+    "vol_confirmed": false,
+    "rsi": 50.1,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.877,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -613,6 +805,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.0% · 돌파후 진행) — <b>26,150원 눌림 지정가만</b>. 눌리면 손절폭 2.6%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 0.5016,
+    "vol_confirmed": false,
+    "rsi": 45.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8719,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -641,6 +845,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.0% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 1.4247,
+    "vol_confirmed": true,
+    "rsi": 52.1,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8171,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -669,6 +885,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.6% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.6963,
+    "vol_confirmed": false,
+    "rsi": 51.1,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.6963,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -697,6 +925,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.7% · 돌파후 진행) — <b>174,348원 눌림 지정가만</b>. 눌리면 손절폭 8.6%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 0.5815,
+    "vol_confirmed": false,
+    "rsi": 47.0,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.5911,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -725,6 +965,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — <b>$45.12 눌림 지정가만</b>. 눌리면 손절폭 4.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.8024,
+    "vol_confirmed": false,
+    "rsi": 53.7,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.8024,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -753,6 +1005,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.6% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 0.6444,
+    "vol_confirmed": false,
+    "rsi": 49.4,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 1.4665,
+    "prev_vol_confirmed": true
    }
   },
   {
@@ -781,6 +1045,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.1% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.66,
+    "vol_confirmed": false,
+    "rsi": 50.8,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.66,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -809,6 +1085,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.0% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.6193,
+    "vol_confirmed": false,
+    "rsi": 45.8,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.6193,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -837,6 +1125,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 7.5% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.9701,
+    "vol_confirmed": false,
+    "rsi": 50.4,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.9701,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -865,6 +1165,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.8% · 돌파후 진행) — <b>$204.58 눌림 지정가만</b>. 눌리면 손절폭 2.6%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 1.038,
+    "vol_confirmed": false,
+    "rsi": 45.8,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 1.038,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -893,6 +1205,18 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 11.3% · 돌파후 진행) — <b>$61.56 눌림 지정가만</b>. 눌리면 손절폭 4.7%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": false,
+    "vol_mult": 0.6845,
+    "vol_confirmed": false,
+    "rsi": 38.6,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.6845,
+    "prev_vol_confirmed": false
    }
   },
   {
@@ -1742,7 +2066,8 @@
    "fresh": true,
    "break_gap": 0.0084,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "JBTM-2026-12-22-watch",
@@ -1763,7 +2088,8 @@
    "fresh": true,
    "break_gap": 0.0257,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "MAA-2026-12-22-watch",
@@ -1784,7 +2110,8 @@
    "fresh": true,
    "break_gap": 0.0284,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "WLDN-2026-12-22-watch",
@@ -1805,7 +2132,8 @@
    "fresh": true,
    "break_gap": 0.0468,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "PLD-2026-12-22-watch",
@@ -1826,7 +2154,8 @@
    "fresh": true,
    "break_gap": 0.0114,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "000270-2026-12-22-watch",
@@ -1847,7 +2176,8 @@
    "fresh": true,
    "break_gap": 0.1184,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "CPRT-2026-12-22-watch",
@@ -1868,7 +2198,8 @@
    "fresh": true,
    "break_gap": 0.0083,
    "earnings_d": 58,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "GPI-2026-12-22-watch",
@@ -1896,7 +2227,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.1% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "SNAP-2026-12-22-watch",
@@ -1917,7 +2249,8 @@
    "fresh": true,
    "break_gap": 0.0209,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "HII-2026-12-22-watch",
@@ -1945,7 +2278,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 5.7% · 단기 이격 — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ANIP-2026-12-22-watch",
@@ -1973,7 +2307,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 6.6% · 단기 이격) — <b>$75.31 눌림 지정가만</b>. 눌리면 손절폭 5.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "DTM-2026-12-22-watch",
@@ -2001,7 +2336,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.5%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "008770-2026-12-22-watch",
@@ -2029,7 +2365,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.1% — 절반은 현재가, 절반은 눌림 35,195원 지정가(거기선 손절폭 4.5%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "009540-2026-12-22-watch",
@@ -2057,7 +2394,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.6% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "CALX-2026-12-22-watch",
@@ -2078,7 +2416,8 @@
    "fresh": true,
    "break_gap": 0.0526,
    "earnings_d": 34,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "LHX-2026-12-22-watch",
@@ -2099,7 +2438,8 @@
    "fresh": true,
    "break_gap": 0.0115,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ORA-2026-12-22-watch",
@@ -2120,7 +2460,8 @@
    "fresh": true,
    "break_gap": 0.0183,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "MQ-2026-12-22-watch",
@@ -2148,7 +2489,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.1% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "069960-2026-12-22-watch",
@@ -2176,7 +2518,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.6%) — <b>75,416원 눌림 지정가만</b>. 눌리면 손절폭 6.6%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "GLNG-2026-12-22-watch",
@@ -2197,7 +2540,8 @@
    "fresh": true,
    "break_gap": 0.0431,
    "earnings_d": 65,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "BKD-2026-12-22-watch",
@@ -2218,7 +2562,8 @@
    "fresh": true,
    "break_gap": 0.0782,
    "earnings_d": 57,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "DASH-2026-12-22-watch",
@@ -2246,7 +2591,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.2%) — <b>$163.88 눌림 지정가만</b>. 눌리면 손절폭 1.7%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "MOS-2026-12-22-watch",
@@ -2267,7 +2613,8 @@
    "fresh": true,
    "break_gap": 0.0237,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "F-2026-12-22-watch",
@@ -2295,7 +2642,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 6.5% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "HTGC-2026-12-22-watch",
@@ -2323,7 +2671,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "SCHW-2026-12-22-watch",
@@ -2344,7 +2693,8 @@
    "fresh": true,
    "break_gap": 0.0098,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "KGS-2026-12-22-watch",
@@ -2365,7 +2715,8 @@
    "fresh": true,
    "break_gap": 0.0231,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "TKR-2026-12-22-watch",
@@ -2393,7 +2744,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.5% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "AGNC-2026-12-22-watch",
@@ -2421,7 +2773,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "CGNX-2026-12-22-watch",
@@ -2449,7 +2802,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.3% · 단기 이격) — <b>$50.02 눌림 지정가만</b>. 눌리면 손절폭 7.9%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "DX-2026-12-22-watch",
@@ -2470,7 +2824,8 @@
    "fresh": true,
    "break_gap": 0.0091,
    "earnings_d": 34,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "MLYS-2026-12-22-watch",
@@ -2498,7 +2853,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 14.9% · 단기 이격) — <b>$12.62 눌림 지정가만</b>. 눌리면 손절폭 7.7%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BAC-2026-12-22-watch",
@@ -2526,7 +2882,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "SEB-2026-12-22-watch",
@@ -2554,7 +2911,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 6.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "KGC-2026-12-22-watch",
@@ -2582,7 +2940,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.8%) — <b>$16.94 눌림 지정가만</b>. 눌리면 손절폭 0.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "MCD-2026-12-22-watch",
@@ -2610,7 +2969,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "UDR-2026-12-22-watch",
@@ -2631,7 +2991,8 @@
    "fresh": true,
    "break_gap": -0.0026,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "BYD-2026-12-22-watch",
@@ -2659,7 +3020,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.9%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "EEFT-2026-12-22-watch",
@@ -2687,7 +3049,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.2% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "LRN-2026-12-22-watch",
@@ -2715,7 +3078,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.2% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "SUI-2026-12-22-watch",
@@ -2743,7 +3107,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.9%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "AS-2026-12-22-watch",
@@ -2771,7 +3136,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.3% — 절반은 현재가, 절반은 눌림 $29.96 지정가(거기선 손절폭 5.6%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ROL-2026-12-22-watch",
@@ -2799,7 +3165,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "RRX-2026-12-22-watch",
@@ -2827,7 +3194,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.3%) — 받칠 지지에 눌릴 때까지 대기"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TMDX-2026-12-22-watch",
@@ -2855,7 +3223,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 10.0% · 단기 이격) — <b>$94.93 눌림 지정가만</b>. 눌리면 손절폭 9.4%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ZTS-2026-12-22-watch",
@@ -2883,7 +3252,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.3% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "CBRE-2026-12-22-watch",
@@ -2911,7 +3281,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.9%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "CDNS-2026-12-22-watch",
@@ -2939,7 +3310,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.0% · 단기 이격) — <b>$306.49 눌림 지정가만</b>. 눌리면 손절폭 3.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "FELE-2026-12-22-watch",
@@ -2967,7 +3339,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "INVH-2026-12-22-watch",
@@ -2995,7 +3368,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.5%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "NTST-2026-12-22-watch",
@@ -3023,7 +3397,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.9%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "STAG-2026-12-22-watch",
@@ -3051,7 +3426,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TEL-2026-12-22-watch",
@@ -3072,7 +3448,8 @@
    "fresh": true,
    "break_gap": -0.0035,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "086520-2026-12-22-watch",
@@ -3100,7 +3477,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 12.0%) — <b>63,800원 눌림 지정가만</b>. 눌리면 손절폭 1.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "138930-2026-12-22-watch",
@@ -3128,7 +3506,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.1% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "MGM-2026-12-22-watch",
@@ -3156,7 +3535,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.1% — 절반은 현재가, 절반은 눌림 $32.42 지정가(거기선 손절폭 4.0%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TMUS-2026-12-22-watch",
@@ -3184,7 +3564,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 6.1% · 단기 이격) — <b>$163.64 눌림 지정가만</b>. 눌리면 손절폭 3.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "010130-2026-12-22-watch",
@@ -3212,7 +3593,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.3% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "088980-2026-12-22-watch",
@@ -3233,7 +3615,8 @@
    "fresh": true,
    "break_gap": -0.0075,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "CQP-2026-12-22-watch",
@@ -3261,7 +3644,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.6% — 절반은 현재가, 절반은 눌림 $59.97 지정가(거기선 손절폭 4.8%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "DEI-2026-12-22-watch",
@@ -3282,7 +3666,8 @@
    "fresh": true,
    "break_gap": -0.0004,
    "earnings_d": 49,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ENB-2026-12-22-watch",
@@ -3310,7 +3695,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ESNT-2026-12-22-watch",
@@ -3338,7 +3724,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.3%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "NNN-2026-12-22-watch",
@@ -3366,7 +3753,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "PM-2026-12-22-watch",
@@ -3394,7 +3782,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BNL-2026-12-22-watch",
@@ -3415,7 +3804,8 @@
    "fresh": true,
    "break_gap": -0.0066,
    "earnings_d": 57,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ECVT-2026-12-22-watch",
@@ -3443,7 +3833,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.4% — 절반은 현재가, 절반은 눌림 $9.76 지정가(거기선 손절폭 5.3%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TDAY-2026-12-22-watch",
@@ -3471,7 +3862,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.6%) — <b>$5.98 눌림 지정가만</b>. 눌리면 손절폭 3.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "YELP-2026-12-22-watch",
@@ -3499,7 +3891,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.5%) — <b>$17.90 눌림 지정가만</b>. 눌리면 손절폭 7.3%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "HUBB-2026-12-22-watch",
@@ -3527,7 +3920,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.1% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BCH-2026-12-22-watch",
@@ -3555,7 +3949,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BCPC-2026-12-22-watch",
@@ -3583,7 +3978,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.6%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "EGP-2026-12-22-watch",
@@ -3611,7 +4007,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.0%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "NWS-2026-12-22-watch",
@@ -3639,7 +4036,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "PH-2026-12-22-watch",
@@ -3667,7 +4065,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.2%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TRS-2026-12-22-watch",
@@ -3695,7 +4094,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $37.77 지정가(거기선 손절폭 5.2%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "GLPI-2026-12-22-watch",
@@ -3723,7 +4123,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.1%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "PTCT-2026-12-22-watch",
@@ -3751,7 +4152,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.5% — 절반은 현재가, 절반은 눌림 $60.26 지정가(거기선 손절폭 5.5%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BSAC-2026-12-22-watch",
@@ -3779,7 +4181,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "KSPI-2026-12-22-watch",
@@ -3807,7 +4210,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $83.88 지정가(거기선 손절폭 1.9%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "UMH-2026-12-22-watch",
@@ -3835,7 +4239,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.3%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "WES-2026-12-22-watch",
@@ -3863,7 +4268,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.5%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "AROC-2026-12-22-watch",
@@ -3891,7 +4297,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.4% — 절반은 현재가, 절반은 눌림 $27.66 지정가(거기선 손절폭 6.5%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "DRVN-2026-12-22-watch",
@@ -3912,7 +4319,8 @@
    "fresh": true,
    "break_gap": -0.0026,
    "earnings_d": -6,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "FCFS-2026-12-22-watch",
@@ -3940,7 +4348,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.1% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "GNTX-2026-12-22-watch",
@@ -3968,7 +4377,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.3%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "GS-2026-12-22-watch",
@@ -3996,7 +4406,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ST-2026-12-22-watch",
@@ -4024,7 +4435,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.0% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "ARLP-2026-12-22-watch",
@@ -4052,7 +4464,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "FTI-2026-12-22-watch",
@@ -4080,7 +4493,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.1% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "MCRI-2026-12-22-watch",
@@ -4108,7 +4522,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.2%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "AIT-2026-12-22-watch",
@@ -4136,7 +4551,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 5.4%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "HMY-2026-12-22-watch",
@@ -4164,7 +4580,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.5%) — <b>$14.31 눌림 지정가만</b>. 눌리면 손절폭 8.0%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "LKQ-2026-12-22-watch",
@@ -4192,7 +4609,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.1% — 절반은 현재가, 절반은 눌림 $17.40 지정가(거기선 손절폭 0.3%)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "TFII-2026-12-22-watch",
@@ -4220,7 +4638,8 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 6.5% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "BCS-2026-12-22-watch",
@@ -4248,7 +4667,8 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.7%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "SAFE-2026-12-22-watch",
@@ -4276,7 +4696,8 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 9.1%) — <b>$8.14 눌림 지정가만</b>. 눌리면 손절폭 2.5%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   }
+   },
+   "telemetry": null
   },
   {
    "id": "051910-2026-12-22-watch",
@@ -4297,7 +4718,8 @@
    "fresh": false,
    "break_gap": 0.2562,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "005850-2026-12-22-watch",
@@ -4318,7 +4740,8 @@
    "fresh": false,
    "break_gap": 0.307,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "KODK-2026-12-22-watch",
@@ -4339,7 +4762,8 @@
    "fresh": false,
    "break_gap": 0.3067,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "NRG-2026-12-22-watch",
@@ -4360,7 +4784,8 @@
    "fresh": false,
    "break_gap": 0.0801,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "039490-2026-12-22-watch",
@@ -4381,7 +4806,8 @@
    "fresh": false,
    "break_gap": 0.0723,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "WD-2026-12-22-watch",
@@ -4402,7 +4828,8 @@
    "fresh": false,
    "break_gap": 0.1249,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "CEG-2026-12-22-watch",
@@ -4423,7 +4850,8 @@
    "fresh": false,
    "break_gap": 0.09,
    "earnings_d": 64,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "MRCY-2026-12-22-watch",
@@ -4444,7 +4872,8 @@
    "fresh": false,
    "break_gap": 0.1916,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "HLIT-2026-12-22-watch",
@@ -4465,7 +4894,8 @@
    "fresh": false,
    "break_gap": 0.0652,
    "earnings_d": 48,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "LMND-2026-12-22-watch",
@@ -4486,7 +4916,8 @@
    "fresh": false,
    "break_gap": 0.2128,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ENVA-2026-12-22-watch",
@@ -4507,7 +4938,8 @@
    "fresh": false,
    "break_gap": 0.1849,
    "earnings_d": 35,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "BWXT-2026-12-22-watch",
@@ -4528,7 +4960,8 @@
    "fresh": false,
    "break_gap": 0.0594,
    "earnings_d": 62,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "272210-2026-12-22-watch",
@@ -4549,7 +4982,8 @@
    "fresh": false,
    "break_gap": 0.0878,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "JBL-2026-12-22-watch",
@@ -4570,7 +5004,8 @@
    "fresh": false,
    "break_gap": 0.2655,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "088350-2026-12-22-watch",
@@ -4591,7 +5026,8 @@
    "fresh": false,
    "break_gap": 0.0594,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "BMA-2026-12-22-watch",
@@ -4612,7 +5048,8 @@
    "fresh": false,
    "break_gap": 0.2236,
    "earnings_d": 64,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ASML-2026-12-22-watch",
@@ -4633,7 +5070,8 @@
    "fresh": false,
    "break_gap": 0.1139,
    "earnings_d": 36,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "NTNX-2026-12-22-watch",
@@ -4654,7 +5092,8 @@
    "fresh": false,
    "break_gap": 0.2486,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "NVCR-2026-12-22-watch",
@@ -4675,7 +5114,8 @@
    "fresh": false,
    "break_gap": 0.1024,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "CRS-2026-12-22-watch",
@@ -4696,7 +5136,8 @@
    "fresh": false,
    "break_gap": 0.12,
    "earnings_d": 37,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "ADEA-2026-12-22-watch",
@@ -4717,7 +5158,8 @@
    "fresh": false,
    "break_gap": 0.275,
    "earnings_d": 62,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   },
   {
    "id": "329180-2026-12-22-watch",
@@ -4738,7 +5180,8 @@
    "fresh": false,
    "break_gap": 0.2359,
    "earnings_d": null,
-   "tactic": null
+   "tactic": null,
+   "telemetry": null
   }
  ]
 }
