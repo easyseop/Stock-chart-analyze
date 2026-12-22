@@ -78,6 +78,9 @@ def run(demo: bool = False, csv_path: str | None = None,
                 frames = _frames_real(meta["code"])
             bench = None if demo else data.fetch_benchmark(meta.get("ccy", "USD"))
             res = analyze(frames, meta, bench=bench)
+            if not demo:
+                from scanner import telemetry
+                telemetry.attach(res, frames, meta, bench=bench)   # 기록 전용
             results.append(res)
             frames_map[res["code"]] = frames
             bench_map[res["code"]] = bench

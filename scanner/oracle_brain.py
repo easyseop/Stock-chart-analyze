@@ -16,7 +16,7 @@ import tempfile
 
 import config
 from bot import settings, signal_feed
-from scanner import cache, data, gates, screener, universe
+from scanner import cache, data, gates, screener, telemetry, universe
 from scanner.analyze import analyze
 
 DEFAULT_ROOT = "/var/lib/stock-oracle-brain"
@@ -264,8 +264,9 @@ def run(*, force: bool = False, max_symbols: int | None = None,
             try:
                 cache.update(meta["code"])
                 frames = cache.frames(meta["code"], refresh=False)
-                results.append(analyze(
-                    frames, meta, bench=benchmarks.get(meta["ccy"])))
+                bm = benchmarks.get(meta["ccy"])
+                results.append(telemetry.attach(
+                    analyze(frames, meta, bench=bm), frames, meta, bench=bm))
             except Exception as exc:
                 failed.append(f"{meta['code']}:{type(exc).__name__}")
         if not results:

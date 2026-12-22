@@ -75,7 +75,7 @@ def _targets() -> list[str]:
 
 
 def run(out_dir: str = "public") -> dict | None:
-    from scanner import cache, data, universe, gates
+    from scanner import cache, data, universe, gates, telemetry
     from scanner import screener as scr
     from scanner.analyze import analyze
 
@@ -103,8 +103,9 @@ def run(out_dir: str = "public") -> dict | None:
             failed.append(code)
         try:
             frames = cache.frames(code, refresh=False)
-            results.append(analyze(frames, meta,
-                                   bench=bench.get(meta.get("ccy", "USD"))))
+            bm = bench.get(meta.get("ccy", "USD"))
+            results.append(telemetry.attach(
+                analyze(frames, meta, bench=bm), frames, meta, bench=bm))
         except Exception as e:
             print(f"[fast] {code} 분석 실패(건너뜀): {type(e).__name__}: {e}",
                   file=sys.stderr)

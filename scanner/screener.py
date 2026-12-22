@@ -524,6 +524,8 @@ def _signals_json(results: list[dict],
             # 진입 전술(즉시/반반/눌림 지정가) — 자동매매 봇이 주문 방식 결정에 사용:
             #   full=시장가 분할, half=절반 시장가+절반 pb_price 지정가, pullback=pb_price 지정가만
             "tactic": _plan_tactic(r),
+            # 진입 근거 기록(관측 전용) — 매수 판단에 쓰지 말 것. 없으면 null.
+            "telemetry": r.get("entry_telemetry"),
         })
     # 매물대 반등 신호(슬리브 B) — A와 별개 스트림(group="shelf"). autopaper(A)는
     #   picks["now"]만 보므로 무관. 매수루프 B가 group=="shelf"로 필터해 별도 예산 집행.

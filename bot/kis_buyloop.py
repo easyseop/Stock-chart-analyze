@@ -86,6 +86,28 @@ class ValidatedCandidate:
     stage: float            # 우선순위(정렬) — 부재=0, 명시 오염은 행 거부
     norm: float
     rr: float
+    telemetry: dict | None = None   # 진입 근거 기록 — 게이트·정렬·사이징에 사용 금지
+
+
+# 원장에 남길 진입 근거. 신호 최상위 값과 신호의 telemetry 값을 한 dict로 합친다.
+_TELEMETRY_TOP = ("stage", "norm", "range_pos", "bear_share", "break_gap")
+_TELEMETRY_NESTED = (
+    "v", "today_bar", "vol_mult", "vol_confirmed", "rsi", "market_score",
+    "prev_close_now", "prev_stage", "prev_vol_mult", "prev_vol_confirmed")
+
+
+def _telemetry(s: dict) -> dict | None:
+    """기록할 값만 추린다. 오염값은 버릴 뿐 **절대 주문을 거부하지 않는다**."""
+    nested = s.get("telemetry")
+    nested = nested if isinstance(nested, dict) else {}
+    out = {}
+    for source, fields in ((s, _TELEMETRY_TOP), (nested, _TELEMETRY_NESTED)):
+        for field in fields:
+            value = source.get(field)
+            if isinstance(value, bool) or (
+                    isinstance(value, (int, float)) and abs(value) < 1e12):
+                out[field] = value             # NaN·inf는 비교에서 탈락
+    return out or None
 
 
 def _validate_candidate(s: dict, *, group: str
@@ -220,7 +242,7 @@ def _validate_candidate(s: dict, *, group: str
         entry=entry, stop=stop, pb=pb, target=target,
         signal_id=signal_id.strip(), name=name,
         earnings_d=earnings_d, stage=priority["stage"], norm=priority["norm"],
-        rr=priority["rr"]), "", ""
+        rr=priority["rr"], telemetry=_telemetry(s)), "", ""
 
 
 def _now_signals(signals: list[dict]) -> list[dict]:
@@ -546,6 +568,8 @@ def run_once(signals: list[dict], *, fx: float | None = None,
         order_meta = {"pos_key": pos_key, "sleeve": sleeve, "stop": stop,
                       "target": vc.target, "name": vc.name, "opened": opened,
                       "tactic": mode, "pending": mode == "pullback"}
+        if vc.telemetry:
+            order_meta["telemetry"] = vc.telemetry      # 기록 전용
         d = kis_buy.execute_entry(pos_key, code, price_usd=order_px,
                                   per_share_risk_usd=per_share, krw_per_usd=fx,
                                   excg=excg, market=market, reason=reason,
