@@ -1,44 +1,22 @@
 name: strategy-backtest
-
-# 전략 백테스트 — 현행 추천 게이트(gates.classify)의 역사적 승률 검증.
-#   전체 캐시에서 고르게 300종목 표본 · 최근 780봉(약 3년) · 워크포워드 재생.
-#   결과: 로그 표 + 텔레그램 요약 + backtest.json 아티팩트.
-# 실행: 수동(Run workflow) / 이 파일 변경 푸시 / 매주 토요일 07:00 KST.
-#   (첫 발동 — 전체 캐시 300종목 표본으로 임계 튜닝 판단용 데이터 생성)
 on:
   workflow_dispatch:
-    inputs:
-      sample:
-        description: "표본 종목 수"
-        default: "300"
-      stride:
-        description: "탐색 보폭(봉) — 작을수록 정밀·느림"
-        default: "5"
-  push:
-    branches: ["claude/happy-gauss-cwoq21"]
-    paths: [".github/workflows/backtest.yml"]
-  schedule:
-    - cron: "0 22 * * 5"    # 토 07:00 KST — 주 1회 최신 데이터로 갱신
-
 permissions:
   contents: read
-
-concurrency:
-  group: backtest
-  cancel-in-progress: true
-
 jobs:
-  backtest:
+  stage:
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+        with: {python-version: "3.11"}
       - run: pip install -r requirements.txt
-
-      # 가격 캐시 복원(읽기 전용 — daily.yml이 쓰는 것과 동일)
       - uses: actions/cache/restore@v4
         with:
           path: |
@@ -48,18 +26,8 @@ jobs:
           key: data-cache-${{ github.run_id }}
           restore-keys: |
             data-cache-
-
-      - name: 백테스트 실행
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          python -c "from scanner.backtest import cli_gates; cli_gates()" -- \
-            --sample "${{ github.event.inputs.sample || '300' }}" \
-            --stride "${{ github.event.inputs.stride || '5' }}" \
-            --lookback 780 --out backtest.json --notify
-
+      - run: python scripts/stage_compare.py --shard ${{ matrix.shard }} --shards 24 --out stage-${{ matrix.shard }}.json
       - uses: actions/upload-artifact@v4
         with:
-          name: backtest-result
-          path: backtest.json
+          name: stage-${{ matrix.shard }}
+          path: stage-${{ matrix.shard }}.json
