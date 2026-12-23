@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T03:12:15.734551+09:00",
+ "generated_at": "2026-12-24T03:32:07.977552+09:00",
  "updated": "2026-12-24",
  "start": 100000000,
  "cash": 37392816,
- "equity": 99184426,
- "ret_pct": -0.82,
+ "equity": 99233708,
+ "ret_pct": -0.77,
  "positions": [
   {
    "code": "BEPC",
@@ -12,13 +12,13 @@
    "ccy": "USD",
    "q": 135,
    "avg": 30.7,
-   "price": 36.369998931884766,
+   "price": 36.41999816894531,
    "stop": 34.48139816894531,
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 1025075,
-   "pl_pct": 18.47,
+   "pl_krw": 1034115,
+   "pl_pct": 18.63,
    "price_age_min": 0.5
   },
   {
@@ -27,14 +27,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 372.3900146484375,
-   "stop": 334.13310366210936,
+   "price": 373.3800048828125,
+   "stop": 334.8531048828125,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 469322,
-   "pl_pct": 15.53,
-   "price_age_min": 0.5
+   "pl_krw": 478603,
+   "pl_pct": 15.84,
+   "price_age_min": 0.4
   },
   {
    "code": "AQN",
@@ -49,7 +49,7 @@
    "opened": "2026-12-10",
    "pl_krw": 191757,
    "pl_pct": 1.56,
-   "price_age_min": 0.5
+   "price_age_min": 0.4
   },
   {
    "code": "GOLF",
@@ -57,14 +57,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 82.09860229492188,
+   "price": 82.30500030517578,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -217614,
-   "pl_pct": -2.75,
-   "price_age_min": 0.5
+   "pl_krw": -198266,
+   "pl_pct": -2.51,
+   "price_age_min": 0.4
   },
   {
    "code": "ULS",
@@ -72,14 +72,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 80.94010162353516,
+   "price": 81.16999816894531,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": 32344,
-   "pl_pct": 1.31,
-   "price_age_min": 0.5
+   "pl_krw": 39425,
+   "pl_pct": 1.6,
+   "price_age_min": 0.4
   },
   {
    "code": "BNL",
@@ -87,13 +87,13 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 18.315000534057617,
+   "price": 18.325000762939453,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 105461,
-   "pl_pct": 1.75,
+   "pl_krw": 108809,
+   "pl_pct": 1.81,
    "price_age_min": 0.4
   },
   {
@@ -102,13 +102,13 @@
    "ccy": "USD",
    "q": 82,
    "avg": 45.27,
-   "price": 47.88999938964844,
+   "price": 47.915000915527344,
    "stop": 41.9594,
    "target": 51.8912,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 287709,
-   "pl_pct": 5.79,
+   "pl_krw": 290455,
+   "pl_pct": 5.84,
    "price_age_min": 0.4
   },
   {
@@ -117,13 +117,13 @@
    "ccy": "USD",
    "q": 61,
    "avg": 74.6,
-   "price": 76.61000061035156,
+   "price": 76.67500305175781,
    "stop": 68.7882,
    "target": 86.2235,
    "half_done": false,
    "opened": "2026-12-17",
-   "pl_krw": 164197,
-   "pl_pct": 2.69,
+   "pl_krw": 169507,
+   "pl_pct": 2.78,
    "price_age_min": 0.4
   },
   {
@@ -147,13 +147,13 @@
    "ccy": "USD",
    "q": 114,
    "avg": 46.565,
-   "price": 47.59000015258789,
+   "price": 47.54499816894531,
    "stop": 43.4007,
    "target": 52.8936,
    "half_done": false,
    "opened": "2026-12-18",
-   "pl_krw": 156483,
-   "pl_pct": 2.2,
+   "pl_krw": 149613,
+   "pl_pct": 2.1,
    "price_age_min": 0.4
   }
  ],
@@ -2179,7 +2179,7 @@
   },
   {
    "d": "2026-12-24",
-   "v": 99184426
+   "v": 99233708
   }
  ],
  "log": [
