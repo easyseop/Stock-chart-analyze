@@ -1,0 +1,54 @@
+name: universe-weekly
+
+# 주 1회 종목 목록 갱신: 새 상장 종목 추가 + 가격이 끊긴 종목 점검표.
+#   커밋은 곧 서버 자동배포(봇 재시작)라 한·미 모두 닫힌 일요일 오전에만 돈다.
+#   새 종목의 가격은 다음 daily-scan 전체 갱신이 백필한다.
+on:
+  schedule:
+    - cron: "17 23 * * 6"    # 일 08:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: universe-weekly
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+
+      # 읽기 전용. path 목록이 daily.yml과 같아야 같은 캐시가 잡힌다.
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            data_cache
+            data_cache_h
+            earnings_cache.json
+          key: data-cache-${{ github.run_id }}
+          restore-keys: |
+            data-cache-
+
+      - run: python -m scanner.universe_refresh
+
+      - name: 변경 커밋
+        run: |
+          git add universe.csv
+          [ -f universe_status.csv ] && git add universe_status.csv
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "주간 종목 목록 갱신"
+          for n in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
