@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 *.csv
+!universe_status.csv
 .venv/
 .DS_Store
 charts/
