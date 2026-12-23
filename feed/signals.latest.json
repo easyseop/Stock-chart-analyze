@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T06:30:03+09:00",
+ "generated_at": "2026-12-24T06:42:30+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -1305,13 +1305,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 1.2433,
+    "vol_mult": 1.1725,
     "vol_confirmed": false,
     "rsi": 54.5,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 1.2433,
+    "prev_vol_mult": 1.1725,
     "prev_vol_confirmed": false
    }
   },
@@ -2523,8 +2523,8 @@
    "stage": 2,
    "price": 137.75,
    "entry": 137.75,
-   "stop": 130.4713,
-   "target": 152.3074,
+   "stop": 130.4742,
+   "target": 152.3017,
    "shares_1pct": 13,
    "range_pos": 0.3087,
    "norm": 3.8,
@@ -4140,8 +4140,8 @@
    "stage": 3,
    "price": 302.65,
    "entry": 249.1557,
-   "stop": 220.5753,
-   "target": 306.3165,
+   "stop": 220.5767,
+   "target": 306.3137,
    "shares_1pct": 3,
    "range_pos": 0.4146,
    "norm": -11.5,
