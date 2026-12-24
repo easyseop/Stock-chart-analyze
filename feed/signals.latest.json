@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T07:20:37+09:00",
+ "generated_at": "2026-12-25T07:54:53+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -170,9 +170,9 @@
   "reasons": {
    "밸류영역 밖(지지대 아님)": 696,
    "추락 중(범위 1%)": 251,
-   "추락 중(범위 0%)": 197,
+   "추락 중(범위 0%)": 196,
    "추락 중(범위 2%)": 186,
-   "매물대 정보 없음": 183,
+   "매물대 정보 없음": 184,
    "추락 중(범위 4%)": 159,
    "추락 중(범위 6%)": 158,
    "추락 중(범위 3%)": 144
@@ -249,7 +249,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2592,
+    "vol_mult": 0.2594,
     "vol_confirmed": false,
     "rsi": 48.3,
     "market_score": 1.0,
@@ -289,7 +289,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3556,
+    "vol_mult": 0.3558,
     "vol_confirmed": false,
     "rsi": 55.1,
     "market_score": 1.0,
@@ -329,7 +329,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3641,
+    "vol_mult": 0.3653,
     "vol_confirmed": false,
     "rsi": 54.7,
     "market_score": 1.0,
@@ -409,7 +409,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3185,
+    "vol_mult": 0.3195,
     "vol_confirmed": false,
     "rsi": 51.0,
     "market_score": 1.0,
@@ -489,7 +489,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3395,
+    "vol_mult": 0.34,
     "vol_confirmed": false,
     "rsi": 48.2,
     "market_score": 1.0,
@@ -529,7 +529,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5181,
+    "vol_mult": 0.5182,
     "vol_confirmed": false,
     "rsi": 46.9,
     "market_score": 1.0,
@@ -729,7 +729,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.1837,
+    "vol_mult": 0.4993,
     "vol_confirmed": false,
     "rsi": 50.1,
     "market_score": 1.0,
@@ -769,7 +769,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3186,
+    "vol_mult": 0.3187,
     "vol_confirmed": false,
     "rsi": 42.2,
     "market_score": 1.0,
@@ -849,7 +849,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2953,
+    "vol_mult": 0.2955,
     "vol_confirmed": false,
     "rsi": 68.9,
     "market_score": 1.0,
@@ -889,7 +889,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2453,
+    "vol_mult": 0.2456,
     "vol_confirmed": false,
     "rsi": 65.7,
     "market_score": 1.0,
@@ -929,7 +929,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3674,
+    "vol_mult": 0.3675,
     "vol_confirmed": false,
     "rsi": 59.8,
     "market_score": 1.0,
@@ -1009,7 +1009,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.1875,
+    "vol_mult": 0.2005,
     "vol_confirmed": false,
     "rsi": 61.1,
     "market_score": 1.0,
@@ -1169,7 +1169,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2111,
+    "vol_mult": 0.2112,
     "vol_confirmed": false,
     "rsi": 60.0,
     "market_score": 1.0,
@@ -1209,7 +1209,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4356,
+    "vol_mult": 0.4531,
     "vol_confirmed": false,
     "rsi": 54.1,
     "market_score": 1.0,
@@ -1289,7 +1289,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2186,
+    "vol_mult": 0.219,
     "vol_confirmed": false,
     "rsi": 57.0,
     "market_score": 1.0,
@@ -1329,7 +1329,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3978,
+    "vol_mult": 0.4094,
     "vol_confirmed": false,
     "rsi": 48.8,
     "market_score": 1.0,
@@ -1369,7 +1369,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6756,
+    "vol_mult": 0.6757,
     "vol_confirmed": false,
     "rsi": 59.3,
     "market_score": 1.0,
@@ -1409,7 +1409,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3684,
+    "vol_mult": 0.4164,
     "vol_confirmed": false,
     "rsi": 47.2,
     "market_score": 1.0,
@@ -1449,7 +1449,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5168,
+    "vol_mult": 0.5282,
     "vol_confirmed": false,
     "rsi": 51.6,
     "market_score": 1.0,
@@ -1489,7 +1489,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4896,
+    "vol_mult": 0.4898,
     "vol_confirmed": false,
     "rsi": 49.6,
     "market_score": 1.0,
@@ -1529,7 +1529,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3226,
+    "vol_mult": 0.3286,
     "vol_confirmed": false,
     "rsi": 47.0,
     "market_score": 1.0,
@@ -1609,7 +1609,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2093,
+    "vol_mult": 0.2113,
     "vol_confirmed": false,
     "rsi": 45.8,
     "market_score": 1.0,
@@ -1649,7 +1649,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3166,
+    "vol_mult": 0.3167,
     "vol_confirmed": false,
     "rsi": 46.5,
     "market_score": 1.0,
@@ -1689,7 +1689,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.399,
+    "vol_mult": 0.3991,
     "vol_confirmed": false,
     "rsi": 45.7,
     "market_score": 1.0,
@@ -1729,7 +1729,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3393,
+    "vol_mult": 0.3486,
     "vol_confirmed": false,
     "rsi": 43.4,
     "market_score": 1.0,
@@ -1769,7 +1769,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.7529,
+    "vol_mult": 0.7531,
     "vol_confirmed": false,
     "rsi": 47.0,
     "market_score": 1.0,
@@ -1849,7 +1849,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3601,
+    "vol_mult": 0.3824,
     "vol_confirmed": false,
     "rsi": 44.5,
     "market_score": 1.0,
@@ -2123,7 +2123,7 @@
     "overhead": 0.491,
     "reason": "반등 미확인(거래량)",
     "history_bars": 2007,
-    "profile_pnl_proxy": -0.0118,
+    "profile_pnl_proxy": -0.0117,
     "runup252": -0.0562,
     "checks": {
      "터치": true,
