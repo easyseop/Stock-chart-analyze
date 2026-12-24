@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:22:33.594457+09:00",
+ "generated_at": "2026-12-25T03:29:13.658014+09:00",
  "updated": "2026-12-25",
  "start": 100000000,
  "cash": 40054711,
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 932174,
    "pl_pct": 16.87,
-   "price_age_min": 0.5
+   "price_age_min": 7.0
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 512789,
    "pl_pct": 17.05,
-   "price_age_min": 0.5
+   "price_age_min": 9.8
   },
   {
    "code": "AQN",
@@ -49,7 +49,7 @@
    "opened": "2026-12-10",
    "pl_krw": 254498,
    "pl_pct": 2.09,
-   "price_age_min": 0.5
+   "price_age_min": 8.7
   },
   {
    "code": "GOLF",
@@ -64,7 +64,7 @@
    "opened": "2026-12-12",
    "pl_krw": -123637,
    "pl_pct": -1.57,
-   "price_age_min": 0.5
+   "price_age_min": 7.0
   },
   {
    "code": "ULS",
@@ -79,7 +79,7 @@
    "opened": "2026-12-15",
    "pl_krw": 35258,
    "pl_pct": 1.44,
-   "price_age_min": 0.5
+   "price_age_min": 7.3
   },
   {
    "code": "BNL",
@@ -94,7 +94,7 @@
    "opened": "2026-12-16",
    "pl_krw": 181967,
    "pl_pct": 3.03,
-   "price_age_min": 0.5
+   "price_age_min": 7.7
   },
   {
    "code": "WD",
@@ -109,7 +109,7 @@
    "opened": "2026-12-16",
    "pl_krw": 197845,
    "pl_pct": 8.0,
-   "price_age_min": 0.5
+   "price_age_min": 9.2
   },
   {
    "code": "WLDN",
@@ -124,7 +124,7 @@
    "opened": "2026-12-17",
    "pl_krw": 165066,
    "pl_pct": 2.72,
-   "price_age_min": 0.5
+   "price_age_min": 7.7
   },
   {
    "code": "028300",
@@ -139,7 +139,7 @@
    "opened": "2026-12-17",
    "pl_krw": 284700,
    "pl_pct": 7.41,
-   "price_age_min": 0.5
+   "price_age_min": 8.3
   },
   {
    "code": "RRR",
@@ -154,7 +154,7 @@
    "opened": "2026-12-18",
    "pl_krw": 332039,
    "pl_pct": 4.69,
-   "price_age_min": 0.5
+   "price_age_min": 9.4
   }
  ],
  "pending": [
@@ -2837,6 +2837,6 @@
    "r": 0.76
   }
  ],
- "lane": "fast",
+ "lane": "bulk",
  "data_stale": []
 }
