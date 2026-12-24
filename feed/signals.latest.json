@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T04:25:36+09:00",
+ "generated_at": "2026-12-25T04:40:42+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -335,7 +335,7 @@
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5418,
+    "prev_vol_mult": 0.5423,
     "prev_vol_confirmed": false
    }
   },
@@ -415,7 +415,7 @@
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4303,
+    "prev_vol_mult": 0.4309,
     "prev_vol_confirmed": false
    }
   },
@@ -549,8 +549,8 @@
    "stage": 3,
    "price": 35.33,
    "entry": 35.33,
-   "stop": 33.1192,
-   "target": 39.7516,
+   "stop": 33.1206,
+   "target": 39.7488,
    "shares_1pct": 45,
    "range_pos": 0.1426,
    "norm": -15.1,
@@ -829,8 +829,8 @@
    "stage": 3,
    "price": 123.54,
    "entry": 123.54,
-   "stop": 119.2712,
-   "target": 132.0776,
+   "stop": 119.2683,
+   "target": 132.0833,
    "shares_1pct": 23,
    "range_pos": 0.3618,
    "norm": 19.8,
@@ -1189,8 +1189,8 @@
    "stage": 3,
    "price": 3620.8899,
    "entry": 3620.8899,
-   "stop": 3391.6813,
-   "target": 4079.3071,
+   "stop": 3397.3156,
+   "target": 4068.0385,
    "shares_1pct": 0,
    "range_pos": 0.1201,
    "norm": -6.6,
@@ -1199,12 +1199,12 @@
    "break_gap": 0.0783,
    "earnings_d": null,
    "tactic": {
-    "stop_pct": 6.3,
+    "stop_pct": 6.2,
     "pb_price": null,
     "pb_stop_pct": null,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 6.3% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+    "desc": "지금 추격 금지(손절폭 6.2% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
    },
    "telemetry": {
     "v": 1,
@@ -3130,8 +3130,8 @@
    "stage": 2,
    "price": 98.8,
    "entry": 99.0,
-   "stop": 90.2472,
-   "target": 116.5055,
+   "stop": 90.2344,
+   "target": 116.5312,
    "shares_1pct": 11,
    "range_pos": 0.4218,
    "norm": 17.0,
@@ -3626,8 +3626,8 @@
    "stage": 2,
    "price": 456.52,
    "entry": 462.07,
-   "stop": 436.568,
-   "target": 513.0741,
+   "stop": 436.5723,
+   "target": 513.0655,
    "shares_1pct": 3,
    "range_pos": 0.1661,
    "norm": -13.9,
