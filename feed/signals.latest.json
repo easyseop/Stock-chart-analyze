@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T08:58:43+09:00",
+ "generated_at": "2026-12-25T09:09:26+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -197,7 +197,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0345,
-   "earnings_d": 35,
+   "earnings_d": 34,
    "tactic": {
     "stop_pct": 7.8,
     "pb_price": null,
@@ -277,7 +277,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.037,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 7.2,
     "pb_price": null,
@@ -317,7 +317,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0416,
-   "earnings_d": 32,
+   "earnings_d": 31,
    "tactic": {
     "stop_pct": 5.2,
     "pb_price": null,
@@ -357,7 +357,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0245,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": null,
@@ -397,7 +397,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0478,
-   "earnings_d": 22,
+   "earnings_d": 21,
    "tactic": {
     "stop_pct": 4.2,
     "pb_price": null,
@@ -477,7 +477,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0263,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 7.8,
     "pb_price": 45.18,
@@ -637,7 +637,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0198,
-   "earnings_d": 47,
+   "earnings_d": 46,
    "tactic": {
     "stop_pct": 4.0,
     "pb_price": null,
@@ -757,7 +757,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0481,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 5.5,
     "pb_price": 83.6,
@@ -797,7 +797,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1125,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 7.0,
     "pb_price": null,
@@ -829,8 +829,8 @@
    "stage": 3,
    "price": 123.54,
    "entry": 123.54,
-   "stop": 119.2852,
-   "target": 132.0496,
+   "stop": 119.2838,
+   "target": 132.0524,
    "shares_1pct": 23,
    "range_pos": 0.3618,
    "norm": 19.8,
@@ -1157,7 +1157,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.2296,
-   "earnings_d": 62,
+   "earnings_d": 61,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": null,
@@ -1357,7 +1357,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0771,
-   "earnings_d": 35,
+   "earnings_d": 34,
    "tactic": {
     "stop_pct": 8.7,
     "pb_price": null,
@@ -1397,7 +1397,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.092,
-   "earnings_d": 34,
+   "earnings_d": 33,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": 1244.4483,
@@ -1437,7 +1437,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1366,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": {
     "stop_pct": 7.5,
     "pb_price": null,
@@ -1477,7 +1477,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.091,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 7.8,
     "pb_price": null,
@@ -1557,7 +1557,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0923,
-   "earnings_d": 39,
+   "earnings_d": 38,
    "tactic": {
     "stop_pct": 6.9,
     "pb_price": null,
@@ -1597,7 +1597,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0595,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 9.3,
     "pb_price": null,
@@ -1797,7 +1797,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1231,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": {
     "stop_pct": 8.4,
     "pb_price": null,
@@ -2055,7 +2055,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -2135,7 +2135,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 71,
+   "earnings_d": 70,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -2175,7 +2175,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2215,7 +2215,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2415,7 +2415,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -2455,7 +2455,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2575,7 +2575,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": "watch",
    "trend_above_200": true
   },
@@ -2615,7 +2615,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2677,7 +2677,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0097,
-   "earnings_d": 71,
+   "earnings_d": 70,
    "tactic": null,
    "telemetry": null
   },
@@ -2699,7 +2699,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0219,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": null,
    "telemetry": null
   },
@@ -2809,7 +2809,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0285,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": null,
    "telemetry": null
   },
@@ -2897,7 +2897,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0268,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": null,
    "telemetry": null
   },
@@ -2963,7 +2963,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0228,
-   "earnings_d": 32,
+   "earnings_d": 31,
    "tactic": null,
    "telemetry": null
   },
@@ -3036,7 +3036,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0077,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": null,
    "telemetry": null
   },
@@ -3058,7 +3058,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0254,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": null,
    "telemetry": null
   },
@@ -3080,7 +3080,7 @@
    "bear_share": 0.0,
    "fresh": true,
    "break_gap": 0.0217,
-   "earnings_d": 47,
+   "earnings_d": 46,
    "tactic": {
     "stop_pct": 6.5,
     "pb_price": 10.01,
@@ -3130,8 +3130,8 @@
    "stage": 2,
    "price": 98.8,
    "entry": 99.0,
-   "stop": 90.2344,
-   "target": 116.5312,
+   "stop": 90.2472,
+   "target": 116.5055,
    "shares_1pct": 11,
    "range_pos": 0.4218,
    "norm": 17.0,
@@ -3204,7 +3204,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.016,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": null,
    "telemetry": null
   },
@@ -3226,7 +3226,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0196,
-   "earnings_d": 29,
+   "earnings_d": 28,
    "tactic": null,
    "telemetry": null
   },
@@ -3248,7 +3248,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0146,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": null,
    "telemetry": null
   },
@@ -3394,7 +3394,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0169,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": null,
    "telemetry": null
   },
@@ -3467,7 +3467,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0224,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": {
     "stop_pct": 4.9,
     "pb_price": null,
@@ -3496,7 +3496,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0109,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 7.7,
     "pb_price": 77.76,
@@ -3525,7 +3525,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.01,
-   "earnings_d": 26,
+   "earnings_d": 25,
    "tactic": {
     "stop_pct": 5.2,
     "pb_price": null,
@@ -3626,15 +3626,15 @@
    "stage": 2,
    "price": 456.52,
    "entry": 462.07,
-   "stop": 436.568,
-   "target": 513.0741,
+   "stop": 436.5723,
+   "target": 513.0655,
    "shares_1pct": 3,
    "range_pos": 0.1661,
    "norm": -13.9,
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.016,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": null,
    "telemetry": null
   },
@@ -3656,7 +3656,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0303,
-   "earnings_d": 70,
+   "earnings_d": 69,
    "tactic": {
     "stop_pct": 7.8,
     "pb_price": 14.306,
@@ -3736,7 +3736,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0134,
-   "earnings_d": 33,
+   "earnings_d": 32,
    "tactic": {
     "stop_pct": 4.8,
     "pb_price": null,
@@ -3881,7 +3881,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0017,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": 30.0159,
@@ -3910,7 +3910,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0028,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": null,
    "telemetry": null
   },
@@ -4041,7 +4041,7 @@
    "bear_share": 0.0,
    "fresh": true,
    "break_gap": -0.0067,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 4.2,
     "pb_price": 36.3632,
@@ -4186,7 +4186,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0038,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 4.4,
     "pb_price": 157.09,
@@ -4215,7 +4215,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0005,
-   "earnings_d": 35,
+   "earnings_d": 34,
    "tactic": {
     "stop_pct": 4.3,
     "pb_price": 30.0941,
@@ -4331,7 +4331,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0092,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 3.8,
     "pb_price": 35.905,
@@ -4360,7 +4360,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0195,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 5.7,
     "pb_price": 80.2707,
@@ -4622,7 +4622,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0001,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": {
     "stop_pct": 8.6,
     "pb_price": 28.0226,
@@ -4709,7 +4709,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0102,
-   "earnings_d": 32,
+   "earnings_d": 31,
    "tactic": {
     "stop_pct": 8.3,
     "pb_price": 37.4,
@@ -4738,7 +4738,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0154,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": {
     "stop_pct": 7.1,
     "pb_price": 164.7717,
@@ -4767,7 +4767,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0092,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 7.2,
     "pb_price": 32.108,
@@ -4796,7 +4796,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0031,
-   "earnings_d": 40,
+   "earnings_d": 39,
    "tactic": {
     "stop_pct": 4.9,
     "pb_price": 60.255,
@@ -4825,7 +4825,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0082,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 8.0,
     "pb_price": 7.9987,
@@ -4854,7 +4854,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0172,
-   "earnings_d": 61,
+   "earnings_d": 60,
    "tactic": {
     "stop_pct": 4.1,
     "pb_price": null,
@@ -4970,7 +4970,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1139,
-   "earnings_d": 32,
+   "earnings_d": 31,
    "tactic": null,
    "telemetry": null
   },
@@ -4992,7 +4992,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0578,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": null,
    "telemetry": null
   },
@@ -5036,7 +5036,7 @@
    "bear_share": 0.125,
    "fresh": false,
    "break_gap": 0.0737,
-   "earnings_d": 63,
+   "earnings_d": 62,
    "tactic": null,
    "telemetry": null
   },
@@ -5058,7 +5058,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0615,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": null,
    "telemetry": null
   },
@@ -5080,7 +5080,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1024,
-   "earnings_d": 62,
+   "earnings_d": 61,
    "tactic": null,
    "telemetry": null
   },
@@ -5102,7 +5102,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1024,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": null,
    "telemetry": null
   },
@@ -5190,7 +5190,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0632,
-   "earnings_d": -8,
+   "earnings_d": -9,
    "tactic": null,
    "telemetry": null
   },
@@ -5300,7 +5300,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.1315,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": null,
    "telemetry": null
   },
