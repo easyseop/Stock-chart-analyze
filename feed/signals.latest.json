@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T13:43:08+09:00",
+ "generated_at": "2026-12-25T14:08:46+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -208,14 +208,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2412,
     "vol_confirmed": false,
     "rsi": 54.9,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6254,
+    "prev_vol_mult": 0.2412,
     "prev_vol_confirmed": false
    }
   },
@@ -248,14 +248,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2593,
     "vol_confirmed": false,
     "rsi": 48.3,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6699,
+    "prev_vol_mult": 0.2593,
     "prev_vol_confirmed": false
    }
   },
@@ -288,14 +288,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3558,
     "vol_confirmed": false,
     "rsi": 55.1,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4538,
+    "prev_vol_mult": 0.3558,
     "prev_vol_confirmed": false
    }
   },
@@ -328,14 +328,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3653,
     "vol_confirmed": false,
     "rsi": 54.7,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5423,
+    "prev_vol_mult": 0.3653,
     "prev_vol_confirmed": false
    }
   },
@@ -368,14 +368,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2903,
     "vol_confirmed": false,
     "rsi": 54.5,
     "market_score": 1.0,
-    "prev_close_now": false,
-    "prev_stage": 2,
-    "prev_vol_mult": 0.7141,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.2903,
     "prev_vol_confirmed": false
    }
   },
@@ -408,14 +408,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3195,
     "vol_confirmed": false,
     "rsi": 51.0,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4309,
+    "prev_vol_mult": 0.3195,
     "prev_vol_confirmed": false
    }
   },
@@ -488,14 +488,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.34,
     "vol_confirmed": false,
     "rsi": 48.2,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5773,
+    "prev_vol_mult": 0.34,
     "prev_vol_confirmed": false
    }
   },
@@ -528,14 +528,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.5182,
     "vol_confirmed": false,
     "rsi": 46.9,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6596,
+    "prev_vol_mult": 0.5182,
     "prev_vol_confirmed": false
    }
   },
@@ -568,14 +568,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3595,
     "vol_confirmed": false,
     "rsi": 50.2,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6971,
+    "prev_vol_mult": 0.3595,
     "prev_vol_confirmed": false
    }
   },
@@ -608,14 +608,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.1913,
     "vol_confirmed": false,
     "rsi": 48.6,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5806,
+    "prev_vol_mult": 0.1913,
     "prev_vol_confirmed": false
    }
   },
@@ -648,14 +648,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2914,
     "vol_confirmed": false,
     "rsi": 47.5,
     "market_score": 1.0,
-    "prev_close_now": false,
-    "prev_stage": 2,
-    "prev_vol_mult": 0.5936,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.2914,
     "prev_vol_confirmed": false
    }
   },
@@ -688,14 +688,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.5204,
     "vol_confirmed": false,
     "rsi": 53.1,
     "market_score": 1.0,
-    "prev_close_now": false,
-    "prev_stage": 2,
-    "prev_vol_mult": 0.7407,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.5204,
     "prev_vol_confirmed": false
    }
   },
@@ -728,14 +728,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.4993,
     "vol_confirmed": false,
     "rsi": 50.1,
     "market_score": 1.0,
-    "prev_close_now": false,
-    "prev_stage": 2,
-    "prev_vol_mult": 1.2536,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.4993,
     "prev_vol_confirmed": false
    }
   },
@@ -768,14 +768,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3187,
     "vol_confirmed": false,
     "rsi": 42.2,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6813,
+    "prev_vol_mult": 0.3187,
     "prev_vol_confirmed": false
    }
   },
@@ -808,14 +808,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.1685,
     "vol_confirmed": false,
     "rsi": 60.7,
     "market_score": 1.0,
-    "prev_close_now": false,
+    "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6742,
+    "prev_vol_mult": 0.1685,
     "prev_vol_confirmed": false
    }
   },
@@ -848,14 +848,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2955,
     "vol_confirmed": false,
     "rsi": 68.9,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5856,
+    "prev_vol_mult": 0.2955,
     "prev_vol_confirmed": false
    }
   },
@@ -888,14 +888,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2456,
     "vol_confirmed": false,
     "rsi": 65.7,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6528,
+    "prev_vol_mult": 0.2456,
     "prev_vol_confirmed": false
    }
   },
@@ -928,14 +928,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3675,
     "vol_confirmed": false,
     "rsi": 59.8,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.7755,
+    "prev_vol_mult": 0.3675,
     "prev_vol_confirmed": false
    }
   },
@@ -1008,14 +1008,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2005,
     "vol_confirmed": false,
     "rsi": 61.1,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.8491,
+    "prev_vol_mult": 0.2005,
     "prev_vol_confirmed": false
    }
   },
@@ -1048,14 +1048,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2234,
     "vol_confirmed": false,
     "rsi": 57.1,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4972,
+    "prev_vol_mult": 0.2234,
     "prev_vol_confirmed": false
    }
   },
@@ -1128,14 +1128,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.1973,
     "vol_confirmed": false,
     "rsi": 52.5,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4744,
+    "prev_vol_mult": 0.1973,
     "prev_vol_confirmed": false
    }
   },
@@ -1168,14 +1168,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2111,
     "vol_confirmed": false,
     "rsi": 60.0,
     "market_score": 1.0,
-    "prev_close_now": false,
+    "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.616,
+    "prev_vol_mult": 0.2111,
     "prev_vol_confirmed": false
    }
   },
@@ -1208,14 +1208,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.4536,
     "vol_confirmed": false,
     "rsi": 54.1,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.9562,
+    "prev_vol_mult": 0.4536,
     "prev_vol_confirmed": false
    }
   },
@@ -1288,14 +1288,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.219,
     "vol_confirmed": false,
     "rsi": 57.0,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.8039,
+    "prev_vol_mult": 0.219,
     "prev_vol_confirmed": false
    }
   },
@@ -1328,14 +1328,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.4094,
     "vol_confirmed": false,
     "rsi": 48.8,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6334,
+    "prev_vol_mult": 0.4094,
     "prev_vol_confirmed": false
    }
   },
@@ -1368,14 +1368,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.6757,
     "vol_confirmed": false,
     "rsi": 59.3,
     "market_score": 1.0,
-    "prev_close_now": false,
+    "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.8625,
+    "prev_vol_mult": 0.6757,
     "prev_vol_confirmed": false
    }
   },
@@ -1408,14 +1408,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.4164,
     "vol_confirmed": false,
     "rsi": 47.2,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6912,
+    "prev_vol_mult": 0.4164,
     "prev_vol_confirmed": false
    }
   },
@@ -1448,14 +1448,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.5282,
     "vol_confirmed": false,
     "rsi": 51.6,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.7365,
+    "prev_vol_mult": 0.5282,
     "prev_vol_confirmed": false
    }
   },
@@ -1488,14 +1488,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.4898,
     "vol_confirmed": false,
     "rsi": 49.6,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4557,
+    "prev_vol_mult": 0.4898,
     "prev_vol_confirmed": false
    }
   },
@@ -1528,14 +1528,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3286,
     "vol_confirmed": false,
     "rsi": 47.0,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5128,
+    "prev_vol_mult": 0.3286,
     "prev_vol_confirmed": false
    }
   },
@@ -1568,14 +1568,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.269,
     "vol_confirmed": false,
     "rsi": 50.6,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.47,
+    "prev_vol_mult": 0.269,
     "prev_vol_confirmed": false
    }
   },
@@ -1608,14 +1608,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.2113,
     "vol_confirmed": false,
     "rsi": 45.8,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6834,
+    "prev_vol_mult": 0.2113,
     "prev_vol_confirmed": false
    }
   },
@@ -1648,14 +1648,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3167,
     "vol_confirmed": false,
     "rsi": 46.5,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6683,
+    "prev_vol_mult": 0.3167,
     "prev_vol_confirmed": false
    }
   },
@@ -1688,14 +1688,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.399,
     "vol_confirmed": false,
     "rsi": 45.7,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.6374,
+    "prev_vol_mult": 0.399,
     "prev_vol_confirmed": false
    }
   },
@@ -1728,14 +1728,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3486,
     "vol_confirmed": false,
     "rsi": 43.4,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.7293,
+    "prev_vol_mult": 0.3486,
     "prev_vol_confirmed": false
    }
   },
@@ -1768,14 +1768,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.7531,
     "vol_confirmed": false,
     "rsi": 47.0,
     "market_score": 1.0,
-    "prev_close_now": false,
+    "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.9725,
+    "prev_vol_mult": 0.7531,
     "prev_vol_confirmed": false
    }
   },
@@ -1808,14 +1808,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.7104,
     "vol_confirmed": false,
     "rsi": 46.5,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.8974,
+    "prev_vol_mult": 0.7104,
     "prev_vol_confirmed": false
    }
   },
@@ -1848,14 +1848,14 @@
    },
    "telemetry": {
     "v": 1,
-    "today_bar": true,
+    "today_bar": false,
     "vol_mult": 0.3824,
     "vol_confirmed": false,
     "rsi": 44.5,
     "market_score": 1.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5588,
+    "prev_vol_mult": 0.3824,
     "prev_vol_confirmed": false
    }
   },
