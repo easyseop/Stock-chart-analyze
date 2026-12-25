@@ -267,7 +267,8 @@ def test_session_gate_routing():
     importlib.reload(cfg)
     importlib.reload(R)
     # 한국장만 열려 있고 미국장은 닫힌 상황을 강제
-    with mock.patch.object(cfg, "market_open",
+    with mock.patch.object(R, "is_holiday", return_value=False), \
+         mock.patch.object(cfg, "market_open",
                            side_effect=lambda c: c == "KRW"):
         assert R.session_open_for("KR") is True
         assert R.session_open_for("US") is False

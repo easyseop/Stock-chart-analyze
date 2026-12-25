@@ -130,9 +130,32 @@ def new_entries_today(*, distinct_symbols: bool = False) -> int:
     return len(symbols) if distinct_symbols else n
 
 
+# 평일 휴장일(현지 날짜) — **신규 매수만** 막는다. settings.market_open에 넣지 않는
+#   이유: 그 함수는 손절 보호도 쓰므로, 날짜가 하나라도 틀리면 보호 매도가 멎는다.
+#   KR은 모의계좌 만료(2027-01-23)까지만 확정분을 적었다. 이후 날짜는 KRX 공고로 추가.
+#   목록에 없는 휴장일은 기존처럼 브로커가 거절한다. 반일장(조기 마감)은 다루지 않는다.
+_HOLIDAYS = {
+    "US": {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15",
+           "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+           "2027-09-06", "2027-11-25", "2027-12-24"},
+    "KR": {"2026-12-25", "2026-12-31", "2027-01-01"},
+}
+_TZ = {"US": "America/New_York", "KR": "Asia/Seoul"}
+
+
+def is_holiday(market: str, now: datetime.datetime | None = None) -> bool:
+    """그 시장 현지 날짜가 평일 휴장일인가."""
+    from zoneinfo import ZoneInfo
+    key = "KR" if market == "KR" else "US"
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return now.astimezone(ZoneInfo(_TZ[key])).date().isoformat() in _HOLIDAYS[key]
+
+
 def us_regular_open() -> bool:
     """I1 세션 게이트 — US 정규장만 True(dayMarket/pre/after 신규진입 hard-off)."""
     try:
+        if is_holiday("US"):
+            return False
         from bot import settings as cfg
         return bool(cfg.market_open("USD"))
     except Exception:
@@ -146,6 +169,8 @@ def session_open_for(market: str) -> bool:
     if market != "KR":
         return us_regular_open()
     try:
+        if is_holiday("KR"):
+            return False
         from bot import settings as cfg
         return bool(cfg.market_open("KRW"))
     except Exception:
