@@ -26,8 +26,8 @@ jobs:
           key: data-cache-${{ github.run_id }}
           restore-keys: |
             data-cache-
-      - run: python scripts/edge_exit.py
+      - run: python scripts/breakouts.py
       - uses: actions/upload-artifact@v4
         with:
-          name: edge
-          path: edge.json
+          name: breakouts
+          path: breakouts.json
