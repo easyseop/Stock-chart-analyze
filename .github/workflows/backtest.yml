@@ -26,8 +26,8 @@ jobs:
           key: data-cache-${{ github.run_id }}
           restore-keys: |
             data-cache-
-      - run: python scripts/pullback_window.py
+      - run: python scripts/edge_exit.py
       - uses: actions/upload-artifact@v4
         with:
-          name: pullback
-          path: pullback.json
+          name: edge
+          path: edge.json
