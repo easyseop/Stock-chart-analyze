@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T17:43:25+09:00",
+ "generated_at": "2026-12-29T18:25:43+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -729,7 +729,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6688,
+    "vol_mult": 0.6706,
     "vol_confirmed": false,
     "rsi": 48.1,
     "market_score": -2.0,
@@ -1129,7 +1129,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.7008,
+    "vol_mult": 1.7074,
     "vol_confirmed": true,
     "rsi": 54.2,
     "market_score": -2.0,
@@ -1449,7 +1449,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.2745,
+    "vol_mult": 1.2524,
     "vol_confirmed": false,
     "rsi": 53.6,
     "market_score": -2.0,
@@ -1769,7 +1769,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.2848,
+    "vol_mult": 0.2863,
     "vol_confirmed": false,
     "rsi": 47.2,
     "market_score": -2.0,
@@ -2089,7 +2089,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3206,
+    "vol_mult": 0.3211,
     "vol_confirmed": false,
     "rsi": 45.4,
     "market_score": -2.0,
@@ -3857,35 +3857,6 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.8% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   },
-   "telemetry": null
-  },
-  {
-   "id": "007390-2026-12-29-watch",
-   "code": "007390",
-   "name": "네이처셀",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 2,
-   "price": 21200.0,
-   "entry": 21200.0,
-   "stop": 19199.9356,
-   "target": 25200.1288,
-   "shares_1pct": 49,
-   "range_pos": 0.2279,
-   "norm": -11.3,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": 0.0454,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 9.4,
-    "pb_price": 20437.5,
-    "pb_stop_pct": 6.1,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 9.4% · 단기 이격) — <b>20,438원 눌림 지정가만</b>. 눌리면 손절폭 6.1%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
    },
    "telemetry": null
   },
