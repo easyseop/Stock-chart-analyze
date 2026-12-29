@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T06:29:30+09:00",
+ "generated_at": "2026-12-30T06:43:08+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -173,7 +173,7 @@
    "추락 중(범위 0%)": 187,
    "매물대 정보 없음": 184,
    "추락 중(범위 2%)": 166,
-   "추락 중(범위 5%)": 150,
+   "추락 중(범위 5%)": 149,
    "추락 중(범위 4%)": 145,
    "추락 중(범위 3%)": 144
   }
@@ -209,13 +209,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.5621,
+    "vol_mult": 0.5215,
     "vol_confirmed": false,
     "rsi": 54.6,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5621,
+    "prev_vol_mult": 0.5215,
     "prev_vol_confirmed": false
    }
   },
@@ -489,13 +489,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.7002,
+    "vol_mult": 0.6795,
     "vol_confirmed": false,
     "rsi": 48.1,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.7002,
+    "prev_vol_mult": 0.6795,
     "prev_vol_confirmed": false
    }
   },
@@ -1529,7 +1529,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4734,
+    "vol_mult": 0.4779,
     "vol_confirmed": false,
     "rsi": 58.7,
     "market_score": -2.0,
@@ -1609,13 +1609,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.3029,
+    "vol_mult": 0.2884,
     "vol_confirmed": false,
     "rsi": 47.2,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.3029,
+    "prev_vol_mult": 0.2884,
     "prev_vol_confirmed": false
    }
   },
@@ -1889,13 +1889,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.3546,
+    "vol_mult": 0.3225,
     "vol_confirmed": false,
     "rsi": 45.4,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.3546,
+    "prev_vol_mult": 0.3225,
     "prev_vol_confirmed": false
    }
   },
@@ -3569,7 +3569,7 @@
    "price": 141.18,
    "entry": 143.5,
    "stop": 137.022,
-   "target": 156.4561,
+   "target": 156.456,
    "shares_1pct": 15,
    "range_pos": 0.3897,
    "norm": -5.7,
@@ -3982,8 +3982,8 @@
    "stage": 1,
    "price": 82.64,
    "entry": 82.64,
-   "stop": 78.0569,
-   "target": 91.8063,
+   "stop": 78.059,
+   "target": 91.802,
    "shares_1pct": 21,
    "range_pos": 0.2177,
    "norm": 9.4,
@@ -5448,6 +5448,28 @@
    "telemetry": null
   },
   {
+   "id": "247540-2026-12-30-watch",
+   "code": "247540",
+   "name": "에코프로비엠",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 104400.0,
+   "entry": 102975.0,
+   "stop": 90398.0426,
+   "target": 128128.9147,
+   "shares_1pct": 7,
+   "range_pos": 0.1562,
+   "norm": -9.4,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.1484,
+   "earnings_d": null,
+   "tactic": null,
+   "telemetry": null
+  },
+  {
    "id": "AMRZ-2026-12-30-watch",
    "code": "AMRZ",
    "name": "Amrize Ltd",
@@ -5479,8 +5501,8 @@
    "stage": 3,
    "price": 11.96,
    "entry": 10.185,
-   "stop": 9.1751,
-   "target": 12.2048,
+   "stop": 9.1765,
+   "target": 12.2019,
    "shares_1pct": 99,
    "range_pos": 0.288,
    "norm": -13.2,
