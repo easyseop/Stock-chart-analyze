@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T11:31:49.255120+09:00",
+ "generated_at": "2026-12-30T12:21:59.620985+09:00",
  "updated": "2026-12-30",
  "start": 100000000,
  "cash": 40054711,
- "equity": 99214575,
- "ret_pct": -0.79,
+ "equity": 99221875,
+ "ret_pct": -0.78,
  "positions": [
   {
    "code": "BEPC",
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 931559,
    "pl_pct": 16.87,
-   "price_age_min": 43.5
+   "price_age_min": 35.8
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 438504,
    "pl_pct": 14.59,
-   "price_age_min": 47.2
+   "price_age_min": 13.0
   },
   {
    "code": "AQN",
@@ -49,7 +49,7 @@
    "opened": "2026-12-10",
    "pl_krw": 158956,
    "pl_pct": 1.3,
-   "price_age_min": 43.8
+   "price_age_min": 37.1
   },
   {
    "code": "GOLF",
@@ -64,7 +64,7 @@
    "opened": "2026-12-12",
    "pl_krw": -66207,
    "pl_pct": -0.84,
-   "price_age_min": 43.9
+   "price_age_min": 28.4
   },
   {
    "code": "ULS",
@@ -79,7 +79,7 @@
    "opened": "2026-12-15",
    "pl_krw": 28494,
    "pl_pct": 1.16,
-   "price_age_min": 44.5
+   "price_age_min": 14.6
   },
   {
    "code": "BNL",
@@ -94,7 +94,7 @@
    "opened": "2026-12-16",
    "pl_krw": 109901,
    "pl_pct": 1.83,
-   "price_age_min": 46.0
+   "price_age_min": 35.2
   },
   {
    "code": "WD",
@@ -109,7 +109,7 @@
    "opened": "2026-12-16",
    "pl_krw": 228847,
    "pl_pct": 9.26,
-   "price_age_min": 45.9
+   "price_age_min": 13.5
   },
   {
    "code": "WLDN",
@@ -124,7 +124,7 @@
    "opened": "2026-12-17",
    "pl_krw": -31691,
    "pl_pct": -0.52,
-   "price_age_min": 44.0
+   "price_age_min": 13.3
   },
   {
    "code": "028300",
@@ -132,14 +132,14 @@
    "ccy": "KRW",
    "q": 146,
    "avg": 26300.0,
-   "price": 29350.0,
+   "price": 29400.0,
    "stop": 26300.0,
    "target": 32976.0915,
    "half_done": true,
    "opened": "2026-12-17",
-   "pl_krw": 445300,
-   "pl_pct": 11.6,
-   "price_age_min": 5.0
+   "pl_krw": 452600,
+   "pl_pct": 11.79,
+   "price_age_min": 40.4
   },
   {
    "code": "RRR",
@@ -154,7 +154,7 @@
    "opened": "2026-12-18",
    "pl_krw": 432050,
    "pl_pct": 6.11,
-   "price_age_min": 46.5
+   "price_age_min": 18.3
   }
  ],
  "pending": [
@@ -2203,7 +2203,7 @@
   },
   {
    "d": "2026-12-30",
-   "v": 99214575
+   "v": 99221875
   }
  ],
  "log": [
@@ -2858,5 +2858,7 @@
   }
  ],
  "lane": "bulk",
- "data_stale": []
+ "data_stale": [
+  "028300"
+ ]
 }
