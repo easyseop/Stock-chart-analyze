@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T06:26:58+09:00",
+ "generated_at": "2026-12-31T07:14:45+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -168,7 +168,7 @@
   "ok": 4,
   "watch": 120,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 688,
+   "밸류영역 밖(지지대 아님)": 687,
    "추락 중(범위 1%)": 249,
    "추락 중(범위 0%)": 200,
    "매물대 정보 없음": 188,
@@ -249,7 +249,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6474,
+    "vol_mult": 0.7538,
     "vol_confirmed": false,
     "rsi": 53.3,
     "market_score": -2.0,
@@ -329,7 +329,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6364,
+    "vol_mult": 0.6652,
     "vol_confirmed": false,
     "rsi": 52.1,
     "market_score": -2.0,
@@ -369,13 +369,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.4891,
+    "vol_mult": 0.4203,
     "vol_confirmed": false,
     "rsi": 52.9,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4891,
+    "prev_vol_mult": 0.4203,
     "prev_vol_confirmed": false
    }
   },
@@ -489,7 +489,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.7188,
+    "vol_mult": 0.7191,
     "vol_confirmed": false,
     "rsi": 54.6,
     "market_score": -2.0,
@@ -569,7 +569,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4549,
+    "vol_mult": 0.4586,
     "vol_confirmed": false,
     "rsi": 51.4,
     "market_score": -2.0,
@@ -729,7 +729,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.8809,
+    "vol_mult": 0.8839,
     "vol_confirmed": false,
     "rsi": 47.4,
     "market_score": -2.0,
@@ -769,7 +769,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.0767,
+    "vol_mult": 1.0771,
     "vol_confirmed": false,
     "rsi": 46.9,
     "market_score": -2.0,
@@ -929,7 +929,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5723,
+    "vol_mult": 0.5742,
     "vol_confirmed": false,
     "rsi": 49.2,
     "market_score": -2.0,
@@ -969,7 +969,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.8172,
+    "vol_mult": 0.8173,
     "vol_confirmed": false,
     "rsi": 48.5,
     "market_score": -2.0,
@@ -1049,7 +1049,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4377,
+    "vol_mult": 0.4423,
     "vol_confirmed": false,
     "rsi": 45.4,
     "market_score": -2.0,
@@ -1089,7 +1089,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.0506,
+    "vol_mult": 1.0598,
     "vol_confirmed": false,
     "rsi": 46.2,
     "market_score": -2.0,
@@ -1409,7 +1409,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4537,
+    "vol_mult": 0.4538,
     "vol_confirmed": false,
     "rsi": 50.5,
     "market_score": -2.0,
@@ -1449,7 +1449,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5426,
+    "vol_mult": 0.557,
     "vol_confirmed": false,
     "rsi": 47.4,
     "market_score": -2.0,
@@ -1529,7 +1529,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6914,
+    "vol_mult": 0.6916,
     "vol_confirmed": false,
     "rsi": 40.4,
     "market_score": -2.0,
@@ -1609,7 +1609,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5172,
+    "vol_mult": 0.522,
     "vol_confirmed": false,
     "rsi": 36.4,
     "market_score": -2.0,
@@ -1649,7 +1649,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.1788,
+    "vol_mult": 1.179,
     "vol_confirmed": false,
     "rsi": 42.0,
     "market_score": -2.0,
@@ -1689,7 +1689,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6756,
+    "vol_mult": 0.6765,
     "vol_confirmed": false,
     "rsi": 37.0,
     "market_score": -2.0,
@@ -1769,13 +1769,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 1.155,
+    "vol_mult": 1.0583,
     "vol_confirmed": false,
     "rsi": 54.7,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 1.155,
+    "prev_vol_mult": 1.0583,
     "prev_vol_confirmed": false
    }
   },
@@ -1849,7 +1849,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.524,
+    "vol_mult": 0.5504,
     "vol_confirmed": false,
     "rsi": 56.8,
     "market_score": -2.0,
@@ -1889,7 +1889,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.9909,
+    "vol_mult": 0.9929,
     "vol_confirmed": false,
     "rsi": 55.4,
     "market_score": -2.0,
@@ -1929,7 +1929,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.8221,
+    "vol_mult": 0.8224,
     "vol_confirmed": false,
     "rsi": 50.4,
     "market_score": -2.0,
@@ -1969,7 +1969,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.0501,
+    "vol_mult": 1.0502,
     "vol_confirmed": false,
     "rsi": 57.7,
     "market_score": -2.0,
@@ -2049,13 +2049,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.5857,
+    "vol_mult": 0.4823,
     "vol_confirmed": false,
     "rsi": 47.9,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5857,
+    "prev_vol_mult": 0.4823,
     "prev_vol_confirmed": false
    }
   },
@@ -2089,7 +2089,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.9092,
+    "vol_mult": 0.9122,
     "vol_confirmed": false,
     "rsi": 49.4,
     "market_score": -2.0,
@@ -2129,7 +2129,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6807,
+    "vol_mult": 0.6829,
     "vol_confirmed": false,
     "rsi": 55.0,
     "market_score": -2.0,
@@ -2169,7 +2169,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.9343,
+    "vol_mult": 0.9359,
     "vol_confirmed": false,
     "rsi": 48.9,
     "market_score": -2.0,
@@ -2209,13 +2209,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.5206,
+    "vol_mult": 0.4991,
     "vol_confirmed": false,
     "rsi": 46.8,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.5206,
+    "prev_vol_mult": 0.4991,
     "prev_vol_confirmed": false
    }
   },
@@ -2289,7 +2289,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5442,
+    "vol_mult": 0.5452,
     "vol_confirmed": false,
     "rsi": 50.8,
     "market_score": -2.0,
@@ -2329,7 +2329,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5895,
+    "vol_mult": 0.5915,
     "vol_confirmed": false,
     "rsi": 51.5,
     "market_score": -2.0,
@@ -2369,7 +2369,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.5385,
+    "vol_mult": 0.5388,
     "vol_confirmed": false,
     "rsi": 45.5,
     "market_score": -2.0,
@@ -2409,13 +2409,13 @@
    "telemetry": {
     "v": 1,
     "today_bar": false,
-    "vol_mult": 0.3816,
+    "vol_mult": 0.361,
     "vol_confirmed": false,
     "rsi": 55.5,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.3816,
+    "prev_vol_mult": 0.361,
     "prev_vol_confirmed": false
    }
   },
@@ -2489,7 +2489,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.6364,
+    "vol_mult": 0.6366,
     "vol_confirmed": false,
     "rsi": 41.4,
     "market_score": -2.0,
@@ -2529,7 +2529,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.678,
+    "vol_mult": 0.6787,
     "vol_confirmed": false,
     "rsi": 40.7,
     "market_score": -2.0,
@@ -3612,35 +3612,6 @@
    "telemetry": null
   },
   {
-   "id": "417200-2026-12-31-watch",
-   "code": "417200",
-   "name": "LS머트리얼즈",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 2,
-   "price": 11290.0,
-   "entry": 11290.0,
-   "stop": 9966.0365,
-   "target": 13937.927,
-   "shares_1pct": 75,
-   "range_pos": 0.1278,
-   "norm": -26.4,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": 0.0506,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 11.7,
-    "pb_price": 9990.0,
-    "pb_stop_pct": 0.2,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 11.7% · 단기 이격) — <b>9,990원 눌림 지정가만</b>. 눌리면 손절폭 0.2%로 줄어 같은 리스크로 더 담김. 안 오면 놓친 것(손실 아님)"
-   },
-   "telemetry": null
-  },
-  {
    "id": "086520-2026-12-31-watch",
    "code": "086520",
    "name": "에코프로",
@@ -3682,6 +3653,35 @@
    "break_gap": 0.0598,
    "earnings_d": null,
    "tactic": null,
+   "telemetry": null
+  },
+  {
+   "id": "417200-2026-12-31-watch",
+   "code": "417200",
+   "name": "LS머트리얼즈",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 2,
+   "price": 11470.0,
+   "entry": 11470.0,
+   "stop": 10196.3196,
+   "target": 14017.3608,
+   "shares_1pct": 78,
+   "range_pos": 0.1351,
+   "norm": -35.8,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": 0.081,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 11.1,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 11.1% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
+   },
    "telemetry": null
   },
   {
@@ -3876,8 +3876,8 @@
    "stage": 1,
    "price": 16.19,
    "entry": 16.19,
-   "stop": 14.8149,
-   "target": 18.9402,
+   "stop": 14.8163,
+   "target": 18.9373,
    "shares_1pct": 72,
    "range_pos": 0.3584,
    "norm": 14.8,
@@ -4108,8 +4108,8 @@
    "stage": 1,
    "price": 18.93,
    "entry": 18.93,
-   "stop": 18.0809,
-   "target": 20.6282,
+   "stop": 18.0823,
+   "target": 20.6253,
    "shares_1pct": 117,
    "range_pos": 0.4372,
    "norm": 5.7,
@@ -4137,9 +4137,9 @@
    "stage": 1,
    "price": 12.77,
    "entry": 12.77,
-   "stop": 12.3753,
-   "target": 13.5593,
-   "shares_1pct": 253,
+   "stop": 12.3739,
+   "target": 13.5622,
+   "shares_1pct": 252,
    "range_pos": 0.0821,
    "norm": 5.7,
    "bear_share": 0.25,
@@ -4222,24 +4222,24 @@
    "group": "watch",
    "entry_kind": "now",
    "stage": 1,
-   "price": 288000.0,
-   "entry": 288000.0,
-   "stop": 250812.2805,
-   "target": 362375.439,
+   "price": 288500.0,
+   "entry": 288500.0,
+   "stop": 251754.2605,
+   "target": 361991.479,
    "shares_1pct": 2,
-   "range_pos": 0.4304,
+   "range_pos": 0.432,
    "norm": -0.0,
    "bear_share": 0.25,
    "fresh": true,
-   "break_gap": -0.0169,
+   "break_gap": -0.0111,
    "earnings_d": null,
    "tactic": {
-    "stop_pct": 12.9,
+    "stop_pct": 12.7,
     "pb_price": null,
     "pb_stop_pct": null,
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 12.9% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
+    "desc": "지금 추격 금지(손절폭 12.7% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
    },
    "telemetry": null
   },
@@ -4674,8 +4674,8 @@
    "stage": 1,
    "price": 168.08,
    "entry": 168.08,
-   "stop": 159.2981,
-   "target": 185.6438,
+   "stop": 159.3038,
+   "target": 185.6323,
    "shares_1pct": 11,
    "range_pos": 0.3004,
    "norm": -9.4,
@@ -4732,8 +4732,8 @@
    "stage": 1,
    "price": 87.89,
    "entry": 87.89,
-   "stop": 83.4103,
-   "target": 96.8494,
+   "stop": 83.4046,
+   "target": 96.8608,
    "shares_1pct": 22,
    "range_pos": 0.4667,
    "norm": -13.2,
@@ -4812,8 +4812,8 @@
    "stage": 1,
    "price": 139.91,
    "entry": 142.1,
-   "stop": 135.7969,
-   "target": 154.7063,
+   "stop": 135.804,
+   "target": 154.692,
    "shares_1pct": 15,
    "range_pos": 0.3628,
    "norm": -13.2,
@@ -5478,6 +5478,28 @@
    "telemetry": null
   },
   {
+   "id": "247540-2026-12-31-watch",
+   "code": "247540",
+   "name": "에코프로비엠",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 114800.0,
+   "entry": 102975.0,
+   "stop": 89624.9682,
+   "target": 129675.0637,
+   "shares_1pct": 7,
+   "range_pos": 0.2126,
+   "norm": 29.2,
+   "bear_share": 0.375,
+   "fresh": false,
+   "break_gap": 0.2763,
+   "earnings_d": null,
+   "tactic": null,
+   "telemetry": null
+  },
+  {
    "id": "443060-2026-12-31-watch",
    "code": "443060",
    "name": "HD현대마린솔루션",
@@ -5627,28 +5649,6 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1708,
-   "earnings_d": null,
-   "tactic": null,
-   "telemetry": null
-  },
-  {
-   "id": "247540-2026-12-31-watch",
-   "code": "247540",
-   "name": "에코프로비엠",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "pullback",
-   "stage": 3,
-   "price": 104400.0,
-   "entry": 102975.0,
-   "stop": 90398.0426,
-   "target": 128128.9147,
-   "shares_1pct": 7,
-   "range_pos": 0.1562,
-   "norm": -9.4,
-   "bear_share": 0.375,
-   "fresh": false,
-   "break_gap": 0.1484,
    "earnings_d": null,
    "tactic": null,
    "telemetry": null
