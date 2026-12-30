@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T18:41:45+09:00",
+ "generated_at": "2026-12-30T19:27:46+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -209,7 +209,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4188,
+    "vol_mult": 0.4877,
     "vol_confirmed": false,
     "rsi": 52.9,
     "market_score": -2.0,
@@ -1340,6 +1340,46 @@
    }
   },
   {
+   "id": "196170-2026-12-30-now",
+   "code": "196170",
+   "name": "알테오젠",
+   "ccy": "KRW",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 4,
+   "price": 190200.0,
+   "entry": 190200.0,
+   "stop": 170479.6034,
+   "target": 229640.7933,
+   "shares_1pct": 5,
+   "range_pos": 0.1482,
+   "norm": -22.6,
+   "bear_share": 0.25,
+   "fresh": false,
+   "break_gap": 0.1976,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 10.4,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 10.4% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 1.3007,
+    "vol_confirmed": true,
+    "rsi": 55.3,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 4,
+    "prev_vol_mult": 1.7008,
+    "prev_vol_confirmed": true
+   }
+  },
+  {
    "id": "036570-2026-12-30-now",
    "code": "036570",
    "name": "NC",
@@ -1369,7 +1409,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 1.0555,
+    "vol_mult": 1.1537,
     "vol_confirmed": false,
     "rsi": 54.7,
     "market_score": -2.0,
@@ -1569,7 +1609,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4807,
+    "vol_mult": 0.4815,
     "vol_confirmed": false,
     "rsi": 47.9,
     "market_score": -2.0,
@@ -1697,46 +1737,6 @@
     "prev_stage": 3,
     "prev_vol_mult": 0.8333,
     "prev_vol_confirmed": false
-   }
-  },
-  {
-   "id": "196170-2026-12-30-now",
-   "code": "196170",
-   "name": "알테오젠",
-   "ccy": "KRW",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 190200.0,
-   "entry": 190200.0,
-   "stop": 170479.6034,
-   "target": 229640.7933,
-   "shares_1pct": 5,
-   "range_pos": 0.1482,
-   "norm": -24.5,
-   "bear_share": 0.25,
-   "fresh": false,
-   "break_gap": 0.1976,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 10.4,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 10.4% · 돌파후 진행) — 받칠 지지에 눌릴 때까지 대기"
-   },
-   "telemetry": {
-    "v": 1,
-    "today_bar": true,
-    "vol_mult": 1.2892,
-    "vol_confirmed": false,
-    "rsi": 55.3,
-    "market_score": -2.0,
-    "prev_close_now": true,
-    "prev_stage": 4,
-    "prev_vol_mult": 1.7008,
-    "prev_vol_confirmed": true
    }
   },
   {
@@ -1929,7 +1929,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4974,
+    "vol_mult": 0.4978,
     "vol_confirmed": false,
     "rsi": 46.8,
     "market_score": -2.0,
@@ -2169,7 +2169,7 @@
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.3722,
+    "vol_mult": 0.3739,
     "vol_confirmed": false,
     "rsi": 55.5,
     "market_score": -2.0,
