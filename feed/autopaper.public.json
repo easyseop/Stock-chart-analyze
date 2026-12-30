@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T23:56:36.101251+09:00",
- "updated": "2026-12-30",
+ "generated_at": "2026-12-31T00:16:41.848110+09:00",
+ "updated": "2026-12-31",
  "start": 100000000,
- "cash": 40054711,
- "equity": 99105333,
+ "cash": 52411674,
+ "equity": 99110839,
  "ret_pct": -0.89,
  "positions": [
   {
@@ -17,9 +17,9 @@
    "target": 34.2848,
    "half_done": true,
    "opened": "2026-11-13",
-   "pl_krw": 931559,
+   "pl_krw": 933216,
    "pl_pct": 16.87,
-   "price_age_min": 0.4
+   "price_age_min": 0.5
   },
   {
    "code": "WWD",
@@ -27,29 +27,14 @@
    "ccy": "USD",
    "q": 7,
    "avg": 322.325,
-   "price": 370.19500732421875,
+   "price": 371.0299987792969,
    "stop": 339.3430951171875,
    "target": 373.694,
    "half_done": true,
    "opened": "2026-11-16",
-   "pl_krw": 446384,
-   "pl_pct": 14.85,
-   "price_age_min": 0.4
-  },
-  {
-   "code": "AQN",
-   "name": "Algonquin Power & Utilities Corp.",
-   "ccy": "USD",
-   "q": 1591,
-   "avg": 5.755,
-   "price": 5.820000171661377,
-   "stop": 5.5522,
-   "target": 6.1606,
-   "half_done": false,
-   "opened": "2026-12-10",
-   "pl_krw": 137763,
-   "pl_pct": 1.13,
-   "price_age_min": 0.4
+   "pl_krw": 454978,
+   "pl_pct": 15.11,
+   "price_age_min": 0.5
   },
   {
    "code": "GOLF",
@@ -57,14 +42,14 @@
    "ccy": "USD",
    "q": 70,
    "avg": 84.42,
-   "price": 83.00499725341797,
+   "price": 82.66999816894531,
    "stop": 79.1497,
    "target": 94.9606,
    "half_done": false,
    "opened": "2026-12-12",
-   "pl_krw": -131948,
-   "pl_pct": -1.68,
-   "price_age_min": 0.4
+   "pl_krw": -163476,
+   "pl_pct": -2.07,
+   "price_age_min": 0.5
   },
   {
    "code": "ULS",
@@ -72,14 +57,14 @@
    "ccy": "USD",
    "q": 23,
    "avg": 79.89,
-   "price": 81.25,
+   "price": 80.30000305175781,
    "stop": 74.3847,
    "target": 90.9006,
    "half_done": false,
    "opened": "2026-12-15",
-   "pl_krw": 41669,
-   "pl_pct": 1.7,
-   "price_age_min": 0.4
+   "pl_krw": 12584,
+   "pl_pct": 0.51,
+   "price_age_min": 0.5
   },
   {
    "code": "BNL",
@@ -87,14 +72,14 @@
    "ccy": "USD",
    "q": 250,
    "avg": 18.0,
-   "price": 18.21500015258789,
+   "price": 18.259000778198242,
    "stop": 17.2786,
    "target": 19.4429,
    "half_done": false,
    "opened": "2026-12-16",
-   "pl_krw": 71602,
-   "pl_pct": 1.19,
-   "price_age_min": 0.4
+   "pl_krw": 86409,
+   "pl_pct": 1.44,
+   "price_age_min": 0.5
   },
   {
    "code": "WD",
@@ -102,14 +87,14 @@
    "ccy": "USD",
    "q": 41,
    "avg": 45.27,
-   "price": 49.540000915527344,
+   "price": 49.0,
    "stop": 45.27,
    "target": 51.8912,
    "half_done": true,
    "opened": "2026-12-16",
-   "pl_krw": 233216,
-   "pl_pct": 9.43,
-   "price_age_min": 0.4
+   "pl_krw": 204085,
+   "pl_pct": 8.24,
+   "price_age_min": 0.5
   },
   {
    "code": "WLDN",
@@ -117,14 +102,14 @@
    "ccy": "USD",
    "q": 61,
    "avg": 74.6,
-   "price": 73.88999938964844,
+   "price": 73.84500122070312,
    "stop": 68.7882,
    "target": 86.2235,
    "half_done": false,
    "opened": "2026-12-17",
-   "pl_krw": -57695,
-   "pl_pct": -0.95,
-   "price_age_min": 0.4
+   "pl_krw": -61460,
+   "pl_pct": -1.01,
+   "price_age_min": 0.5
   },
   {
    "code": "028300",
@@ -139,7 +124,7 @@
    "opened": "2026-12-17",
    "pl_krw": 562100,
    "pl_pct": 14.64,
-   "price_age_min": 0.4
+   "price_age_min": 0.5
   },
   {
    "code": "RRR",
@@ -147,14 +132,14 @@
    "ccy": "USD",
    "q": 114,
    "avg": 46.565,
-   "price": 48.75,
+   "price": 48.6150016784668,
    "stop": 43.4007,
    "target": 52.8936,
    "half_done": false,
    "opened": "2026-12-18",
-   "pl_krw": 331820,
-   "pl_pct": 4.69,
-   "price_age_min": 0.4
+   "pl_krw": 311873,
+   "pl_pct": 4.4,
+   "price_age_min": 0.5
   }
  ],
  "pending": [
@@ -240,24 +225,24 @@
    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권14% · 체크3/6 · 손절폭6.8%"
   }
  ],
- "trades": 81,
- "win_trades": 41,
+ "trades": 82,
+ "win_trades": 42,
  "pos_cap_pct": 33.3,
  "cap_violations": [],
  "rule_violations": [],
- "fx": 1332.13,
+ "fx": 1334.5,
  "stats": {
   "all": {
-   "n": 81,
-   "win": 41,
+   "n": 82,
+   "win": 42,
    "win_rate": 51,
    "avg_r": 0.01
   },
   "by_mode": {
    "full": {
-    "n": 46,
-    "win": 24,
-    "win_rate": 52,
+    "n": 47,
+    "win": 25,
+    "win_rate": 53,
     "avg_r": 0.02
    },
    "half": {
@@ -274,10 +259,10 @@
    }
   },
   "fresh": {
-   "n": 78,
-   "win": 40,
-   "win_rate": 51,
-   "avg_r": 0.01
+   "n": 79,
+   "win": 41,
+   "win_rate": 52,
+   "avg_r": 0.02
   },
   "stale": {
    "n": 3,
@@ -287,8 +272,8 @@
   },
   "by_stage": {
    "3": {
-    "n": 79,
-    "win": 40,
+    "n": 80,
+    "win": 41,
     "win_rate": 51,
     "avg_r": 0.02
    },
@@ -307,16 +292,52 @@
     "avg_r": -0.2
    },
    "USD": {
-    "n": 66,
-    "win": 35,
-    "win_rate": 53,
-    "avg_r": 0.05
+    "n": 67,
+    "win": 36,
+    "win_rate": 54,
+    "avg_r": 0.06
    }
   },
   "slip_entry_pct": -0.32,
   "slip_stop_pct": -0.77
  },
  "closed": [
+  {
+   "code": "AQN",
+   "name": "Algonquin Power & Utilities Corp.",
+   "ccy": "USD",
+   "ctx": {
+    "mode": "full",
+    "fresh": true,
+    "stage": 3,
+    "rp": 38,
+    "rec": 4,
+    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권38% · 체크4/6 · 손절폭3.5%"
+   },
+   "plan": {
+    "entry": 5.755,
+    "stop": 5.5522,
+    "target": 6.1606,
+    "pb": null,
+    "tactic": "full"
+   },
+   "fill": {
+    "avg": 5.755,
+    "q": 1591
+   },
+   "exits": [
+    {
+     "d": "2026-12-31",
+     "q": 1591,
+     "price": 5.82,
+     "note": "타임 스탑(+1R 미도달)"
+    }
+   ],
+   "opened": "2026-12-10",
+   "closed": "2026-12-31",
+   "pl": 138008,
+   "r": 0.32
+  },
   {
    "code": "T",
    "name": "AT&T Inc.",
@@ -1450,42 +1471,6 @@
    "closed": "2026-10-30",
    "pl": 1732,
    "r": 0.26
-  },
-  {
-   "code": "BDC",
-   "name": "Belden Inc",
-   "ccy": "USD",
-   "ctx": {
-    "mode": "half",
-    "fresh": true,
-    "stage": 3,
-    "rp": 16,
-    "rec": 6,
-    "basis": "🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권16% · 체크6/6 · 손절폭7.3%"
-   },
-   "plan": {
-    "entry": 108.07,
-    "stop": 100.1546,
-    "target": 123.9009,
-    "pb": 105.6987,
-    "tactic": "half"
-   },
-   "fill": {
-    "avg": 108.07,
-    "q": 43
-   },
-   "exits": [
-    {
-     "d": "2026-10-28",
-     "q": 43,
-     "price": 107.77,
-     "note": "어닝 회피 — 전량(진행 없음, MFE<0.5R)"
-    }
-   ],
-   "opened": "2026-10-12",
-   "closed": "2026-10-28",
-   "pl": -17114,
-   "r": -0.04
   }
  ],
  "hist": [
@@ -2204,9 +2189,27 @@
   {
    "d": "2026-12-30",
    "v": 99105333
+  },
+  {
+   "d": "2026-12-31",
+   "v": 99110839
   }
  ],
  "log": [
+  {
+   "d": "2026-12-31",
+   "type": "sell",
+   "code": "AQN",
+   "name": "Algonquin Power & Utilities Corp.",
+   "q": 1591,
+   "price": 5.82,
+   "ccy": "USD",
+   "amt": 12356963,
+   "note": "타임 스탑(+1R 미도달)",
+   "pl": 138008,
+   "pl_pct": 1.1,
+   "r": 0.32
+  },
   {
    "d": "2026-12-25",
    "type": "sell",
@@ -2841,20 +2844,6 @@
    "note": "반반 1차 — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권35% · 체크3/6 · 손절폭8.0%",
    "stop": 296.6405,
    "target": 373.694
-  },
-  {
-   "d": "2026-11-16",
-   "type": "sell",
-   "code": "HLI",
-   "name": "Houlihan Lokey, Inc.",
-   "q": 20,
-   "price": 141.77,
-   "ccy": "USD",
-   "amt": 3788661,
-   "note": "트레일 스탑",
-   "pl": 118663,
-   "pl_pct": 3.2,
-   "r": 0.76
   }
  ],
  "lane": "fast",
