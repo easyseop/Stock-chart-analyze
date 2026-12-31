@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T08:55:23+09:00",
+ "generated_at": "2026-12-31T09:20:25+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -168,14 +168,14 @@
   "ok": 4,
   "watch": 120,
   "reasons": {
-   "밸류영역 밖(지지대 아님)": 687,
+   "밸류영역 밖(지지대 아님)": 688,
    "추락 중(범위 1%)": 249,
    "추락 중(범위 0%)": 200,
    "매물대 정보 없음": 188,
    "추락 중(범위 2%)": 179,
    "추락 중(범위 3%)": 155,
    "추락 중(범위 5%)": 151,
-   "추락 중(범위 6%)": 150
+   "추락 중(범위 6%)": 149
   }
  },
  "signals": [
@@ -237,7 +237,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": 0.0121,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": {
     "stop_pct": 4.8,
     "pb_price": null,
@@ -397,7 +397,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0431,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 5.2,
     "pb_price": 43.0036,
@@ -437,7 +437,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.012,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": 30.0159,
@@ -597,7 +597,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0237,
-   "earnings_d": -14,
+   "earnings_d": -15,
    "tactic": {
     "stop_pct": 8.7,
     "pb_price": null,
@@ -717,7 +717,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0254,
-   "earnings_d": 26,
+   "earnings_d": 25,
    "tactic": {
     "stop_pct": 5.1,
     "pb_price": null,
@@ -757,7 +757,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0114,
-   "earnings_d": 26,
+   "earnings_d": 25,
    "tactic": {
     "stop_pct": 4.7,
     "pb_price": 9.5867,
@@ -837,7 +837,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0293,
-   "earnings_d": 26,
+   "earnings_d": 25,
    "tactic": {
     "stop_pct": 7.1,
     "pb_price": 39.8542,
@@ -877,7 +877,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.028,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 5.9,
     "pb_price": null,
@@ -917,7 +917,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0227,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 6.7,
     "pb_price": 163.9667,
@@ -957,7 +957,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0093,
-   "earnings_d": 30,
+   "earnings_d": 29,
    "tactic": {
     "stop_pct": 4.5,
     "pb_price": 18.8536,
@@ -1037,7 +1037,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0489,
-   "earnings_d": 16,
+   "earnings_d": 15,
    "tactic": {
     "stop_pct": 3.8,
     "pb_price": null,
@@ -1077,7 +1077,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0079,
-   "earnings_d": 27,
+   "earnings_d": 26,
    "tactic": {
     "stop_pct": 4.5,
     "pb_price": 281.2123,
@@ -1140,82 +1140,42 @@
    }
   },
   {
-   "id": "TFII-2026-12-31-now",
-   "code": "TFII",
-   "name": "TFI International Inc.",
+   "id": "ETN-2026-12-31-now",
+   "code": "ETN",
+   "name": "Eaton Corporation, PLC",
    "ccy": "USD",
    "group": "now",
    "entry_kind": "now",
    "stage": 3,
-   "price": 92.82,
-   "entry": 92.82,
-   "stop": 87.7715,
-   "target": 102.9169,
-   "shares_1pct": 19,
-   "range_pos": 0.0783,
+   "price": 331.14,
+   "entry": 331.14,
+   "stop": 308.6208,
+   "target": 376.1784,
+   "shares_1pct": 4,
+   "range_pos": 0.1683,
    "norm": -37.7,
    "bear_share": 0.375,
    "fresh": true,
-   "break_gap": 0.0295,
-   "earnings_d": null,
+   "break_gap": 0.0125,
+   "earnings_d": 33,
    "tactic": {
-    "stop_pct": 5.4,
-    "pb_price": 88.4236,
-    "pb_stop_pct": 0.7,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 5.4%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   },
-   "telemetry": {
-    "v": 1,
-    "today_bar": true,
-    "vol_mult": 0.5765,
-    "vol_confirmed": false,
-    "rsi": 45.4,
-    "market_score": -2.0,
-    "prev_close_now": true,
-    "prev_stage": 3,
-    "prev_vol_mult": 0.7295,
-    "prev_vol_confirmed": false
-   }
-  },
-  {
-   "id": "WERN-2026-12-31-now",
-   "code": "WERN",
-   "name": "Werner Enterprises, Inc.",
-   "ccy": "USD",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 25.75,
-   "entry": 25.75,
-   "stop": 24.1488,
-   "target": 28.9523,
-   "shares_1pct": 62,
-   "range_pos": 0.0678,
-   "norm": -37.7,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": 0.0057,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 6.2,
-    "pb_price": 24.17,
-    "pb_stop_pct": 0.1,
+    "stop_pct": 6.8,
+    "pb_price": null,
+    "pb_stop_pct": null,
     "mode": "half",
     "label": "⚖ 반반 진입",
-    "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $24.17 지정가(거기선 손절폭 0.1%)"
+    "desc": "손절폭 6.8% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
    },
    "telemetry": {
     "v": 1,
     "today_bar": true,
-    "vol_mult": 0.4515,
+    "vol_mult": 0.557,
     "vol_confirmed": false,
-    "rsi": 44.4,
+    "rsi": 47.4,
     "market_score": -2.0,
     "prev_close_now": true,
     "prev_stage": 3,
-    "prev_vol_mult": 0.4511,
+    "prev_vol_mult": 0.515,
     "prev_vol_confirmed": false
    }
   },
@@ -1237,7 +1197,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.019,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 3.7,
     "pb_price": null,
@@ -1357,7 +1317,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0075,
-   "earnings_d": 54,
+   "earnings_d": 53,
    "tactic": {
     "stop_pct": 8.2,
     "pb_price": null,
@@ -1397,7 +1357,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0079,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": {
     "stop_pct": 5.1,
     "pb_price": null,
@@ -1416,46 +1376,6 @@
     "prev_close_now": false,
     "prev_stage": 3,
     "prev_vol_mult": 0.7111,
-    "prev_vol_confirmed": false
-   }
-  },
-  {
-   "id": "ETN-2026-12-31-now",
-   "code": "ETN",
-   "name": "Eaton Corporation, PLC",
-   "ccy": "USD",
-   "group": "now",
-   "entry_kind": "now",
-   "stage": 3,
-   "price": 331.14,
-   "entry": 331.14,
-   "stop": 308.6208,
-   "target": 376.1784,
-   "shares_1pct": 4,
-   "range_pos": 0.1683,
-   "norm": -47.2,
-   "bear_share": 0.5,
-   "fresh": true,
-   "break_gap": 0.0125,
-   "earnings_d": 34,
-   "tactic": {
-    "stop_pct": 6.8,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "half",
-    "label": "⚖ 반반 진입",
-    "desc": "손절폭 6.8% — 절반만 현재가, 나머지는 눌림 확인 후 추가"
-   },
-   "telemetry": {
-    "v": 1,
-    "today_bar": true,
-    "vol_mult": 0.557,
-    "vol_confirmed": false,
-    "rsi": 47.4,
-    "market_score": -2.0,
-    "prev_close_now": true,
-    "prev_stage": 3,
-    "prev_vol_mult": 0.515,
     "prev_vol_confirmed": false
    }
   },
@@ -1500,6 +1420,46 @@
    }
   },
   {
+   "id": "TFII-2026-12-31-now",
+   "code": "TFII",
+   "name": "TFI International Inc.",
+   "ccy": "USD",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 92.82,
+   "entry": 92.82,
+   "stop": 87.7715,
+   "target": 102.9169,
+   "shares_1pct": 19,
+   "range_pos": 0.0783,
+   "norm": -47.2,
+   "bear_share": 0.5,
+   "fresh": true,
+   "break_gap": 0.0295,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 5.4,
+    "pb_price": 88.4236,
+    "pb_stop_pct": 0.7,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 5.4%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 0.5765,
+    "vol_confirmed": false,
+    "rsi": 45.4,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.7295,
+    "prev_vol_confirmed": false
+   }
+  },
+  {
    "id": "TGB-2026-12-31-now",
    "code": "TGB",
    "name": "Taseko Mines, Ltd.",
@@ -1540,6 +1500,46 @@
    }
   },
   {
+   "id": "WERN-2026-12-31-now",
+   "code": "WERN",
+   "name": "Werner Enterprises, Inc.",
+   "ccy": "USD",
+   "group": "now",
+   "entry_kind": "now",
+   "stage": 3,
+   "price": 25.75,
+   "entry": 25.75,
+   "stop": 24.1488,
+   "target": 28.9523,
+   "shares_1pct": 62,
+   "range_pos": 0.0678,
+   "norm": -47.2,
+   "bear_share": 0.5,
+   "fresh": true,
+   "break_gap": 0.0057,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 6.2,
+    "pb_price": 24.17,
+    "pb_stop_pct": 0.1,
+    "mode": "half",
+    "label": "⚖ 반반 진입",
+    "desc": "손절폭 6.2% — 절반은 현재가, 절반은 눌림 $24.17 지정가(거기선 손절폭 0.1%)"
+   },
+   "telemetry": {
+    "v": 1,
+    "today_bar": true,
+    "vol_mult": 0.4515,
+    "vol_confirmed": false,
+    "rsi": 44.4,
+    "market_score": -2.0,
+    "prev_close_now": true,
+    "prev_stage": 3,
+    "prev_vol_mult": 0.4511,
+    "prev_vol_confirmed": false
+   }
+  },
+  {
    "id": "GIL-2026-12-31-now",
    "code": "GIL",
    "name": "Gildan Activewear, Inc.",
@@ -1557,7 +1557,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0178,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": 32.108,
@@ -1597,7 +1597,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0398,
-   "earnings_d": 34,
+   "earnings_d": 33,
    "tactic": {
     "stop_pct": 4.3,
     "pb_price": 60.255,
@@ -1797,7 +1797,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1066,
-   "earnings_d": 57,
+   "earnings_d": 56,
    "tactic": {
     "stop_pct": 6.5,
     "pb_price": 25.0454,
@@ -1837,7 +1837,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0868,
-   "earnings_d": 42,
+   "earnings_d": 41,
    "tactic": {
     "stop_pct": 5.4,
     "pb_price": null,
@@ -1877,7 +1877,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.0794,
-   "earnings_d": 40,
+   "earnings_d": 39,
    "tactic": {
     "stop_pct": 7.9,
     "pb_price": null,
@@ -2117,7 +2117,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0769,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 7.6,
     "pb_price": 266.0466,
@@ -2437,7 +2437,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.0715,
-   "earnings_d": 35,
+   "earnings_d": 34,
    "tactic": {
     "stop_pct": 5.0,
     "pb_price": 85.56,
@@ -2557,7 +2557,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.1043,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": 16.8,
@@ -2954,7 +2954,7 @@
    },
    "fresh": false,
    "break_gap": null,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": "watch",
    "trend_above_200": false
   },
@@ -2999,46 +2999,6 @@
    "trend_above_200": false
   },
   {
-   "id": "NCNO-2026-12-31-shelf-watch",
-   "code": "NCNO",
-   "name": "nCino, Inc.",
-   "ccy": "USD",
-   "group": "shelf_watch",
-   "entry_kind": "shelf_watch",
-   "stage": 0,
-   "price": 17.56,
-   "entry": 17.56,
-   "stop": 16.8217,
-   "target": 19.8902,
-   "shares_1pct": 0,
-   "range_pos": 0.2958,
-   "norm": -20.8,
-   "bear_share": 0.25,
-   "shelf": {
-    "poc": 17.7719,
-    "val": 14.5944,
-    "vah": 19.8902,
-    "rr": 3.16,
-    "overhead": 0.542,
-    "reason": "반등 미확인(거래량)",
-    "history_bars": 1625,
-    "profile_pnl_proxy": -0.0398,
-    "runup252": -0.3257,
-    "checks": {
-     "터치": true,
-     "회복": true,
-     "상단마감": true,
-     "거래량": false,
-     "신저가아님": true
-    }
-   },
-   "fresh": false,
-   "break_gap": null,
-   "earnings_d": null,
-   "tactic": "watch",
-   "trend_above_200": false
-  },
-  {
    "id": "010170-2026-12-31-shelf-watch",
    "code": "010170",
    "name": "대한광통신",
@@ -3064,6 +3024,46 @@
     "history_bars": 1960,
     "profile_pnl_proxy": 0.0546,
     "runup252": 4.8495,
+    "checks": {
+     "터치": true,
+     "회복": true,
+     "상단마감": true,
+     "거래량": false,
+     "신저가아님": true
+    }
+   },
+   "fresh": false,
+   "break_gap": null,
+   "earnings_d": null,
+   "tactic": "watch",
+   "trend_above_200": false
+  },
+  {
+   "id": "NCNO-2026-12-31-shelf-watch",
+   "code": "NCNO",
+   "name": "nCino, Inc.",
+   "ccy": "USD",
+   "group": "shelf_watch",
+   "entry_kind": "shelf_watch",
+   "stage": 0,
+   "price": 17.56,
+   "entry": 17.56,
+   "stop": 16.8217,
+   "target": 19.8902,
+   "shares_1pct": 0,
+   "range_pos": 0.2958,
+   "norm": -30.2,
+   "bear_share": 0.375,
+   "shelf": {
+    "poc": 17.7719,
+    "val": 14.5944,
+    "vah": 19.8902,
+    "rr": 3.16,
+    "overhead": 0.542,
+    "reason": "반등 미확인(거래량)",
+    "history_bars": 1625,
+    "profile_pnl_proxy": -0.0398,
+    "runup252": -0.3257,
     "checks": {
      "터치": true,
      "회복": true,
@@ -3256,7 +3256,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0213,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": null,
    "telemetry": null
   },
@@ -3278,7 +3278,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": 0.0268,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": null,
    "telemetry": null
   },
@@ -3322,7 +3322,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": 0.0204,
-   "earnings_d": 44,
+   "earnings_d": 43,
    "tactic": null,
    "telemetry": null
   },
@@ -3388,7 +3388,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0266,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": null,
    "telemetry": null
   },
@@ -3833,7 +3833,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0099,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": {
     "stop_pct": 3.0,
     "pb_price": 69.1984,
@@ -3862,7 +3862,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.015,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": null,
    "telemetry": null
   },
@@ -3884,7 +3884,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": 0.0018,
-   "earnings_d": 71,
+   "earnings_d": 70,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": null,
@@ -3913,7 +3913,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0077,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 3.1,
     "pb_price": 70.5222,
@@ -3971,7 +3971,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0058,
-   "earnings_d": 65,
+   "earnings_d": 64,
    "tactic": {
     "stop_pct": 3.2,
     "pb_price": null,
@@ -4000,7 +4000,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0051,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": {
     "stop_pct": 4.6,
     "pb_price": 74.7973,
@@ -4029,7 +4029,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0184,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 3.2,
     "pb_price": 131.3217,
@@ -4203,7 +4203,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0154,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": {
     "stop_pct": 3.4,
     "pb_price": null,
@@ -4312,7 +4312,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0086,
-   "earnings_d": 23,
+   "earnings_d": 22,
    "tactic": {
     "stop_pct": 4.4,
     "pb_price": null,
@@ -4341,7 +4341,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0024,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 3.4,
     "pb_price": 17.695,
@@ -4370,7 +4370,7 @@
    "bear_share": 0.125,
    "fresh": true,
    "break_gap": -0.0073,
-   "earnings_d": 48,
+   "earnings_d": 47,
    "tactic": {
     "stop_pct": 4.2,
     "pb_price": 97.22,
@@ -4469,6 +4469,35 @@
    "telemetry": null
   },
   {
+   "id": "WPC-2026-12-31-watch",
+   "code": "WPC",
+   "name": "W. P. Carey Inc. REIT",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 64.53,
+   "entry": 64.53,
+   "stop": 62.4775,
+   "target": 68.6351,
+   "shares_1pct": 48,
+   "range_pos": 0.1557,
+   "norm": -3.8,
+   "bear_share": 0.125,
+   "fresh": true,
+   "break_gap": -0.0143,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 3.2,
+    "pb_price": 62.6586,
+    "pb_stop_pct": 0.3,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 3.2%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   },
+   "telemetry": null
+  },
+  {
    "id": "000100-2026-12-31-watch",
    "code": "000100",
    "name": "유한양행",
@@ -4549,35 +4578,6 @@
    "telemetry": null
   },
   {
-   "id": "175330-2026-12-31-watch",
-   "code": "175330",
-   "name": "JB금융지주",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 23400.0,
-   "entry": 23400.0,
-   "stop": 21504.2032,
-   "target": 27191.5937,
-   "shares_1pct": 52,
-   "range_pos": 0.142,
-   "norm": -6.6,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0051,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 8.1,
-    "pb_price": null,
-    "pb_stop_pct": null,
-    "mode": "pullback",
-    "label": "⏳ 눌림 지정가만",
-    "desc": "지금 추격 금지(손절폭 8.1% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
-   },
-   "telemetry": null
-  },
-  {
    "id": "CALM-2026-12-31-watch",
    "code": "CALM",
    "name": "Cal-Maine Foods, Inc.",
@@ -4595,7 +4595,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0046,
-   "earnings_d": 7,
+   "earnings_d": 6,
    "tactic": {
     "stop_pct": 6.2,
     "pb_price": 62.43,
@@ -4624,7 +4624,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0151,
-   "earnings_d": 41,
+   "earnings_d": 40,
    "tactic": {
     "stop_pct": 6.5,
     "pb_price": 9.2786,
@@ -4690,35 +4690,6 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 5.2% · 단기 이격 — 절반은 현재가, 절반은 눌림 $163.64 지정가(거기선 손절폭 2.7%)"
-   },
-   "telemetry": null
-  },
-  {
-   "id": "BCH-2026-12-31-watch",
-   "code": "BCH",
-   "name": "Banco De Chile ADS",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 37.13,
-   "entry": 37.13,
-   "stop": 35.7099,
-   "target": 39.9702,
-   "shares_1pct": 70,
-   "range_pos": 0.268,
-   "norm": -13.2,
-   "bear_share": 0.125,
-   "fresh": true,
-   "break_gap": -0.0088,
-   "earnings_d": 35,
-   "tactic": {
-    "stop_pct": 3.8,
-    "pb_price": 36.3632,
-    "pb_stop_pct": 1.8,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 3.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    },
    "telemetry": null
   },
@@ -4854,35 +4825,6 @@
    "telemetry": null
   },
   {
-   "id": "WPC-2026-12-31-watch",
-   "code": "WPC",
-   "name": "W. P. Carey Inc. REIT",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 64.53,
-   "entry": 64.53,
-   "stop": 62.4775,
-   "target": 68.6351,
-   "shares_1pct": 48,
-   "range_pos": 0.1557,
-   "norm": -13.2,
-   "bear_share": 0.25,
-   "fresh": true,
-   "break_gap": -0.0143,
-   "earnings_d": null,
-   "tactic": {
-    "stop_pct": 3.2,
-    "pb_price": 62.6586,
-    "pb_stop_pct": 0.3,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 3.2%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
-   },
-   "telemetry": null
-  },
-  {
    "id": "LII-2026-12-31-watch",
    "code": "LII",
    "name": "Lennox International, Inc.",
@@ -4912,6 +4854,35 @@
    "telemetry": null
   },
   {
+   "id": "175330-2026-12-31-watch",
+   "code": "175330",
+   "name": "JB금융지주",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 23400.0,
+   "entry": 23400.0,
+   "stop": 21504.2032,
+   "target": 27191.5937,
+   "shares_1pct": 52,
+   "range_pos": 0.142,
+   "norm": -16.0,
+   "bear_share": 0.375,
+   "fresh": true,
+   "break_gap": -0.0051,
+   "earnings_d": null,
+   "tactic": {
+    "stop_pct": 8.1,
+    "pb_price": null,
+    "pb_stop_pct": null,
+    "mode": "pullback",
+    "label": "⏳ 눌림 지정가만",
+    "desc": "지금 추격 금지(손절폭 8.1% · 단기 이격) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": null
+  },
+  {
    "id": "CNH-2026-12-31-watch",
    "code": "CNH",
    "name": "CNH Industrial N.V.",
@@ -4929,7 +4900,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0127,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": {
     "stop_pct": 6.6,
     "pb_price": 11.1785,
@@ -4980,7 +4951,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0047,
-   "earnings_d": 51,
+   "earnings_d": 50,
    "tactic": {
     "stop_pct": 4.2,
     "pb_price": 157.09,
@@ -4988,6 +4959,35 @@
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 4.2%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
+   },
+   "telemetry": null
+  },
+  {
+   "id": "BCH-2026-12-31-watch",
+   "code": "BCH",
+   "name": "Banco De Chile ADS",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 37.13,
+   "entry": 37.13,
+   "stop": 35.7099,
+   "target": 39.9702,
+   "shares_1pct": 70,
+   "range_pos": 0.268,
+   "norm": -22.6,
+   "bear_share": 0.25,
+   "fresh": true,
+   "break_gap": -0.0088,
+   "earnings_d": 34,
+   "tactic": {
+    "stop_pct": 3.8,
+    "pb_price": 36.3632,
+    "pb_stop_pct": 1.8,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 3.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    },
    "telemetry": null
   },
@@ -5009,7 +5009,7 @@
    "bear_share": 0.25,
    "fresh": true,
    "break_gap": -0.0044,
-   "earnings_d": 34,
+   "earnings_d": 33,
    "tactic": {
     "stop_pct": 5.1,
     "pb_price": 438.4666,
@@ -5067,7 +5067,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0109,
-   "earnings_d": 36,
+   "earnings_d": 35,
    "tactic": {
     "stop_pct": 8.5,
     "pb_price": null,
@@ -5096,7 +5096,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0127,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": {
     "stop_pct": 7.4,
     "pb_price": 77.76,
@@ -5104,35 +5104,6 @@
     "mode": "half",
     "label": "⚖ 반반 진입",
     "desc": "손절폭 7.4% — 절반은 현재가, 절반은 눌림 $77.76 지정가(거기선 손절폭 7.1%)"
-   },
-   "telemetry": null
-  },
-  {
-   "id": "GS-2026-12-31-watch",
-   "code": "GS",
-   "name": "Goldman Sachs Group, Inc.",
-   "ccy": "USD",
-   "group": "watch",
-   "entry_kind": "now",
-   "stage": 1,
-   "price": 803.22,
-   "entry": 803.22,
-   "stop": 764.4136,
-   "target": 880.8327,
-   "shares_1pct": 2,
-   "range_pos": 0.0863,
-   "norm": -28.3,
-   "bear_share": 0.375,
-   "fresh": true,
-   "break_gap": -0.0126,
-   "earnings_d": 20,
-   "tactic": {
-    "stop_pct": 4.8,
-    "pb_price": 774.7403,
-    "pb_stop_pct": 1.3,
-    "mode": "full",
-    "label": "⚡ 즉시 분할",
-    "desc": "손절폭 4.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    },
    "telemetry": null
   },
@@ -5154,7 +5125,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0126,
-   "earnings_d": 28,
+   "earnings_d": 27,
    "tactic": {
     "stop_pct": 7.8,
     "pb_price": null,
@@ -5183,7 +5154,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0066,
-   "earnings_d": 28,
+   "earnings_d": 27,
    "tactic": null,
    "telemetry": null
   },
@@ -5205,7 +5176,7 @@
    "bear_share": 0.375,
    "fresh": true,
    "break_gap": -0.0032,
-   "earnings_d": 28,
+   "earnings_d": 27,
    "tactic": {
     "stop_pct": 8.6,
     "pb_price": null,
@@ -5213,6 +5184,35 @@
     "mode": "pullback",
     "label": "⏳ 눌림 지정가만",
     "desc": "지금 추격 금지(손절폭 8.6%) — 받칠 지지에 눌릴 때까지 대기"
+   },
+   "telemetry": null
+  },
+  {
+   "id": "GS-2026-12-31-watch",
+   "code": "GS",
+   "name": "Goldman Sachs Group, Inc.",
+   "ccy": "USD",
+   "group": "watch",
+   "entry_kind": "now",
+   "stage": 1,
+   "price": 803.22,
+   "entry": 803.22,
+   "stop": 764.4136,
+   "target": 880.8327,
+   "shares_1pct": 2,
+   "range_pos": 0.0863,
+   "norm": -37.7,
+   "bear_share": 0.5,
+   "fresh": true,
+   "break_gap": -0.0126,
+   "earnings_d": 19,
+   "tactic": {
+    "stop_pct": 4.8,
+    "pb_price": 774.7403,
+    "pb_stop_pct": 1.3,
+    "mode": "full",
+    "label": "⚡ 즉시 분할",
+    "desc": "손절폭 4.8%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
    },
    "telemetry": null
   },
@@ -5292,7 +5292,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0142,
-   "earnings_d": 43,
+   "earnings_d": 42,
    "tactic": {
     "stop_pct": 6.7,
     "pb_price": 21.6892,
@@ -5321,7 +5321,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0128,
-   "earnings_d": 64,
+   "earnings_d": 63,
    "tactic": {
     "stop_pct": 7.9,
     "pb_price": 13.77,
@@ -5379,7 +5379,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0107,
-   "earnings_d": 56,
+   "earnings_d": 55,
    "tactic": {
     "stop_pct": 8.0,
     "pb_price": 152.72,
@@ -5408,7 +5408,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0178,
-   "earnings_d": 27,
+   "earnings_d": 26,
    "tactic": {
     "stop_pct": 7.3,
     "pb_price": 57.35,
@@ -5437,7 +5437,7 @@
    "bear_share": 0.5,
    "fresh": true,
    "break_gap": -0.0086,
-   "earnings_d": 55,
+   "earnings_d": 54,
    "tactic": {
     "stop_pct": 3.5,
     "pb_price": null,
@@ -5478,6 +5478,28 @@
    "telemetry": null
   },
   {
+   "id": "443060-2026-12-31-watch",
+   "code": "443060",
+   "name": "HD현대마린솔루션",
+   "ccy": "KRW",
+   "group": "watch",
+   "entry_kind": "pullback",
+   "stage": 3,
+   "price": 216000.0,
+   "entry": 200416.6667,
+   "stop": 183956.6033,
+   "target": 233336.7935,
+   "shares_1pct": 6,
+   "range_pos": 0.4584,
+   "norm": 31.1,
+   "bear_share": 0.25,
+   "fresh": false,
+   "break_gap": 0.064,
+   "earnings_d": null,
+   "tactic": null,
+   "telemetry": null
+  },
+  {
    "id": "247540-2026-12-31-watch",
    "code": "247540",
    "name": "에코프로비엠",
@@ -5495,28 +5517,6 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.2763,
-   "earnings_d": null,
-   "tactic": null,
-   "telemetry": null
-  },
-  {
-   "id": "443060-2026-12-31-watch",
-   "code": "443060",
-   "name": "HD현대마린솔루션",
-   "ccy": "KRW",
-   "group": "watch",
-   "entry_kind": "pullback",
-   "stage": 3,
-   "price": 216000.0,
-   "entry": 200416.6667,
-   "stop": 183956.6033,
-   "target": 233336.7935,
-   "shares_1pct": 6,
-   "range_pos": 0.4584,
-   "norm": 14.8,
-   "bear_share": 0.25,
-   "fresh": false,
-   "break_gap": 0.064,
    "earnings_d": null,
    "tactic": null,
    "telemetry": null
@@ -5583,7 +5583,7 @@
    "bear_share": 0.375,
    "fresh": false,
    "break_gap": 0.0605,
-   "earnings_d": 50,
+   "earnings_d": 49,
    "tactic": null,
    "telemetry": null
   },
@@ -5627,7 +5627,7 @@
    "bear_share": 0.25,
    "fresh": false,
    "break_gap": 0.1313,
-   "earnings_d": 49,
+   "earnings_d": 48,
    "tactic": null,
    "telemetry": null
   },
@@ -5759,7 +5759,7 @@
    "bear_share": 0.5,
    "fresh": false,
    "break_gap": 0.0962,
-   "earnings_d": 29,
+   "earnings_d": 28,
    "tactic": null,
    "telemetry": null
   },
