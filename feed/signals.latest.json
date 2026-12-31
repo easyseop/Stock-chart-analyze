@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T15:40:34+09:00",
+ "generated_at": "2026-12-31T16:26:58+09:00",
  "note": "차트 기반 시그널 — 주문 전 가격·체결가능성 재확인 필수. 투자권유 아님.",
  "a_ablation": [
   {
@@ -4253,9 +4253,9 @@
    "stage": 1,
    "price": 12.77,
    "entry": 12.77,
-   "stop": 12.3753,
-   "target": 13.5593,
-   "shares_1pct": 253,
+   "stop": 12.371,
+   "target": 13.5679,
+   "shares_1pct": 250,
    "range_pos": 0.0821,
    "norm": 5.7,
    "bear_share": 0.25,
@@ -4265,7 +4265,7 @@
    "tactic": {
     "stop_pct": 3.1,
     "pb_price": 12.6831,
-    "pb_stop_pct": 2.4,
+    "pb_stop_pct": 2.5,
     "mode": "full",
     "label": "⚡ 즉시 분할",
     "desc": "손절폭 3.1%로 타이트 — 현재가에서 1~2회 분할 매수. 기다리는 이득보다 놓치는 비용이 큼"
