@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T04:21:19.657109+09:00",
+ "generated_at": "2027-01-01T04:29:18.929926+09:00",
  "updated": "2027-01-01",
  "start": 100000000,
  "cash": 31385372,
- "equity": 97016667,
+ "equity": 97019208,
  "ret_pct": -2.98,
  "positions": [
   {
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 927943,
    "pl_pct": 16.87,
-   "price_age_min": 0.5
+   "price_age_min": 7.2
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 309454,
    "pl_pct": 10.34,
-   "price_age_min": 0.5
+   "price_age_min": 8.0
   },
   {
    "code": "GOLF",
@@ -49,7 +49,7 @@
    "opened": "2026-12-12",
    "pl_krw": -391055,
    "pl_pct": -4.99,
-   "price_age_min": 0.5
+   "price_age_min": 7.2
   },
   {
    "code": "ULS",
@@ -64,7 +64,7 @@
    "opened": "2026-12-15",
    "pl_krw": -21975,
    "pl_pct": -0.9,
-   "price_age_min": 0.5
+   "price_age_min": 7.1
   },
   {
    "code": "BNL",
@@ -79,7 +79,7 @@
    "opened": "2026-12-16",
    "pl_krw": -185774,
    "pl_pct": -3.11,
-   "price_age_min": 0.5
+   "price_age_min": 7.2
   },
   {
    "code": "WD",
@@ -87,14 +87,14 @@
    "ccy": "USD",
    "q": 41,
    "avg": 45.27,
-   "price": 47.84000015258789,
+   "price": 47.845001220703125,
    "stop": 45.27,
    "target": 51.8912,
    "half_done": true,
    "opened": "2026-12-16",
-   "pl_krw": 139822,
-   "pl_pct": 5.68,
-   "price_age_min": 0.5
+   "pl_krw": 140094,
+   "pl_pct": 5.69,
+   "price_age_min": 9.5
   },
   {
    "code": "WLDN",
@@ -109,7 +109,7 @@
    "opened": "2026-12-17",
    "pl_krw": -324588,
    "pl_pct": -5.38,
-   "price_age_min": 0.5
+   "price_age_min": 7.2
   },
   {
    "code": "028300",
@@ -124,7 +124,7 @@
    "opened": "2026-12-17",
    "pl_krw": 562100,
    "pl_pct": 14.64,
-   "price_age_min": 0.4
+   "price_age_min": 7.2
   },
   {
    "code": "RRR",
@@ -139,7 +139,7 @@
    "opened": "2026-12-18",
    "pl_krw": 21935,
    "pl_pct": 0.31,
-   "price_age_min": 0.4
+   "price_age_min": 7.1
   },
   {
    "code": "CBRE",
@@ -147,14 +147,14 @@
    "ccy": "USD",
    "q": 114,
    "avg": 138.21,
-   "price": 135.27499389648438,
+   "price": 135.2899932861328,
    "stop": 131.7648,
    "target": 151.1005,
    "half_done": false,
    "opened": "2026-12-31",
-   "pl_krw": -443988,
-   "pl_pct": -2.12,
-   "price_age_min": 0.4
+   "pl_krw": -441719,
+   "pl_pct": -2.11,
+   "price_age_min": 7.9
   }
  ],
  "pending": [
@@ -2184,7 +2184,7 @@
   },
   {
    "d": "2027-01-01",
-   "v": 97016667
+   "v": 97019208
   }
  ],
  "log": [
@@ -2835,6 +2835,6 @@
    "target": 93.36
   }
  ],
- "lane": "fast",
+ "lane": "bulk",
  "data_stale": []
 }
