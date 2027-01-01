@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:22:04.595359+09:00",
+ "generated_at": "2027-01-02T05:27:26.281423+09:00",
  "updated": "2027-01-02",
  "start": 100000000,
  "cash": 21896894,
@@ -19,7 +19,7 @@
    "opened": "2026-11-13",
    "pl_krw": 927831,
    "pl_pct": 16.87,
-   "price_age_min": 0.5
+   "price_age_min": 5.6
   },
   {
    "code": "WWD",
@@ -34,7 +34,7 @@
    "opened": "2026-11-16",
    "pl_krw": 340623,
    "pl_pct": 11.38,
-   "price_age_min": 0.5
+   "price_age_min": 6.4
   },
   {
    "code": "ULS",
@@ -49,7 +49,7 @@
    "opened": "2026-12-15",
    "pl_krw": -9765,
    "pl_pct": -0.4,
-   "price_age_min": 0.5
+   "price_age_min": 5.6
   },
   {
    "code": "BNL",
@@ -64,7 +64,7 @@
    "opened": "2026-12-16",
    "pl_krw": -202337,
    "pl_pct": -3.39,
-   "price_age_min": 0.5
+   "price_age_min": 5.6
   },
   {
    "code": "WD",
@@ -79,7 +79,7 @@
    "opened": "2026-12-16",
    "pl_krw": 148509,
    "pl_pct": 6.03,
-   "price_age_min": 0.5
+   "price_age_min": 8.2
   },
   {
    "code": "WLDN",
@@ -94,7 +94,7 @@
    "opened": "2026-12-17",
    "pl_krw": -332642,
    "pl_pct": -5.51,
-   "price_age_min": 0.5
+   "price_age_min": 5.6
   },
   {
    "code": "028300",
@@ -109,7 +109,7 @@
    "opened": "2026-12-17",
    "pl_krw": 562100,
    "pl_pct": 14.64,
-   "price_age_min": 0.4
+   "price_age_min": 5.6
   },
   {
    "code": "RRR",
@@ -124,7 +124,7 @@
    "opened": "2026-12-18",
    "pl_krw": 94534,
    "pl_pct": 1.34,
-   "price_age_min": 0.4
+   "price_age_min": 5.6
   },
   {
    "code": "CBRE",
@@ -139,7 +139,7 @@
    "opened": "2026-12-31",
    "pl_krw": -379651,
    "pl_pct": -1.82,
-   "price_age_min": 0.4
+   "price_age_min": 6.0
   },
   {
    "code": "HII",
@@ -154,7 +154,7 @@
    "opened": "2027-01-02",
    "pl_krw": 0,
    "pl_pct": 0.0,
-   "price_age_min": 0.4
+   "price_age_min": 8.7
   }
  ],
  "pending": [
@@ -2839,6 +2839,6 @@
    "note": "눌림 지정가 주문(추격 금지) — 🔥 갓 전환(추세선 부근) · ③ 돌파후 횡보(대기) · 저점권28% · 체크4/6 · 손절폭6.7%"
   }
  ],
- "lane": "fast",
+ "lane": "bulk",
  "data_stale": []
 }
